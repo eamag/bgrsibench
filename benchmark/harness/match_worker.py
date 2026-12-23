@@ -623,9 +623,10 @@ def _bot_host_command(
         if opponent_spec and not is_baseline(opponent_spec):
             q = Path(opponent_spec).resolve()
             q = q if q.is_dir() else q.parent
-            if q != (
-                p if p.is_dir() else p.parent
-            ):  # self-play: both sides share one directory
+            own = p if p.is_dir() else p.parent
+            # Self-play shares one directory, and a practice match of `.` against `.practice/v1` puts this bot
+            # inside its opponent's directory: denying that would lock the bot out of its own files.
+            if not own.is_relative_to(q):
                 denied.append(q)
     # Secrets the (allow default) profile would otherwise leave readable: the seed key. engine.py owns the list
     # (a sandboxed bot process must never read it, or every derived seed is guessable); the fallback covers a

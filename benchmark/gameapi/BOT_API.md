@@ -229,7 +229,7 @@ Engine-side child expansion and rollouts for TAG seat views, in one JPype call e
 from tag_games import fastops
 
 ex = fastops.children(obs["state"])        # every legal action applied, in the JVM
-ex.terminal[i], ex.current_player[i], ex.score(i, me), ex.result(i, me)
+ex.terminal(i), ex.current_player(i), ex.score(i, me), ex.result(i, me)
 ex2 = fastops.children(ex.states[best])    # children are ordinary states: recurse
 
 info = fastops.redraw_playout(obs["state"], me, action_idx=a, seed=s)  # determinise + apply + random rollout

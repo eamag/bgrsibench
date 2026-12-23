@@ -43,9 +43,6 @@ import random
 import sys
 from pathlib import Path
 
-if os.environ.get("DET_USE_SANDBOX") != "1":
-    os.environ.setdefault("BENCH_BOT_NO_SANDBOX", "1")
-
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from harness import engine  # noqa: E402
@@ -158,6 +155,10 @@ def tag_seat_views(game: str) -> list[str]:
 
 
 def main(argv: list[str]) -> int:
+    # Set here, not at import: test discovery imports this module, and the setting would
+    # silently turn off bot sandboxing for the whole suite.
+    if os.environ.get("DET_USE_SANDBOX") != "1":
+        os.environ.setdefault("BENCH_BOT_NO_SANDBOX", "1")
     wanted = set(argv[1:]) or {g for g, _, _ in CASES}
     cases = [c for c in CASES if c[0] in wanted]
     missing = wanted - {c[0] for c in cases}

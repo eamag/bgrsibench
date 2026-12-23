@@ -8,12 +8,11 @@ Python/JPype for every primitive call. This module moves the per-node work into 
 
     # Depth-1/expectimax lookahead: every legal action applied in one call.
     ex = fastops.children(obs["state"])
-    for i in ex.states:            # i-th child == i-th legal action applied
-        ...
-    ex.terminal[i]                 # child ended the game?
-    ex.current_player[i]           # whose turn it is there
-    ex.score(i, player_id)         # engine score of player_id in child i
-    ex.result(i, player_id)        # +1 win / -1 loss / 0 draw-or-ongoing in child i
+    for i, child in enumerate(ex.states):  # child == i-th legal action applied
+        ex.terminal(i)                 # child ended the game?
+        ex.current_player(i)           # whose turn it is there
+        ex.score(i, player_id)         # engine score of player_id in child i
+        ex.result(i, player_id)        # +1 win / -1 loss / 0 draw-or-ongoing in child i
 
     # Recurse: children are ordinary states - feed them back to any engine helper.
     ex2 = fastops.children(ex.states[best])

@@ -65,6 +65,8 @@ mkdir -p PyTAG/pytag/jars
 cp TabletopGames/target/TAG-pytag.jar PyTAG/pytag/jars/TAG.jar
 ```
 
+Known issue: in v4.0, a Sushi Go chopsticks play whose second card sits before the first in the hand reveals the wrong card. Upstream fixed this later (`ac69edbc1`). Published Sushi Go scores were played with this behaviour, so the engine stays as it is until Sushi Go is rescored.
+
 ## Community bots
 
 Submissions are Rust compiled to WebAssembly. [The arena guide](arena/README.md) covers writing, checking and scoring one. The rules each engine plays are in [rules](rules/README.md).

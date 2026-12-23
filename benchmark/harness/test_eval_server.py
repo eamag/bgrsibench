@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 from threading import Thread
 from unittest.mock import patch
 
+from common.sandbox import is_sandbox_available
+from harness import CODE_ROOT
 from harness.eval_server import handle_client, league_match, practice_match
 
 
@@ -130,6 +132,46 @@ class PracticeMatchTests(unittest.TestCase):
         self.assertEqual(res["pairs"], [])
         self.assertEqual(res["skipped_pairs"][0]["reason"], "budget")
         match.assert_not_called()
+
+
+@unittest.skipUnless(is_sandbox_available(), "sandbox-exec is not available")
+class PracticeSandboxTests(unittest.TestCase):
+    STARTER = (CODE_ROOT / "devrun" / "starters" / "openspiel.py").read_text()
+
+    def setUp(self):
+        self.workspace = Path(self.enterContext(TemporaryDirectory())).resolve()
+
+    def bot(self, name, extra=""):
+        directory = self.workspace / name
+        directory.mkdir(parents=True, exist_ok=True)
+        (directory / "bot.py").write_text(self.STARTER + extra)
+        return directory
+
+    def play(self, a, b):
+        req = {"command": "spar", "a": a, "b": b}
+        res = practice_match(req, self.workspace, "clobber")
+        self.assertEqual(res["status"], "ok", res)
+        examples = res["failure_examples"]
+        self.assertEqual([e["details"][-200:] for s in "ab" for e in examples[s]], [])
+
+    def test_workspace_bot_and_its_snapshot_can_play(self):
+        # Denying the opponent's folder must not lock a snapshot inside it out of
+        # its own files, which used to hand "." a free win.
+        self.bot(".")
+        self.bot(".practice/v1")
+        self.play(".", ".practice/v1")
+        self.play(".practice/v1", ".")
+
+    def test_sibling_bots_cannot_read_each_other(self):
+        for own, other in (("v1", "v2"), ("v2", "v1")):
+            target = str(self.workspace / ".practice" / other / "bot.py")
+            self.bot(
+                f".practice/{own}",
+                f"\ntry:\n    open({target!r}).close()\n"
+                "except PermissionError:\n    pass\n"
+                "else:\n    raise RuntimeError('read the opponent')\n",
+            )
+        self.play(".practice/v1", ".practice/v2")
 
 
 if __name__ == "__main__":
