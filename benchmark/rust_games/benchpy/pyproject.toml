@@ -1,0 +1,12 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "benchpy"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Rust benchmark games for the games-benchmark harness"
+
+[tool.maturin]
+module-name = "benchpy"

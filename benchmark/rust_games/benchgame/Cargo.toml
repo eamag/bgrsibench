@@ -1,0 +1,7 @@
+[package]
+name = "benchgame"
+version.workspace = true
+edition.workspace = true
+description = "The trait every Rust benchmark game implements"
+
+[dependencies]

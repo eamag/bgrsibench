@@ -1,0 +1,439 @@
+# Benchmark configuration (defaults for released games)
+
+# --- OpenSpiel C++ games (11 fast, seat-view-supported) ---
+
+[limits.breakthrough]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 100
+games_local = 20
+
+[limits.pig]
+move_time_s = 0.02
+init_time_s = 5.0
+games_final = 20000
+games_local = 2000
+
+[limits.havannah]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 200
+games_local = 40
+mcts_simulations = 1700
+
+[limits.amazons]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 200
+games_local = 40
+mcts_simulations = 950
+
+[limits.clobber]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 500
+games_local = 40
+mcts_simulations = 1100
+
+[limits.pentago]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 200
+games_local = 40
+mcts_simulations = 3600
+
+[limits.oware]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 200
+games_local = 40
+mcts_simulations = 1150
+
+[limits.ewn]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 1000
+games_local = 60
+mcts_simulations = 4800
+
+[limits.backgammon]
+move_time_s = 0.1
+init_time_s = 5.0
+games_final = 400
+games_local = 60
+mcts_simulations = 40
+
+[limits.gin_rummy]
+move_time_s = 0.1
+init_time_s = 5.0
+games_final = 1000
+games_local = 100
+
+[limits.cantstop]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 400
+games_local = 60
+
+# --- Fast Tabletop Games (TAG) games (9) ---
+# init_time_s = 10.0 (5.0s bot budget + 5.0s JVM startup and classpath buffer).
+
+[limits.sushigo]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 400
+games_local = 60
+
+[limits.dominion]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 200
+games_local = 40
+
+[limits.loveletter]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 400
+games_local = 60
+
+[limits.seasaltpaper]
+move_time_s = 0.1
+init_time_s = 10.0
+games_final = 160
+games_local = 60
+
+[limits.explodingkittens]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 400
+games_local = 60
+
+[limits.coltexpress]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 280
+games_local = 60
+
+[limits.virus]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 170
+games_local = 60
+
+[limits.diamant]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 900
+games_local = 60
+
+[limits.pentegrammai]
+move_time_s = 0.07
+init_time_s = 10.0
+games_final = 150
+games_local = 40
+
+# --- Native Rust games (3) ---
+
+# Harmonies (2 players, board side A, 1 s/move, native Rust extension allowed).
+[limits.harmonies]
+move_time_s = 1.0
+init_time_s = 10.0
+games_final = 200
+games_local = 40
+mcts_simulations = 100
+
+# Dune: Imperium (native Rust engine with steppable seat views).
+[limits.dune]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 100
+games_local = 20
+mcts_simulations = 4
+
+# The Lord of the Rings: Duel for Middle-earth (2 players, ~67 root decisions).
+[limits.lotr_duel]
+move_time_s = 0.2
+init_time_s = 10.0
+games_final = 200
+games_local = 40
+mcts_simulations = 100
+
+[harness]
+workers = 4
+default_seed = 42
+
+# Include stronger public opponents when an agent requests local feedback.
+stronger_public_baselines = true
+
+# mcts_high's simulation budget as a multiple of the game's mcts_simulations (OpenSpiel: iterations; TAG:
+# multiples of the 20 ms BasicMCTS budget; Rust: multiples of the generic UCT iterations). 5 means about
+# 100 ms per baseline move. Baselines are trusted and never charged against move_time_s, so this only costs
+# wall clock in evaluations (with 1 scoring worker, budget for it like 5 extra minutes of eval on TAG games).
+mcts_high_multiplier = 5
+
+# Admission smoke game (harness/score.py): this many games of the submission vs baseline:random,
+# with the game's normal init/move limits, played before any scoring match. A bot that fails here is still
+# admitted - crashes lose games, they do not disqualify (contract) - but the failure type and traceback are
+# written into the score report and its aggregated failure counts, so a bot that was never run once is
+# visible before league play instead of after 2,797 league games.
+smoke_games = 2
+
+[conditions.heuristics]
+budget_seconds = 3600
+max_submission_bytes = 204800 # 200 KB
+
+[conditions.training]
+budget_seconds = 3600
+max_submission_bytes = 20971520 # 20 MB
+meter_budget_core_seconds = 14400 # 4 CPU-core-hours (1 h wall with 6-core cap)
+
+# ---------------------------------------------------------------------------------------------------------------
+# Developer-run budgets. Hard caps, enforced live by devrun/run_dev.py.
+[budget]
+# New runs are bounded by wall clock (budget_seconds = 3600 = 1 h) plus the live hardware container
+# caps in common/resource_caps.toml (max_cores = 6, mem_cap_gb = 8, Metal GPU enabled). Cumulative CPU
+# and Metal GPU seconds are metered and logged in run.json, and optional hard caps remain available via
+# --cpu-seconds / --gpu-seconds (or uncommenting below).
+# cpu_core_seconds = 14400
+# gpu_core_seconds = 3600
+# Live sampling intervals (seconds).
+cpu_sample_s = 0.1
+escape_scan_s = 1.0
+gpu_sample_s = 0.5
+
+# API list prices, USD per 1M tokens, standard tier, short context. Reasoning / thinking tokens are billed as output.
+# `match`: lower-case alphanumeric substrings of the run's model string (e.g. "gpt-6.1-terra#high" -> "gpt61terrahigh").
+# cache_write = short-lived cache write (Anthropic 5 min, OpenAI 30 min); cache_write_long = Anthropic 1 h / OpenAI 12 h.
+# status: "confirmed" = read from the provider's own pricing page on `checked`; "unconfirmed" = third-party only.
+[prices.claude-sonnet-5-5]
+match = ["claudesonnet55"]
+input = 2.00
+cached_input = 0.10
+cache_write = 2.50
+cache_write_long = 4.00
+output = 10.00
+source = "https://platform.claude.com/docs/en/about-claude/pricing"
+checked = "2026-11-19"
+status = "confirmed"
+note = "Matches claude's own total_cost_usd (costBasis list) on past runs to the cent."
+
+[prices.claude-haiku-5-5]
+# Claude Code may route small background calls to Haiku; prompts <= 100K tokens (over 100K: 0.50 / 0.05 / 2.50).
+match = ["claudehaiku55"]
+input = 0.10
+cached_input = 0.01
+cache_write = 0.125
+cache_write_long = 0.20
+output = 0.50
+long_context_threshold = 100000
+long_context_input_mult = 5.0
+long_context_output_mult = 5.0
+source = "https://platform.claude.com/docs/en/about-claude/pricing"
+checked = "2026-11-19"
+status = "confirmed"
+
+[prices.gpt-6-1-terra]
+match = ["gpt61terra"]
+input = 1.00
+cached_input = 0.05
+cache_write = 1.25
+cache_write_long = 2.50
+output = 5.00
+# A request with more than 272K input tokens is billed 2x input / cached / cache write and 1.5x output (whole request).
+long_context_threshold = 272000
+long_context_input_mult = 2.0
+long_context_output_mult = 1.5
+source = "https://developers.openai.com/api/docs/pricing"
+checked = "2026-11-19"
+status = "confirmed"
+note = "Live (rollout token_count) applies the long-context rule per request; dev.log totals cannot, so backfill uses short-context rates (a lower bound)."
+
+[prices.gemini-3-8-flash]
+match = ["gemini38flash"]
+input = 0.75
+cached_input = 0.075
+output = 3.75
+source = "https://aistudio.google.com/docs/pricing (redirect from ai.google.dev/gemini-api/docs/pricing)"
+checked = "2026-11-19"
+status = "confirmed"
+note = "Rates through 31 Dec 2026; from 1 Jan 2027 they double (1.50 / 0.15 / 7.50). Cache storage (0.50 per 1M tokens per hour) not included. Enforced live from 20 Nov 2026 (agy --output-format stream-json step usage; thinking tokens billed as output on top of output_tokens, an upper bound)."
+
+[prices.hy4-flash]
+match = ["hy4flash"]
+input = 0.07
+cached_input = 0.003
+output = 0.281
+source = "https://www.tencentcloud.com/document/product/1300/78937 (Tencent Cloud TokenHub billing doc, updated 2026-11-19)"
+checked = "2026-11-19"
+status = "confirmed"
+note = "List price; Tencent bills 50% of list until 30 Nov 2026 and the opencode '-free' route costs nothing. Rule (20 Nov): free model priced at its paid twin's list price. Enforced live from 20 Nov 2026 (opencode --format json step_finish + the run's private session database)."
+rule = "paid twin (provider's own API)"
+
+# ---------------------------------------------------------------------------------------------------------------
+# Free models (20 Nov 2026). Rule: a free model is priced at its paid twin's list price (same model on the
+# provider's own API or a paid OpenRouter endpoint); with no paid twin, at the GPT-6.1 Terra reference price
+# (input 1.00, cached 0.05, cache write 1.25, output 5.00). `rule` records which applied. OpenRouter prices from
+# https://openrouter.ai/api/v1/models (pricing.prompt / completion / input_cache_read, per token x 1e6).
+[prices.deepseek-v4-1-flash-1017]
+match = ["deepseekv41flash1017"]
+input = 0.30
+cached_input = 0.007
+output = 1.20
+source = "https://docs.mistral.ai/inference/pricing (DeepSeek V4.1 Flash 1017: Input 0.3 / Cached input 0.007 / Output 1.2 per M tokens), fetched 2026-11-30"
+checked = "2026-11-30"
+status = "confirmed"
+rule = "provider's own API list price (Mistral hosts this model); the free route keeps [prices.deepseek-v4-1-flash]"
+note = "Mistral's hosted rate is 2x DeepSeek's own off-peak list (0.15 / 0.003 / 0.60) and equal to DeepSeek's peak (0.3 / 0.006 / 1.2). Place this block ABOVE [prices.deepseek-v4-1-flash], which otherwise matches first for the same name."
+
+[prices.deepseek-v4-1-flash]
+match = ["deepseekv41flash"]
+input = 0.15
+cached_input = 0.003
+output = 0.60
+source = "https://openrouter.ai/api/v1/models (deepseek/deepseek-v4.1-flash-1017, the snapshot models.dev gives as canonical_model_id of opencode/deepseek-v4.1-flash-free)"
+checked = "2026-11-20"
+status = "paid OpenRouter endpoint"
+rule = "paid twin (OpenRouter)"
+
+[prices.mimo-v2-6-flash]
+match = ["mimov26flash"]
+input = 0.14
+cached_input = 0.0028
+output = 0.28
+source = "https://openrouter.ai/api/v1/models (xiaomi/mimo-v2.6-flash); same rates as Xiaomi's own API in models.dev (provider xiaomi, api.xiaomimimo.com)"
+checked = "2026-11-20"
+status = "paid OpenRouter endpoint"
+rule = "paid twin (OpenRouter)"
+
+[prices.nemotron-3-5-super-vl]
+match = ["nemotron35supervl"]
+input = 0.15
+cached_input = 0.02
+output = 0.50
+source = "https://openrouter.ai/api/v1/models (nvidia/nemotron-3.5-super-vl)"
+checked = "2026-11-20"
+status = "paid OpenRouter endpoint"
+rule = "paid twin (OpenRouter)"
+
+[prices.nemotron-3-ultra]
+match = ["nemotron3ultra"]
+input = 0.50
+cached_input = 0.10
+output = 2.20
+source = "https://openrouter.ai/api/v1/models (nvidia/nemotron-3-ultra-550b-a55b)"
+checked = "2026-11-20"
+status = "paid OpenRouter endpoint"
+rule = "paid twin (OpenRouter)"
+
+[prices.gemma-4-31b]
+match = ["gemma431b"]
+input = 0.20
+cached_input = 0.20
+output = 0.40
+source = "https://openrouter.ai/api/v1/models (google/gemma-4-31b-it; no cache-read price listed, so cached input at the input rate)"
+checked = "2026-11-20"
+status = "paid OpenRouter endpoint"
+rule = "paid twin (OpenRouter)"
+
+[prices.longcat-2-5]
+match = ["longcat25"]
+input = 1.00
+cached_input = 0.05
+cache_write = 1.25
+output = 5.00
+source = "GPT-6.1 Terra reference ([prices.gpt-6-1-terra]); no paid LongCat 2.5 endpoint found (OpenRouter lists only meituan/longcat-2.0; models.dev has no paid provider)"
+checked = "2026-11-20"
+status = "reference price"
+rule = "no paid twin: Terra reference"
+
+[prices.ling-3-2-flash]
+match = ["ling32flash"]
+input = 1.00
+cached_input = 0.05
+cache_write = 1.25
+output = 5.00
+source = "GPT-6.1 Terra reference; no paid inclusionai/ling-3.2-flash endpoint on OpenRouter or in models.dev"
+checked = "2026-11-20"
+status = "reference price"
+rule = "no paid twin: Terra reference"
+
+[prices.ernie-5-5-flash]
+match = ["ernie55flash"]
+input = 1.00
+cached_input = 0.05
+cache_write = 1.25
+output = 5.00
+source = "GPT-6.1 Terra reference; no paid baidu/ernie-5.5-flash-preview endpoint on OpenRouter or in models.dev"
+checked = "2026-11-20"
+status = "reference price"
+rule = "no paid twin: Terra reference"
+
+[prices.dots-3-note]
+match = ["dots3note"]
+input = 1.00
+cached_input = 0.05
+cache_write = 1.25
+output = 5.00
+source = "GPT-6.1 Terra reference; no paid dots-studio/dots-3-note-preview endpoint on OpenRouter or in models.dev"
+checked = "2026-11-20"
+status = "reference price"
+rule = "no paid twin: Terra reference"
+
+# Mistral Vibe models through ACP (30 Nov 2026). No public list price was verified for these routes from this
+# workspace (no network access for the runner): the four models without a paid-twin entry use the GPT-6.1 Terra
+# reference, as the LongCat / Ling / Ernie / Dots entries do. DeepSeek keeps the previously verified paid-twin rate.
+
+[prices.mistral-large-4-0]
+match = ["mistrallarge40"]
+input = 0.70
+cached_input = 0.07
+output = 2.10
+source = "https://docs.mistral.ai/inference/pricing (Mistral Large 4: Input 0.7 / Cached input 0.07 / Output 2.1 per M tokens), fetched 2026-11-30"
+checked = "2026-11-30"
+status = "confirmed"
+rule = "provider's own API list price"
+note = "Agrees with OpenRouter mistralai/mistral-large-4-0 (0.0000007 / 0.00000007 / 0.0000021 per token)."
+
+[prices.mistral-medium-latest]
+match = ["mistralmediumlatest"]
+input = 1.50
+cached_input = 1.50
+output = 7.50
+source = "https://docs.mistral.ai/inference/pricing (Mistral Medium 3.5, the model mistral-medium-latest names: Input 1.5 / Output 7.5 per M tokens, no cached-input price published), fetched 2026-11-30"
+checked = "2026-11-30"
+status = "confirmed"
+rule = "provider's own API list price"
+note = "Deprecated since 31 Oct 2026 (model card) but still the model behind mistral-medium-latest. No cached-input rate exists on Mistral's page or on OpenRouter, so cached_input equals input: cache hits bill at the full input rate, which is the absence of a published discount, not an estimate. Agrees with OpenRouter mistralai/mistral-medium-3-5 (1.5 / 7.5, input_cache_read null)."
+
+[prices.zai-glm-5-3-flash]
+match = ["zaiglm53flash", "glm53flash"] # also the opencode free route (z.ai list price is identical)
+input = 0.15
+cached_input = 0.03
+output = 0.50
+source = "https://docs.mistral.ai/inference/pricing (GLM 5.3 Flash: Input 0.15 / Cached input 0.03 / Output 0.5 per M tokens), fetched 2026-11-30"
+checked = "2026-11-30"
+status = "confirmed"
+rule = "provider's own API list price"
+note = "Identical to z.ai's own price (GLM-5.3-Flash 0.15 / 0.03 / 0.50). Must stay above [prices.zai-glm-5-3]."
+
+[prices.zai-glm-5-3]
+match = ["zaiglm53max", "zaiglm53"]
+input = 1.40
+cached_input = 0.14
+output = 4.40
+source = "https://docs.mistral.ai/inference/pricing (GLM 5.3: Input 1.4 / Cached input 0.14 / Output 4.4 per M tokens), fetched 2026-11-30"
+checked = "2026-11-30"
+status = "confirmed"
+rule = "provider's own API list price"
+note = "Mistral's cached-input rate is cheaper than z.ai's own (z.ai: 1.4 / 0.26 / 4.4). The extra match token \"zaiglm53\" is a robustness fix: the old \"zaiglm53max\" matched only names ending in -max and returned no entry for a bare \"zai-glm-5-3\". OpenRouter z-ai/glm-5.3 lists 0.0699 / 1.4, contradicting both makers - treated as an OpenRouter anomaly, not used."
+
+[prices.muse-ember-1-1]
+match = ["museember11"]
+input = 0.07
+cached_input = 0.002
+output = 0.35
+source = "https://openrouter.ai/api/v1/models (meta/muse-ember-1.1: pricing.prompt 0.07, pricing.input_cache_read 0.002, pricing.completion 0.35 per M tokens)"
+checked = "2026-12-17"
+status = "third-party list price"
+rule = "no Meta price page checked; the muse CLI reports tokens only, so the cap uses this list price"
+note = "muse exec's run.usage event reports tokens per model and no cost. The reasoning tier (max) does not change the token price."

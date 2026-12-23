@@ -1,0 +1,4653 @@
+{
+  "generatedBy": "tools/sweep_oracle.cjs",
+  "pinsLoadedFrom": "rust_games/dune_imperium/bridge.cjs",
+  "pinsVerified": 4,
+  "engineTheme": "starfall",
+  "seats": 4,
+  "mode": "base",
+  "boardSpaces": [
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "cities",
+      "id": 0,
+      "image": "/assets/concord/art-v2/aster-quay.webp",
+      "key": "arrakeen",
+      "makerBonus": 0,
+      "name": "Aster Quay",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 1,
+        "solari": 0,
+        "spice": 0,
+        "troops": 1,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "cities",
+      "id": 1,
+      "image": "/assets/concord/art-v2/cinderport.webp",
+      "key": "carthag",
+      "makerBonus": 0,
+      "name": "Cinderport",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 1,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 4, "water": 0 },
+      "faction": "emperor",
+      "icon": "emperor",
+      "id": 2,
+      "image": "/assets/concord/art-v2/closed-council.webp",
+      "key": "conspire",
+      "makerBonus": 0,
+      "name": "Closed Council",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 5,
+        "spice": 0,
+        "troops": 2,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": "spacing_guild",
+      "icon": "spacing_guild",
+      "id": 3,
+      "image": "/assets/concord/art-v2/passage-writ.webp",
+      "key": "foldspace",
+      "makerBonus": 0,
+      "name": "Passage Writ",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 2 },
+      "faction": null,
+      "icon": "spice_trade",
+      "id": 4,
+      "image": "/assets/concord/art-v2/the-glass-waste.webp",
+      "key": "the_great_flat",
+      "makerBonus": 0,
+      "name": "The Glass Waste",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 3,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 1 },
+      "faction": null,
+      "icon": "spice_trade",
+      "id": 5,
+      "image": "/assets/concord/art-v2/copper-reach.webp",
+      "key": "hagga_basin",
+      "makerBonus": 0,
+      "name": "Copper Reach",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 2,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "landsraad",
+      "id": 6,
+      "image": "/assets/concord/art-v2/speakers-court.webp",
+      "key": "hall_of_oratory",
+      "makerBonus": 0,
+      "name": "Speakers' Court",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 1,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 1 },
+      "faction": "fremen",
+      "icon": "fremen",
+      "id": 7,
+      "image": "/assets/concord/art-v2/caravan-muster.webp",
+      "key": "hardy_warriors",
+      "makerBonus": 0,
+      "name": "Caravan Muster",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 2,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 6, "water": 0 },
+      "faction": "spacing_guild",
+      "icon": "spacing_guild",
+      "id": 8,
+      "image": "/assets/concord/art-v2/lattice-carrier.webp",
+      "key": "heighliner",
+      "makerBonus": 0,
+      "name": "Lattice Carrier",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 5,
+        "water": 2
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 5, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "landsraad",
+      "id": 9,
+      "image": "/assets/concord/art-v2/high-assembly.webp",
+      "key": "high_council",
+      "makerBonus": 0,
+      "name": "High Assembly",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "spice_trade",
+      "id": 10,
+      "image": "/assets/concord/art-v2/crown-saltpan.webp",
+      "key": "imperial_basin",
+      "makerBonus": 0,
+      "name": "Crown Saltpan",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 1,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 2, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "landsraad",
+      "id": 11,
+      "image": "/assets/concord/art-v2/strategic-bureau.webp",
+      "key": "mentat",
+      "makerBonus": 0,
+      "name": "Strategic Bureau",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 1,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 4, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "landsraad",
+      "id": 12,
+      "image": "/assets/concord/art-v2/muster-yard.webp",
+      "key": "rally_troops",
+      "makerBonus": 0,
+      "name": "Muster Yard",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 4,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 2 },
+      "faction": null,
+      "icon": "cities",
+      "id": 13,
+      "image": "/assets/concord/art-v2/lithic-observatory.webp",
+      "key": "research_station",
+      "makerBonus": 0,
+      "name": "Lithic Observatory",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 3,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": "bene_gesserit",
+      "icon": "bene_gesserit",
+      "id": 14,
+      "image": "/assets/concord/art-v2/the-closed-archive.webp",
+      "key": "secrets",
+      "makerBonus": 0,
+      "name": "The Closed Archive",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "spice_trade",
+      "id": 15,
+      "image": "/assets/concord/art-v2/charter-office.webp",
+      "key": "secure_contract",
+      "makerBonus": 0,
+      "name": "Charter Office",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 3,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 2, "water": 0 },
+      "faction": "bene_gesserit",
+      "icon": "bene_gesserit",
+      "id": 16,
+      "image": "/assets/concord/art-v2/lineage-foundry.webp",
+      "key": "selective_breeding",
+      "makerBonus": 0,
+      "name": "Lineage Foundry",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "spice_trade",
+      "id": 17,
+      "image": "/assets/concord/art-v2/emberstone-exchange.webp",
+      "key": "sell_melange",
+      "makerBonus": 0,
+      "name": "Emberstone Exchange",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "cities",
+      "id": 18,
+      "image": "/assets/concord/art-v2/redoubt-sere.webp",
+      "key": "sietch_tabr",
+      "makerBonus": 0,
+      "name": "Redoubt Sere",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 1,
+        "water": 1
+      }
+    },
+    {
+      "combat": true,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": "fremen",
+      "icon": "fremen",
+      "id": 19,
+      "image": "/assets/concord/art-v2/condenser-workshop.webp",
+      "key": "stillsuits",
+      "makerBonus": 0,
+      "name": "Condenser Workshop",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 1
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 8, "spice": 0, "water": 0 },
+      "faction": null,
+      "icon": "landsraad",
+      "id": 20,
+      "image": "/assets/concord/art-v2/field-command.webp",
+      "key": "swordmaster",
+      "makerBonus": 0,
+      "name": "Field Command",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 0,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    },
+    {
+      "combat": false,
+      "control": null,
+      "cost": { "solari": 0, "spice": 0, "water": 0 },
+      "faction": "emperor",
+      "icon": "emperor",
+      "id": 21,
+      "image": "/assets/concord/art-v2/treasury-steps.webp",
+      "key": "wealth",
+      "makerBonus": 0,
+      "name": "Treasury Steps",
+      "occupiedBy": [],
+      "rewards": {
+        "cards": 0,
+        "solari": 2,
+        "spice": 0,
+        "troops": 0,
+        "water": 0
+      }
+    }
+  ],
+  "boardSpacesLayoutStaticAcrossSeeds": true,
+  "boardSpacesFullStateStaticAcrossSeeds": false,
+  "boardSpacesVariantFields": {
+    "note": "Layout (id/key/name/icon/image/combat/makerBonus/rewards) is static; occupiedBy is dynamic and the Solari cost of some board spaces varies by seed. Per-seed full boardSpaces are in games/seed_<n>_initial.json.",
+    "costVariants": {
+      "high_council": [
+        { "solari": 5, "spice": 0, "water": 0 },
+        { "solari": 4, "spice": 0, "water": 0 }
+      ],
+      "mentat": [
+        { "solari": 2, "spice": 0, "water": 0 },
+        { "solari": 1, "spice": 0, "water": 0 }
+      ],
+      "rally_troops": [
+        { "solari": 4, "spice": 0, "water": 0 },
+        { "solari": 3, "spice": 0, "water": 0 }
+      ],
+      "swordmaster": [
+        { "solari": 8, "spice": 0, "water": 0 },
+        { "solari": 7, "spice": 0, "water": 0 }
+      ]
+    },
+    "occupiedByVaries": true
+  },
+  "reserves": [
+    {
+      "card": {
+        "acquireCost": 0,
+        "agentIcons": [
+          "emperor",
+          "spacing_guild",
+          "bene_gesserit",
+          "fremen",
+          "landsraad",
+          "cities",
+          "spice_trade"
+        ],
+        "agentRewards": {
+          "cards": 1,
+          "solari": 0,
+          "spice": 0,
+          "troops": 0,
+          "water": 0
+        },
+        "faction": null,
+        "id": 7,
+        "image": "/assets/concord/art-v2/passage-writ-card.webp",
+        "key": "foldspace",
+        "name": "Passage Writ",
+        "revealPersuasion": 0,
+        "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+        "revealSwords": 0,
+        "textLines": ["Agent: draw 1 card."]
+      },
+      "count": 6
+    },
+    {
+      "card": {
+        "acquireCost": 2,
+        "agentIcons": ["landsraad", "cities"],
+        "agentRewards": {
+          "cards": 0,
+          "solari": 0,
+          "spice": 0,
+          "troops": 0,
+          "water": 0
+        },
+        "faction": null,
+        "id": 8,
+        "image": "/assets/concord/art-v2/frontier-attach.webp",
+        "key": "arrakis_liaison",
+        "name": "Frontier Attaché",
+        "revealPersuasion": 2,
+        "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+        "revealSwords": 0,
+        "textLines": ["Reveal: gain 2 Authority."]
+      },
+      "count": 8
+    },
+    {
+      "card": {
+        "acquireCost": 9,
+        "agentIcons": [],
+        "agentRewards": {
+          "cards": 0,
+          "solari": 0,
+          "spice": 0,
+          "troops": 0,
+          "water": 0
+        },
+        "faction": null,
+        "id": 9,
+        "image": "/assets/concord/art-v2/emberstone-ascendancy.webp",
+        "key": "the_spice_must_flow",
+        "name": "Emberstone Ascendancy",
+        "revealPersuasion": 0,
+        "revealRewards": { "solari": 0, "spice": 1, "troops": 0, "water": 0 },
+        "revealSwords": 0,
+        "textLines": ["Reveal: gain 1 Emberstone.", "Acquire: gain 1 Renown."]
+      },
+      "count": 10
+    }
+  ],
+  "reservesStaticAcrossSeeds": true,
+  "starterDeckComposition": [
+    { "key": "convincing_argument", "count": 2 },
+    { "key": "dagger", "count": 2 },
+    { "key": "diplomacy", "count": 1 },
+    { "key": "dune_the_desert_planet", "count": 2 },
+    { "key": "reconnaissance", "count": 1 },
+    { "key": "seek_allies", "count": 1 },
+    { "key": "signet_ring", "count": 1 }
+  ],
+  "starterDeckCompositionIdentical": true,
+  "starterDeckAnnotatedExceptions": [
+    {
+      "seed": 8,
+      "player": 2,
+      "leader": "glossu_the_beast_rabban",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 8,
+      "player": 3,
+      "leader": "countess_ariana_thorvald",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 9,
+      "player": 3,
+      "leader": "helena_richese",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 10,
+      "player": 2,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 10,
+      "player": 3,
+      "leader": "count_ilban_richese",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["diplomacy"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 11,
+      "player": 3,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 12,
+      "player": 3,
+      "leader": "earl_memnon_thorvald",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 14,
+      "player": 3,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 15,
+      "player": 2,
+      "leader": "helena_richese",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 15,
+      "player": 3,
+      "leader": "glossu_the_beast_rabban",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 0,
+        "discard": 0,
+        "trashed": 1,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": [],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 18,
+      "player": 0,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 5,
+        "hand": 5,
+        "played": 0,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 1
+      },
+      "deckKeys": [
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "signet_ring"
+      ],
+      "handKeys": [
+        "seek_allies",
+        "dune_the_desert_planet",
+        "dagger",
+        "convincing_argument",
+        "convincing_argument"
+      ],
+      "playedKeys": [],
+      "topDeckKeys": ["signet_ring"],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 2 }
+      ],
+      "note": "topDeck exposes an extra (peek) card; 11 keys visible, 10 physical starter cards"
+    },
+    {
+      "seed": 22,
+      "player": 1,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 5,
+        "hand": 5,
+        "played": 0,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 1
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "dagger",
+        "diplomacy",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [
+        "dune_the_desert_planet",
+        "convincing_argument",
+        "dune_the_desert_planet",
+        "dagger",
+        "reconnaissance"
+      ],
+      "playedKeys": [],
+      "topDeckKeys": ["dagger"],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 3 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "topDeck exposes an extra (peek) card; 11 keys visible, 10 physical starter cards"
+    },
+    {
+      "seed": 24,
+      "player": 2,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 24,
+      "player": 3,
+      "leader": "earl_memnon_thorvald",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 0,
+        "discard": 0,
+        "trashed": 1,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": [],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 27,
+      "player": 3,
+      "leader": "baron_vladimir_harkonnen",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 29,
+      "player": 2,
+      "leader": "count_ilban_richese",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 29,
+      "player": 3,
+      "leader": "earl_memnon_thorvald",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["diplomacy"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 30,
+      "player": 3,
+      "leader": "helena_richese",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 32,
+      "player": 0,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 5,
+        "hand": 5,
+        "played": 0,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 1
+      },
+      "deckKeys": [
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance"
+      ],
+      "handKeys": [
+        "seek_allies",
+        "convincing_argument",
+        "convincing_argument",
+        "signet_ring",
+        "dagger"
+      ],
+      "playedKeys": [],
+      "topDeckKeys": ["dune_the_desert_planet"],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 3 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "topDeck exposes an extra (peek) card; 11 keys visible, 10 physical starter cards"
+    },
+    {
+      "seed": 36,
+      "player": 1,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 5,
+        "hand": 5,
+        "played": 0,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 1
+      },
+      "deckKeys": [
+        "dagger",
+        "dagger",
+        "dune_the_desert_planet",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "reconnaissance",
+        "diplomacy",
+        "dune_the_desert_planet"
+      ],
+      "playedKeys": [],
+      "topDeckKeys": ["seek_allies"],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 2 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "topDeck exposes an extra (peek) card; 11 keys visible, 10 physical starter cards"
+    },
+    {
+      "seed": 40,
+      "player": 0,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 5,
+        "hand": 5,
+        "played": 0,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 1
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "dagger",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "signet_ring"
+      ],
+      "handKeys": [
+        "seek_allies",
+        "diplomacy",
+        "convincing_argument",
+        "dagger",
+        "reconnaissance"
+      ],
+      "playedKeys": [],
+      "topDeckKeys": ["signet_ring"],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 2 }
+      ],
+      "note": "topDeck exposes an extra (peek) card; 11 keys visible, 10 physical starter cards"
+    },
+    {
+      "seed": 40,
+      "player": 2,
+      "leader": "earl_memnon_thorvald",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 40,
+      "player": 3,
+      "leader": "helena_richese",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["diplomacy"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 42,
+      "player": 2,
+      "leader": "helena_richese",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 42,
+      "player": 3,
+      "leader": "duke_leto_atreides",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["diplomacy"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 43,
+      "player": 3,
+      "leader": "duke_leto_atreides",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 0,
+        "discard": 0,
+        "trashed": 1,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": [],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 44,
+      "player": 3,
+      "leader": "paul_atreides",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies"
+      ],
+      "handKeys": [],
+      "playedKeys": ["signet_ring"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 45,
+      "player": 2,
+      "leader": "glossu_the_beast_rabban",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 45,
+      "player": 3,
+      "leader": "baron_vladimir_harkonnen",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 0,
+        "discard": 0,
+        "trashed": 1,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": [],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 47,
+      "player": 2,
+      "leader": "baron_vladimir_harkonnen",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "diplomacy",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["dune_the_desert_planet"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    },
+    {
+      "seed": 47,
+      "player": 3,
+      "leader": "countess_ariana_thorvald",
+      "zoneKeyCounts": {
+        "deck": 9,
+        "hand": 0,
+        "played": 1,
+        "discard": 0,
+        "trashed": 0,
+        "helenaReserved": 0,
+        "topDeck": 0
+      },
+      "deckKeys": [
+        "convincing_argument",
+        "convincing_argument",
+        "dagger",
+        "dagger",
+        "dune_the_desert_planet",
+        "dune_the_desert_planet",
+        "reconnaissance",
+        "seek_allies",
+        "signet_ring"
+      ],
+      "handKeys": [],
+      "playedKeys": ["diplomacy"],
+      "topDeckKeys": [],
+      "composition": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "includingTopDeck": [
+        { "key": "convincing_argument", "count": 2 },
+        { "key": "dagger", "count": 2 },
+        { "key": "diplomacy", "count": 1 },
+        { "key": "dune_the_desert_planet", "count": 2 },
+        { "key": "reconnaissance", "count": 1 },
+        { "key": "seek_allies", "count": 1 },
+        { "key": "signet_ring", "count": 1 }
+      ],
+      "note": "leader setup placed a starter card in play"
+    }
+  ],
+  "starterDeckNote": "The 10 physical starter cards are always the same multiset; leader setups may place one card in `played`, and Paul Atreides exposes an extra peek card in `topDeck` (11 keys visible). Seats 0-1 are usually dealt 5 deck + 5 hand, seats 2-3 often 10 deck + 0 hand.",
+  "imperiumDeckCountReportedByEngine": 62,
+  "imperiumDeckComposition": [
+    { "key": "arrakis_recruiter", "count": 2 },
+    { "key": "assassination_mission", "count": 2 },
+    { "key": "bene_gesserit_initiate", "count": 2 },
+    { "key": "bene_gesserit_sister", "count": 3 },
+    { "key": "carryall", "count": 1 },
+    { "key": "chani", "count": 1 },
+    { "key": "choam_directorship", "count": 1 },
+    { "key": "crysknife", "count": 1 },
+    { "key": "dr_yueh", "count": 1 },
+    { "key": "duncan_idaho", "count": 1 },
+    { "key": "fedaykin_death_commando", "count": 1 },
+    { "key": "firm_grip", "count": 1 },
+    { "key": "fremen_camp", "count": 2 },
+    { "key": "gene_manipulation", "count": 2 },
+    { "key": "guild_administrator", "count": 2 },
+    { "key": "guild_ambassador", "count": 1 },
+    { "key": "guild_bankers", "count": 1 },
+    { "key": "gun_thopter", "count": 1 },
+    { "key": "gurney_halleck", "count": 1 },
+    { "key": "imperial_spy", "count": 1 },
+    { "key": "kwisatz_haderach", "count": 1 },
+    { "key": "lady_jessica", "count": 1 },
+    { "key": "liet_kynes", "count": 1 },
+    { "key": "missionaria_protectiva", "count": 2 },
+    { "key": "opulence", "count": 1 },
+    { "key": "other_memory", "count": 1 },
+    { "key": "piter_de_vries", "count": 1 },
+    { "key": "power_play", "count": 3 },
+    { "key": "reverend_mother_mohiam", "count": 1 },
+    { "key": "sardaukar_infantry", "count": 1 },
+    { "key": "sardaukar_legion", "count": 2 },
+    { "key": "scout", "count": 2 },
+    { "key": "shifting_allegiances", "count": 2 },
+    { "key": "sietch_reverend_mother", "count": 1 },
+    { "key": "smugglers_thopter", "count": 2 },
+    { "key": "space_travel", "count": 2 },
+    { "key": "spice_hunter", "count": 2 },
+    { "key": "spice_smugglers", "count": 2 },
+    { "key": "stilgar", "count": 1 },
+    { "key": "the_voice", "count": 2 },
+    { "key": "thufir_hawat", "count": 1 },
+    { "key": "worm_riders", "count": 2 }
+  ],
+  "imperiumDeckCompositionReliable": true,
+  "imperiumDeckCompositionNote": "Draw-pile composition = full observed 67-card imperium set minus seed 0's initial 5-card row. The engine's imperiumDeckCount=62 counts only the draw pile; the row is separate and seed-dependent. Per-seed initial rows are in games/seed_<n>_initial.json.",
+  "imperiumFullSetComposition": [
+    { "key": "arrakis_recruiter", "count": 2 },
+    { "key": "assassination_mission", "count": 2 },
+    { "key": "bene_gesserit_initiate", "count": 2 },
+    { "key": "bene_gesserit_sister", "count": 3 },
+    { "key": "carryall", "count": 1 },
+    { "key": "chani", "count": 1 },
+    { "key": "choam_directorship", "count": 1 },
+    { "key": "crysknife", "count": 1 },
+    { "key": "dr_yueh", "count": 1 },
+    { "key": "duncan_idaho", "count": 1 },
+    { "key": "fedaykin_death_commando", "count": 2 },
+    { "key": "firm_grip", "count": 1 },
+    { "key": "fremen_camp", "count": 2 },
+    { "key": "gene_manipulation", "count": 2 },
+    { "key": "guild_administrator", "count": 2 },
+    { "key": "guild_ambassador", "count": 1 },
+    { "key": "guild_bankers", "count": 1 },
+    { "key": "gun_thopter", "count": 2 },
+    { "key": "gurney_halleck", "count": 1 },
+    { "key": "imperial_spy", "count": 2 },
+    { "key": "kwisatz_haderach", "count": 1 },
+    { "key": "lady_jessica", "count": 1 },
+    { "key": "liet_kynes", "count": 1 },
+    { "key": "missionaria_protectiva", "count": 2 },
+    { "key": "opulence", "count": 1 },
+    { "key": "other_memory", "count": 1 },
+    { "key": "piter_de_vries", "count": 1 },
+    { "key": "power_play", "count": 3 },
+    { "key": "reverend_mother_mohiam", "count": 1 },
+    { "key": "sardaukar_infantry", "count": 2 },
+    { "key": "sardaukar_legion", "count": 2 },
+    { "key": "scout", "count": 2 },
+    { "key": "shifting_allegiances", "count": 2 },
+    { "key": "sietch_reverend_mother", "count": 1 },
+    { "key": "smugglers_thopter", "count": 2 },
+    { "key": "space_travel", "count": 2 },
+    { "key": "spice_hunter", "count": 2 },
+    { "key": "spice_smugglers", "count": 2 },
+    { "key": "stilgar", "count": 1 },
+    { "key": "test_of_humanity", "count": 1 },
+    { "key": "the_voice", "count": 2 },
+    { "key": "thufir_hawat", "count": 1 },
+    { "key": "worm_riders", "count": 2 }
+  ],
+  "imperiumFullSetSum": 67,
+  "imperiumInitialRowSeed0": [
+    "fedaykin_death_commando",
+    "sardaukar_infantry",
+    "test_of_humanity",
+    "imperial_spy",
+    "gun_thopter"
+  ],
+  "imperiumObservedLowerBounds": [
+    { "key": "arrakis_recruiter", "count": 2 },
+    { "key": "assassination_mission", "count": 2 },
+    { "key": "bene_gesserit_initiate", "count": 2 },
+    { "key": "bene_gesserit_sister", "count": 3 },
+    { "key": "carryall", "count": 1 },
+    { "key": "chani", "count": 1 },
+    { "key": "choam_directorship", "count": 1 },
+    { "key": "crysknife", "count": 1 },
+    { "key": "dr_yueh", "count": 1 },
+    { "key": "duncan_idaho", "count": 1 },
+    { "key": "fedaykin_death_commando", "count": 2 },
+    { "key": "firm_grip", "count": 1 },
+    { "key": "fremen_camp", "count": 2 },
+    { "key": "gene_manipulation", "count": 2 },
+    { "key": "guild_administrator", "count": 2 },
+    { "key": "guild_ambassador", "count": 1 },
+    { "key": "guild_bankers", "count": 1 },
+    { "key": "gun_thopter", "count": 2 },
+    { "key": "gurney_halleck", "count": 1 },
+    { "key": "imperial_spy", "count": 2 },
+    { "key": "kwisatz_haderach", "count": 1 },
+    { "key": "lady_jessica", "count": 1 },
+    { "key": "liet_kynes", "count": 1 },
+    { "key": "missionaria_protectiva", "count": 2 },
+    { "key": "opulence", "count": 1 },
+    { "key": "other_memory", "count": 1 },
+    { "key": "piter_de_vries", "count": 1 },
+    { "key": "power_play", "count": 3 },
+    { "key": "reverend_mother_mohiam", "count": 1 },
+    { "key": "sardaukar_infantry", "count": 2 },
+    { "key": "sardaukar_legion", "count": 2 },
+    { "key": "scout", "count": 2 },
+    { "key": "shifting_allegiances", "count": 2 },
+    { "key": "sietch_reverend_mother", "count": 1 },
+    { "key": "smugglers_thopter", "count": 2 },
+    { "key": "space_travel", "count": 2 },
+    { "key": "spice_hunter", "count": 2 },
+    { "key": "spice_smugglers", "count": 2 },
+    { "key": "stilgar", "count": 1 },
+    { "key": "test_of_humanity", "count": 1 },
+    { "key": "the_voice", "count": 2 },
+    { "key": "thufir_hawat", "count": 1 },
+    { "key": "worm_riders", "count": 2 }
+  ],
+  "intrigueDeckCountReportedByEngine": 40,
+  "intrigueDeckComposition": [
+    { "key": "allied_armada", "count": 1 },
+    { "key": "ambush", "count": 2 },
+    { "key": "bindu_suspension", "count": 1 },
+    { "key": "bribery", "count": 1 },
+    { "key": "bypass_protocol", "count": 1 },
+    { "key": "calculated_hire", "count": 1 },
+    { "key": "charisma", "count": 1 },
+    { "key": "choam_shares", "count": 1 },
+    { "key": "corner_the_market", "count": 1 },
+    { "key": "councilor_s_dispensation", "count": 1 },
+    { "key": "demand_respect", "count": 1 },
+    { "key": "dispatch_an_envoy", "count": 2 },
+    { "key": "double_cross", "count": 1 },
+    { "key": "favored_subject", "count": 1 },
+    { "key": "guild_authorization", "count": 1 },
+    { "key": "infiltrate", "count": 1 },
+    { "key": "know_their_ways", "count": 1 },
+    { "key": "master_tactician", "count": 3 },
+    { "key": "plans_within_plans", "count": 1 },
+    { "key": "poison_snooper", "count": 2 },
+    { "key": "private_army", "count": 2 },
+    { "key": "rapid_mobilization", "count": 1 },
+    { "key": "recruitment_mission", "count": 1 },
+    { "key": "refocus", "count": 1 },
+    { "key": "reinforcements", "count": 1 },
+    { "key": "secret_of_the_sisterhood", "count": 1 },
+    { "key": "staged_incident", "count": 1 },
+    { "key": "the_sleeper_must_awaken", "count": 1 },
+    { "key": "tiebreaker", "count": 1 },
+    { "key": "to_the_victor", "count": 1 },
+    { "key": "urgent_mission", "count": 1 },
+    { "key": "water_of_life", "count": 1 },
+    { "key": "water_peddlers_union", "count": 1 },
+    { "key": "windfall", "count": 1 }
+  ],
+  "intrigueDeckCompositionReliable": true,
+  "intrigueObservedLowerBounds": [
+    { "key": "allied_armada", "count": 1 },
+    { "key": "ambush", "count": 1 },
+    { "key": "bindu_suspension", "count": 1 },
+    { "key": "bribery", "count": 1 },
+    { "key": "bypass_protocol", "count": 1 },
+    { "key": "calculated_hire", "count": 1 },
+    { "key": "charisma", "count": 1 },
+    { "key": "choam_shares", "count": 1 },
+    { "key": "corner_the_market", "count": 1 },
+    { "key": "councilor_s_dispensation", "count": 1 },
+    { "key": "demand_respect", "count": 1 },
+    { "key": "dispatch_an_envoy", "count": 1 },
+    { "key": "double_cross", "count": 1 },
+    { "key": "favored_subject", "count": 1 },
+    { "key": "guild_authorization", "count": 1 },
+    { "key": "infiltrate", "count": 1 },
+    { "key": "know_their_ways", "count": 1 },
+    { "key": "master_tactician", "count": 1 },
+    { "key": "plans_within_plans", "count": 1 },
+    { "key": "poison_snooper", "count": 1 },
+    { "key": "private_army", "count": 2 },
+    { "key": "rapid_mobilization", "count": 1 },
+    { "key": "recruitment_mission", "count": 1 },
+    { "key": "refocus", "count": 1 },
+    { "key": "reinforcements", "count": 1 },
+    { "key": "secret_of_the_sisterhood", "count": 1 },
+    { "key": "staged_incident", "count": 1 },
+    { "key": "the_sleeper_must_awaken", "count": 1 },
+    { "key": "tiebreaker", "count": 1 },
+    { "key": "to_the_victor", "count": 1 },
+    { "key": "urgent_mission", "count": 1 },
+    { "key": "water_of_life", "count": 1 },
+    { "key": "water_peddlers_union", "count": 1 },
+    { "key": "windfall", "count": 1 }
+  ],
+  "intrigueDeckCompositionNote": "Lower bounds from observed completed plays plus current hands before deck exhaustion; 40 observed copies match the 40-card deck. See intrigue_witness and intrigue_evidence.cjs.",
+  "compositionMethod": "max simultaneously visible instances of a key in any one state across all swept games; topDeck is a peek duplicate and is excluded; hidden cards cannot be counted",
+  "conflicts": {
+    "battle_for_arrakeen": {
+      "key": "battle_for_arrakeen",
+      "name": "Battle for Aster Quay",
+      "index": 14,
+      "tier": 3,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 2 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 2,
+          "water": 0
+        },
+        {
+          "choiceChoose": 2,
+          "choiceOptionCount": 3,
+          "choiceText": "draw 1 Scheme, gain 2 Emberstone, or gain 3 Crowns",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 0,
+          "text": "choose 2 of draw 1 Scheme, gain 2 Emberstone, or gain 3 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns; draw 1 Scheme",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 2,
+      "sightings": 390
+    },
+    "battle_for_carthag": {
+      "key": "battle_for_carthag",
+      "name": "Battle for Cinderport",
+      "index": 15,
+      "tier": 3,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 2 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 2,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 3,
+          "text": "gain 3 Emberstone; draw 1 Scheme",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 3,
+          "text": "gain 3 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 439
+    },
+    "battle_for_imperial_basin": {
+      "key": "battle_for_imperial_basin",
+      "name": "Battle for the Crown Saltpan",
+      "index": 16,
+      "tier": 3,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 2 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 2,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 5,
+          "text": "gain 5 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 3,
+          "text": "gain 3 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 372
+    },
+    "cloak_and_dagger": {
+      "key": "cloak_and_dagger",
+      "name": "The Unseen War",
+      "index": 4,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 1,
+          "factionInfluenceAmount": 1,
+          "intrigue": 2,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "draw 2 Scheme cards; gain 1 Influence with a chosen Faction",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone; draw 1 Scheme",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 1,
+          "choiceOptionCount": 2,
+          "choiceText": "draw 1 Scheme or gain 1 Emberstone",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 0,
+          "text": "choose 1 of draw 1 Scheme or gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 404
+    },
+    "desert_power": {
+      "key": "desert_power",
+      "name": "The Frontier Rises",
+      "index": 5,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Renown; gain 1 Condensate",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 1,
+          "water": 1
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Condensate; gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 1
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 333
+    },
+    "grand_vision": {
+      "key": "grand_vision",
+      "name": "A New Hegemony",
+      "index": 17,
+      "tier": 3,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 1,
+          "factionInfluenceAmount": 2,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "draw 1 Scheme; gain 2 Influence with a chosen Faction",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 3,
+          "text": "gain 3 Emberstone; draw 1 Scheme",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 3,
+          "text": "gain 3 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 3,
+      "sightings": 362
+    },
+    "guild_bank_raid": {
+      "key": "guild_bank_raid",
+      "name": "Passage Vault Raid",
+      "index": 6,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 6,
+          "spice": 0,
+          "text": "gain 6 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 4,
+          "spice": 0,
+          "text": "gain 4 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 4,
+      "sightings": 309
+    },
+    "machinations": {
+      "key": "machinations",
+      "name": "Competing Designs",
+      "index": 7,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 2,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Influence with two chosen Factions",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 1 Condensate; gain 2 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 1
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Condensate",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 1
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 526
+    },
+    "raid_stockpiles": {
+      "key": "raid_stockpiles",
+      "name": "Seize the Stores",
+      "index": 8,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 3,
+          "text": "gain 3 Emberstone; draw 1 Scheme",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 2,
+          "text": "gain 2 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 1,
+      "sightings": 315
+    },
+    "secure_imperial_basin": {
+      "key": "secure_imperial_basin",
+      "name": "Hold the Crown Saltpan",
+      "index": 9,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 1,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 2 Condensate",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 2
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Condensate",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 1
+        }
+      ],
+      "firstSeed": 1,
+      "sightings": 336
+    },
+    "siege_of_arrakeen": {
+      "key": "siege_of_arrakeen",
+      "name": "Siege of Aster Quay",
+      "index": 10,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 1,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 4,
+          "spice": 0,
+          "text": "gain 4 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 1,
+      "sightings": 428
+    },
+    "siege_of_carthag": {
+      "key": "siege_of_carthag",
+      "name": "Siege of Cinderport",
+      "index": 11,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 1,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone; draw 1 Scheme",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 310
+    },
+    "skirmish_i": {
+      "key": "skirmish_i",
+      "name": "Border Clash",
+      "index": 0,
+      "tier": 1,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 1,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns; gain 1 Influence with a chosen Faction",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 3,
+          "spice": 0,
+          "text": "gain 3 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 3,
+      "sightings": 203
+    },
+    "skirmish_ii": {
+      "key": "skirmish_ii",
+      "name": "Quayside Clash",
+      "index": 1,
+      "tier": 1,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 1,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone; gain 1 Influence with a chosen Faction",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 2,
+          "text": "gain 2 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 210
+    },
+    "skirmish_iii": {
+      "key": "skirmish_iii",
+      "name": "Ridge Clash",
+      "index": 2,
+      "tier": 1,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 1,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Condensate",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 1
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 2,
+      "sightings": 222
+    },
+    "skirmish_iiii": {
+      "key": "skirmish_iiii",
+      "name": "Crossing Clash",
+      "index": 3,
+      "tier": 1,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Renown",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 1,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns; recruit 1 Cohort",
+          "trashCards": 0,
+          "troops": 1,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 9,
+      "sightings": 95
+    },
+    "sort_through_the_chaos": {
+      "key": "sort_through_the_chaos",
+      "name": "Order from Ruin",
+      "index": 12,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": true,
+          "rank": 1,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns; draw 1 Scheme; take the temporary Analyst next round",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 1,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns; draw 1 Scheme",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 2,
+          "spice": 0,
+          "text": "gain 2 Crowns",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 1,
+      "sightings": 426
+    },
+    "terrible_purpose": {
+      "key": "terrible_purpose",
+      "name": "The Final Mandate",
+      "index": 13,
+      "tier": 2,
+      "rewards": [
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 1,
+          "solari": 0,
+          "spice": 0,
+          "text": "gain 1 Renown; trash 1 card",
+          "trashCards": 1,
+          "troops": 0,
+          "vp": 1,
+          "water": 0
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 2,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Condensate; gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 1
+        },
+        {
+          "choiceChoose": 0,
+          "choiceOptionCount": 0,
+          "choiceText": "",
+          "factionChoices": 0,
+          "factionInfluenceAmount": 1,
+          "intrigue": 0,
+          "mentatNextRound": false,
+          "rank": 3,
+          "solari": 0,
+          "spice": 1,
+          "text": "gain 1 Emberstone",
+          "trashCards": 0,
+          "troops": 0,
+          "vp": 0,
+          "water": 0
+        }
+      ],
+      "firstSeed": 0,
+      "sightings": 399
+    }
+  },
+  "leaders": {
+    "baron_vladimir_harkonnen": {
+      "key": "baron_vladimir_harkonnen",
+      "name": "Regent Maelis",
+      "passive": {
+        "name": "Standing ability",
+        "text": "During setup, secretly choose two Factions. The first time you deploy 4 or more troops in a single turn, gain 1 Influence with each chosen Faction."
+      },
+      "signet": {
+        "name": "Seal ability",
+        "text": "Pay 1 Solari to draw an Intrigue card."
+      },
+      "engineName": "Regent Maelis",
+      "observedInSweep": true
+    },
+    "count_ilban_richese": {
+      "key": "count_ilban_richese",
+      "name": "Foundry Lord Corven",
+      "passive": {
+        "name": "Standing ability",
+        "text": "When you send an Agent to a board space that costs Solari, draw a card."
+      },
+      "signet": { "name": "Seal ability", "text": "Gain 1 Solari." },
+      "engineName": "Foundry Lord Corven",
+      "observedInSweep": true
+    },
+    "countess_ariana_thorvald": {
+      "key": "countess_ariana_thorvald",
+      "name": "Ambassador Ivara",
+      "passive": {
+        "name": "Standing ability",
+        "text": "Whenever you harvest spice, gain 1 less and draw a card."
+      },
+      "signet": { "name": "Seal ability", "text": "Gain 1 Water." },
+      "engineName": "Ambassador Ivara",
+      "observedInSweep": true
+    },
+    "duke_leto_atreides": {
+      "key": "duke_leto_atreides",
+      "name": "Admiral Sevran",
+      "passive": {
+        "name": "Standing ability",
+        "text": "Sending an Agent to a Landsraad board space costs you 1 Solari less."
+      },
+      "signet": {
+        "name": "Seal ability",
+        "text": "Pay 1 Spice to gain 1 Influence with a Faction where an opponent has more Influence than you."
+      },
+      "engineName": "Admiral Sevran",
+      "observedInSweep": true
+    },
+    "earl_memnon_thorvald": {
+      "key": "earl_memnon_thorvald",
+      "name": "Chancellor Odran",
+      "passive": {
+        "name": "Standing ability",
+        "text": "When you take your seat on the High Council, gain 1 Influence with a Faction of your choice."
+      },
+      "signet": { "name": "Seal ability", "text": "Gain 1 Spice." },
+      "engineName": "Chancellor Odran",
+      "observedInSweep": true
+    },
+    "glossu_the_beast_rabban": {
+      "key": "glossu_the_beast_rabban",
+      "name": "Warden Torvek",
+      "passive": {
+        "name": "Standing ability",
+        "text": "Begin the game with 1 extra Spice and 1 extra Solari."
+      },
+      "signet": {
+        "name": "Seal ability",
+        "text": "Recruit 1 troop, or 2 troops if you hold an Alliance."
+      },
+      "engineName": "Warden Torvek",
+      "observedInSweep": true
+    },
+    "helena_richese": {
+      "key": "helena_richese",
+      "name": "Spymaster Iseld",
+      "passive": {
+        "name": "Standing ability",
+        "text": "Enemy Agents do not block your Agents at Landsraad or City board spaces."
+      },
+      "signet": {
+        "name": "Seal ability",
+        "text": "Remove and replace a card in the Imperium Row. During your Reveal turn this round, you may acquire the removed card for 1 less."
+      },
+      "engineName": "Spymaster Iseld",
+      "observedInSweep": true
+    },
+    "paul_atreides": {
+      "key": "paul_atreides",
+      "name": "Navigator Kesra",
+      "passive": {
+        "name": "Standing ability",
+        "text": "You may always look at the top card of your deck."
+      },
+      "signet": { "name": "Seal ability", "text": "Draw a card." },
+      "engineName": "Navigator Kesra",
+      "observedInSweep": true
+    }
+  },
+  "catalogueCountsFromConcordData": {
+    "imperium": 44,
+    "intrigue": 34,
+    "leader": 8,
+    "conflict": 18,
+    "other": 10,
+    "location": 22
+  },
+  "cardCatalogueAliases": { "smuggler_s_thopter": "smugglers_thopter" },
+  "cardCatalogue": {
+    "imperium": {
+      "arrakis_recruiter": {
+        "key": "arrakis_recruiter",
+        "name": "Quay Musterer",
+        "acquireCost": 2,
+        "agentIcons": ["cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 1
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "assassination_mission": {
+        "key": "assassination_mission",
+        "name": "The Quiet Warrant",
+        "acquireCost": 1,
+        "agentIcons": [],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 1, "troops": 0 }
+      },
+      "bene_gesserit_initiate": {
+        "key": "bene_gesserit_initiate",
+        "name": "Archive Novice",
+        "acquireCost": 3,
+        "agentIcons": ["landsraad", "cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 1,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "bene_gesserit_sister": {
+        "key": "bene_gesserit_sister",
+        "name": "Archive Adept",
+        "acquireCost": 3,
+        "agentIcons": ["bene_gesserit", "landsraad"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "carryall": {
+        "key": "carryall",
+        "name": "Freight Gantry",
+        "acquireCost": 5,
+        "agentIcons": ["spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 1, "solari": 0, "troops": 0 }
+      },
+      "chani": {
+        "key": "chani",
+        "name": "Rhea of the Salt Roads",
+        "acquireCost": 5,
+        "agentIcons": ["fremen", "cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "choam_directorship": {
+        "key": "choam_directorship",
+        "name": "Exchange Mandate",
+        "acquireCost": 8,
+        "agentIcons": [],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 3, "troops": 0 }
+      },
+      "crysknife": {
+        "key": "crysknife",
+        "name": "Glass Sabre",
+        "acquireCost": 3,
+        "agentIcons": ["fremen", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 1,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "dr_yueh": {
+        "key": "dr_yueh",
+        "name": "Surgeon Emon",
+        "acquireCost": 1,
+        "agentIcons": ["cities"],
+        "agentRewards": {
+          "cards": 1,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "duncan_idaho": {
+        "key": "duncan_idaho",
+        "name": "Captain Sovan",
+        "acquireCost": 4,
+        "agentIcons": ["cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 2,
+        "revealRewards": { "water": 1, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "fedaykin_death_commando": {
+        "key": "fedaykin_death_commando",
+        "name": "Salt Road Vanguard",
+        "acquireCost": 3,
+        "agentIcons": ["cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "firm_grip": {
+        "key": "firm_grip",
+        "name": "Iron Mandate",
+        "acquireCost": 4,
+        "agentIcons": ["emperor", "landsraad"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "fremen_camp": {
+        "key": "fremen_camp",
+        "name": "Caravan Encampment",
+        "acquireCost": 4,
+        "agentIcons": ["spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "gene_manipulation": {
+        "key": "gene_manipulation",
+        "name": "Lineage Laboratory",
+        "acquireCost": 3,
+        "agentIcons": ["landsraad", "cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "guild_administrator": {
+        "key": "guild_administrator",
+        "name": "Passage Registrar",
+        "acquireCost": 2,
+        "agentIcons": ["spacing_guild", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "guild_ambassador": {
+        "key": "guild_ambassador",
+        "name": "Passage Emissary",
+        "acquireCost": 4,
+        "agentIcons": ["landsraad"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "guild_bankers": {
+        "key": "guild_bankers",
+        "name": "Passage Creditors",
+        "acquireCost": 3,
+        "agentIcons": ["emperor", "spacing_guild", "landsraad"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "gun_thopter": {
+        "key": "gun_thopter",
+        "name": "Gunship Kestrel",
+        "acquireCost": 4,
+        "agentIcons": ["cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 3,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "gurney_halleck": {
+        "key": "gurney_halleck",
+        "name": "Marshal Beren",
+        "acquireCost": 6,
+        "agentIcons": ["cities"],
+        "agentRewards": {
+          "cards": 1,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 2
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "imperial_spy": {
+        "key": "imperial_spy",
+        "name": "Court Listener",
+        "acquireCost": 2,
+        "agentIcons": ["emperor"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "kwisatz_haderach": {
+        "key": "kwisatz_haderach",
+        "name": "The Convergence Scholar",
+        "acquireCost": 8,
+        "agentIcons": [
+          "emperor",
+          "spacing_guild",
+          "bene_gesserit",
+          "fremen",
+          "landsraad",
+          "cities",
+          "spice_trade"
+        ],
+        "agentRewards": {
+          "cards": 1,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "lady_jessica": {
+        "key": "lady_jessica",
+        "name": "Archivist Neris",
+        "acquireCost": 7,
+        "agentIcons": ["bene_gesserit", "landsraad", "cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 2,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 3,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "liet_kynes": {
+        "key": "liet_kynes",
+        "name": "Ecologist Orin",
+        "acquireCost": 5,
+        "agentIcons": ["fremen", "cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "missionaria_protectiva": {
+        "key": "missionaria_protectiva",
+        "name": "Doctrine of Shelter",
+        "acquireCost": 1,
+        "agentIcons": ["cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "opulence": {
+        "key": "opulence",
+        "name": "Gilded Reception",
+        "acquireCost": 6,
+        "agentIcons": ["emperor"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 3,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "other_memory": {
+        "key": "other_memory",
+        "name": "Ancestral Record",
+        "acquireCost": 4,
+        "agentIcons": ["cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "piter_de_vries": {
+        "key": "piter_de_vries",
+        "name": "Ciphermaster Vey",
+        "acquireCost": 5,
+        "agentIcons": ["landsraad", "cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 3,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "power_play": {
+        "key": "power_play",
+        "name": "Double Mandate",
+        "acquireCost": 5,
+        "agentIcons": ["emperor", "spacing_guild", "bene_gesserit", "fremen"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "reverend_mother_mohiam": {
+        "key": "reverend_mother_mohiam",
+        "name": "First Curator Salka",
+        "acquireCost": 6,
+        "agentIcons": ["emperor", "bene_gesserit"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 2, "solari": 0, "troops": 0 }
+      },
+      "sardaukar_infantry": {
+        "key": "sardaukar_infantry",
+        "name": "Bronze Guard",
+        "acquireCost": 1,
+        "agentIcons": [],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 2,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "sardaukar_legion": {
+        "key": "sardaukar_legion",
+        "name": "Bronze Cohort",
+        "acquireCost": 5,
+        "agentIcons": ["emperor", "landsraad"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 2
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "scout": {
+        "key": "scout",
+        "name": "Ridge Surveyor",
+        "acquireCost": 1,
+        "agentIcons": ["cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "shifting_allegiances": {
+        "key": "shifting_allegiances",
+        "name": "A Change of Banners",
+        "acquireCost": 3,
+        "agentIcons": ["landsraad", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "sietch_reverend_mother": {
+        "key": "sietch_reverend_mother",
+        "name": "Caravan Matriarch",
+        "acquireCost": 4,
+        "agentIcons": ["bene_gesserit", "fremen"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 1, "solari": 0, "troops": 0 }
+      },
+      "smugglers_thopter": {
+        "key": "smugglers_thopter",
+        "name": "Contraband Glider",
+        "acquireCost": 4,
+        "agentIcons": ["spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 1, "solari": 0, "troops": 0 }
+      },
+      "space_travel": {
+        "key": "space_travel",
+        "name": "The Long Passage",
+        "acquireCost": 3,
+        "agentIcons": ["spacing_guild"],
+        "agentRewards": {
+          "cards": 1,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "spice_hunter": {
+        "key": "spice_hunter",
+        "name": "Emberstone Prospector",
+        "acquireCost": 2,
+        "agentIcons": ["fremen", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "spice_smugglers": {
+        "key": "spice_smugglers",
+        "name": "Emberstone Runners",
+        "acquireCost": 2,
+        "agentIcons": ["cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 1,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "stilgar": {
+        "key": "stilgar",
+        "name": "Caravan Chief Davan",
+        "acquireCost": 5,
+        "agentIcons": ["fremen", "cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 1,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 3,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "test_of_humanity": {
+        "key": "test_of_humanity",
+        "name": "Trial of Resolve",
+        "acquireCost": 3,
+        "agentIcons": ["bene_gesserit", "landsraad", "cities"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "the_voice": {
+        "key": "the_voice",
+        "name": "Binding Cadence",
+        "acquireCost": 2,
+        "agentIcons": ["cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 2,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "thufir_hawat": {
+        "key": "thufir_hawat",
+        "name": "Strategist Halven",
+        "acquireCost": 5,
+        "agentIcons": [
+          "emperor",
+          "spacing_guild",
+          "bene_gesserit",
+          "fremen",
+          "cities",
+          "spice_trade"
+        ],
+        "agentRewards": {
+          "cards": 1,
+          "water": 0,
+          "spice": 0,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 1,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      },
+      "worm_riders": {
+        "key": "worm_riders",
+        "name": "Siege Engine Pilots",
+        "acquireCost": 6,
+        "agentIcons": ["cities", "spice_trade"],
+        "agentRewards": {
+          "cards": 0,
+          "water": 0,
+          "spice": 2,
+          "solari": 0,
+          "troops": 0
+        },
+        "revealPersuasion": 0,
+        "revealSwords": 0,
+        "revealRewards": { "water": 0, "spice": 0, "solari": 0, "troops": 0 }
+      }
+    },
+    "intrigue": {
+      "allied_armada": {
+        "key": "allied_armada",
+        "name": "Coalition Fleet",
+        "timing": "Scheme",
+        "text": "Combat: if you hold any Alliance, pay 2 Spice for +7 Swords."
+      },
+      "ambush": {
+        "key": "ambush",
+        "name": "Crossfire at Dusk",
+        "timing": "Scheme",
+        "text": "Combat: gain +4 Swords."
+      },
+      "bindu_suspension": {
+        "key": "bindu_suspension",
+        "name": "Measured Pause",
+        "timing": "Scheme",
+        "text": "Plot during an Agent turn: draw 1 card, then end that Agent turn."
+      },
+      "bribery": {
+        "key": "bribery",
+        "name": "An Unmarked Purse",
+        "timing": "Scheme",
+        "text": "Plot: pay 2 Solari to gain 1 Influence with a chosen Faction."
+      },
+      "bypass_protocol": {
+        "key": "bypass_protocol",
+        "name": "Override Writ",
+        "timing": "Scheme",
+        "text": "Plot: acquire a card costing 3 or less to the top of your deck, or pay 2 Spice to acquire one costing 5 or less."
+      },
+      "calculated_hire": {
+        "key": "calculated_hire",
+        "name": "Specialist Retainer",
+        "timing": "Scheme",
+        "text": "Plot: pay 1 Spice to take the temporary Mentat."
+      },
+      "charisma": {
+        "key": "charisma",
+        "name": "Compelling Presence",
+        "timing": "Scheme",
+        "text": "Plot or Reveal: gain +2 Persuasion this round."
+      },
+      "choam_shares": {
+        "key": "choam_shares",
+        "name": "Exchange Holdings",
+        "timing": "Scheme",
+        "text": "Plot: pay 7 Solari to gain 1 Victory Point."
+      },
+      "corner_the_market": {
+        "key": "corner_the_market",
+        "name": "Supply Monopoly",
+        "timing": "Scheme",
+        "text": "Endgame: gain Victory Points from your accumulated Solari."
+      },
+      "councilor_s_dispensation": {
+        "key": "councilor_s_dispensation",
+        "name": "Assembly Exemption",
+        "timing": "Scheme",
+        "text": "Plot: if you hold the High Council seat, gain 2 Spice."
+      },
+      "demand_respect": {
+        "key": "demand_respect",
+        "name": "Recognition Due",
+        "timing": "Scheme",
+        "text": "After you win a conflict: gain 1 Influence with a chosen Faction, or pay 2 Spice to gain 2 Influence instead."
+      },
+      "dispatch_an_envoy": {
+        "key": "dispatch_an_envoy",
+        "name": "Diplomatic Passage",
+        "timing": "Scheme",
+        "text": "Plot during an Agent turn: your next Agent may ignore one blocked Faction space."
+      },
+      "double_cross": {
+        "key": "double_cross",
+        "name": "Broken Compact",
+        "timing": "Scheme",
+        "text": "Plot: pay 1 Solari to remove 1 enemy troop from the conflict and deploy 1 of your troops if available."
+      },
+      "favored_subject": {
+        "key": "favored_subject",
+        "name": "Regent's Guest",
+        "timing": "Scheme",
+        "text": "Plot: gain 1 Influence with Emperor."
+      },
+      "guild_authorization": {
+        "key": "guild_authorization",
+        "name": "Transit Clearance",
+        "timing": "Scheme",
+        "text": "Plot: gain 1 Influence with Spacing Guild."
+      },
+      "infiltrate": {
+        "key": "infiltrate",
+        "name": "Through the Service Gate",
+        "timing": "Scheme",
+        "text": "Plot: your next Agent may ignore one blocked City or Landsraad space."
+      },
+      "know_their_ways": {
+        "key": "know_their_ways",
+        "name": "Customs of the Roads",
+        "timing": "Scheme",
+        "text": "Plot: gain 1 Influence with Fremen."
+      },
+      "master_tactician": {
+        "key": "master_tactician",
+        "name": "Battlefield Calculation",
+        "timing": "Scheme",
+        "text": "Combat: choose +3 Swords or retreat up to 3 troops."
+      },
+      "plans_within_plans": {
+        "key": "plans_within_plans",
+        "name": "Patient Conspiracy",
+        "timing": "Scheme",
+        "text": "Endgame: gain Victory Points based on Intrigue cards played."
+      },
+      "poison_snooper": {
+        "key": "poison_snooper",
+        "name": "Chemical Assay",
+        "timing": "Scheme",
+        "text": "Plot: inspect the top card of your deck; draw it or trash it."
+      },
+      "private_army": {
+        "key": "private_army",
+        "name": "Retained Cohort",
+        "timing": "Scheme",
+        "text": "Combat: pay 2 Spice for +5 Swords."
+      },
+      "rapid_mobilization": {
+        "key": "rapid_mobilization",
+        "name": "Emergency Muster",
+        "timing": "Scheme",
+        "text": "Plot: move any number of troops from garrison to conflict."
+      },
+      "recruitment_mission": {
+        "key": "recruitment_mission",
+        "name": "Muster Commission",
+        "timing": "Scheme",
+        "text": "Plot or Reveal: gain +1 Persuasion this round; your next acquisition may go on top of your deck."
+      },
+      "refocus": {
+        "key": "refocus",
+        "name": "Reordered Priorities",
+        "timing": "Scheme",
+        "text": "Plot: shuffle your discard pile into your deck, then draw 1 card."
+      },
+      "reinforcements": {
+        "key": "reinforcements",
+        "name": "Reserve Column",
+        "timing": "Scheme",
+        "text": "Plot: pay 3 Solari to recruit 3 troops; during Reveal, you may deploy up to 3 of them."
+      },
+      "secret_of_the_sisterhood": {
+        "key": "secret_of_the_sisterhood",
+        "name": "Archive Confidence",
+        "timing": "Scheme",
+        "text": "Plot: gain 1 Influence with Bene Gesserit."
+      },
+      "staged_incident": {
+        "key": "staged_incident",
+        "name": "Manufactured Crisis",
+        "timing": "Scheme",
+        "text": "Combat: return 3 troops from the conflict to supply to gain 1 Victory Point."
+      },
+      "the_sleeper_must_awaken": {
+        "key": "the_sleeper_must_awaken",
+        "name": "The Reserve Unsealed",
+        "timing": "Scheme",
+        "text": "Plot: pay 4 Spice to gain 1 Victory Point."
+      },
+      "tiebreaker": {
+        "key": "tiebreaker",
+        "name": "Decisive Advantage",
+        "timing": "Scheme",
+        "text": "Combat: gain +2 Swords. Endgame: count as +10 Spice for tiebreaks."
+      },
+      "to_the_victor": {
+        "key": "to_the_victor",
+        "name": "Spoils of Victory",
+        "timing": "Scheme",
+        "text": "After you win a conflict: gain 3 Spice."
+      },
+      "urgent_mission": {
+        "key": "urgent_mission",
+        "name": "Immediate Recall",
+        "timing": "Scheme",
+        "text": "Plot: recall one of your placed Agents."
+      },
+      "water_of_life": {
+        "key": "water_of_life",
+        "name": "Restorative Draught",
+        "timing": "Scheme",
+        "text": "Plot: pay 1 Water and 1 Spice to draw 3 cards."
+      },
+      "water_peddlers_union": {
+        "key": "water_peddlers_union",
+        "name": "Cistern Cooperative",
+        "timing": "Scheme",
+        "text": "Plot: gain 1 Water."
+      },
+      "windfall": {
+        "key": "windfall",
+        "name": "Unexpected Dividend",
+        "timing": "Scheme",
+        "text": "Plot: gain 2 Solari."
+      }
+    }
+  },
+  "intrigueCompositionWitnesses": [
+    {
+      "key": "allied_armada",
+      "count": 1,
+      "file": "games/seed_0.jsonl",
+      "step": 35,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "ambush",
+      "count": 2,
+      "file": "games/seed_12.jsonl",
+      "step": 34,
+      "played": 1,
+      "held": 1
+    },
+    {
+      "key": "bindu_suspension",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 15,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "bribery",
+      "count": 1,
+      "file": "games/seed_12.jsonl",
+      "step": 91,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "bypass_protocol",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 16,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "calculated_hire",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 51,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "charisma",
+      "count": 1,
+      "file": "games/seed_0.jsonl",
+      "step": 2,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "choam_shares",
+      "count": 1,
+      "file": "games/seed_0.jsonl",
+      "step": 92,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "corner_the_market",
+      "count": 1,
+      "file": "games/seed_13.jsonl",
+      "step": 19,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "councilor_s_dispensation",
+      "count": 1,
+      "file": "games/seed_10.jsonl",
+      "step": 91,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "demand_respect",
+      "count": 1,
+      "file": "games/seed_18.jsonl",
+      "step": 16,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "dispatch_an_envoy",
+      "count": 2,
+      "file": "games/seed_12.jsonl",
+      "step": 64,
+      "played": 1,
+      "held": 1
+    },
+    {
+      "key": "double_cross",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 78,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "favored_subject",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 43,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "guild_authorization",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 30,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "infiltrate",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 58,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "know_their_ways",
+      "count": 1,
+      "file": "games/seed_11.jsonl",
+      "step": 101,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "master_tactician",
+      "count": 3,
+      "file": "intrigue_witness/seed_68.jsonl",
+      "step": 84,
+      "played": 2,
+      "held": 1
+    },
+    {
+      "key": "plans_within_plans",
+      "count": 1,
+      "file": "games/seed_10.jsonl",
+      "step": 32,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "poison_snooper",
+      "count": 2,
+      "file": "games/seed_22.jsonl",
+      "step": 67,
+      "played": 1,
+      "held": 1
+    },
+    {
+      "key": "private_army",
+      "count": 2,
+      "file": "games/seed_8.jsonl",
+      "step": 95,
+      "played": 0,
+      "held": 2
+    },
+    {
+      "key": "rapid_mobilization",
+      "count": 1,
+      "file": "games/seed_10.jsonl",
+      "step": 61,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "recruitment_mission",
+      "count": 1,
+      "file": "games/seed_10.jsonl",
+      "step": 58,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "refocus",
+      "count": 1,
+      "file": "games/seed_11.jsonl",
+      "step": 74,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "reinforcements",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 92,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "secret_of_the_sisterhood",
+      "count": 1,
+      "file": "games/seed_20.jsonl",
+      "step": 31,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "staged_incident",
+      "count": 1,
+      "file": "games/seed_10.jsonl",
+      "step": 3,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "the_sleeper_must_awaken",
+      "count": 1,
+      "file": "games/seed_0.jsonl",
+      "step": 90,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "tiebreaker",
+      "count": 1,
+      "file": "games/seed_1.jsonl",
+      "step": 94,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "to_the_victor",
+      "count": 1,
+      "file": "games/seed_11.jsonl",
+      "step": 4,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "urgent_mission",
+      "count": 1,
+      "file": "games/seed_12.jsonl",
+      "step": 32,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "water_of_life",
+      "count": 1,
+      "file": "games/seed_0.jsonl",
+      "step": 108,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "water_peddlers_union",
+      "count": 1,
+      "file": "games/seed_0.jsonl",
+      "step": 65,
+      "played": 0,
+      "held": 1
+    },
+    {
+      "key": "windfall",
+      "count": 1,
+      "file": "games/seed_13.jsonl",
+      "step": 45,
+      "played": 0,
+      "held": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[package]
+name = "benchpy"
+version.workspace = true
+edition.workspace = true
+description = "Python bindings (PyO3) for every registered Rust benchmark game"
+
+[lib]
+name = "benchpy"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.29", features = ["extension-module"] }
+benchgame = { path = "../benchgame" }
+# Registered games (one line each; the shared registry list is benchgame::each_rust_game!):
+harmonies = { path = "../harmonies" }
+lotr_duel = { path = "../lotr_duel" }
+dune_native = { path = "../dune_native" }
+# Harmonies evaluation helpers (HarmoniesState.features, .turn_outcomes, ...)
+harmonies_tools = { path = "../harmonies_tools" }

@@ -1,0 +1,397 @@
+diff --git a/src/main/java/core/AbstractGameState.java b/src/main/java/core/AbstractGameState.java
+index 85b348067..b82df95a0 100644
+--- a/src/main/java/core/AbstractGameState.java
++++ b/src/main/java/core/AbstractGameState.java
+@@ -424,6 +424,61 @@ public abstract class AbstractGameState {
+         return s;
+     }
+ 
++    /**
++     * Fast copy used by {@link FastOps} to materialise search-tree children. This is a behavioural
++     * twin of {@link #copy()} (i.e. {@code copy(-1)}, no hidden-information redeterminisation),
++     * with exactly one deviation: the per-player {@link ElapsedCpuChessTimer}s are not copied;
++     * the caller-supplied {@code sharedTimers} array is installed on the copy instead, and may be
++     * shared between many children of the same search. Game rules never read timer state (the
++     * framework only ever increments timers in endPlayerTurn/endRound hooks), so this does not
++     * affect game logic, action legality, scores, RNG streams, or anything else a search can
++     * observe; it only avoids {@code nPlayers} timer copies per search child.
++     *
++     * @param sharedTimers - timer array installed on the copy (may be shared between many copies).
++     * @return - a copy of this game state with the given timers.
++     */
++    AbstractGameState fastSearchCopy(ElapsedCpuChessTimer[] sharedTimers) {
++        AbstractGameState s = _copy(-1);
++        // Copy super class things
++        s.allComponents = allComponents.emptyCopy();
++        s.gameStatus = gameStatus;
++        s.playerResults = playerResults.clone();
++        s.gamePhase = gamePhase;
++        s.coreGameParameters = coreGameParameters;
++        s.tick = tick;
++        s.nPlayers = nPlayers;
++        s.roundCounter = roundCounter;
++        s.turnCounter = turnCounter;
++        s.turnOwner = turnOwner;
++        s.firstPlayer = firstPlayer;
++        // We always branch the RNG on a copy() so that the master RNG
++        // is not called an arbitrary number of times. This is to ensure that all shuffles in the main game are
++        // the same if we start with the same seed
++        s.rnd = new Random(redeterminisationRnd.nextLong());
++
++        if (!coreGameParameters.competitionMode) {
++            s.history = new ArrayList<>(history);
++            s.historyText = new ArrayList<>(historyText);
++            // we do not copy individual actions in history, as these are now dead and should not change
++            // History is for debugging and spectation of games. There is a risk that History might contain information
++            // formally hidden to some participants. For this reason, in COMPETITION_MODE we explicitly do not copy
++            // any history over in case a sneaky agent tries to take advantage of it.
++            // If there is any information only available in History that could legitimately be used, then this should
++            // be incorporated in the game-specific data in GameState where the correct hiding protocols can be enforced.
++        }
++
++        s.actionsInProgress = new Stack<>();
++        actionsInProgress.forEach(
++                a -> s.actionsInProgress.push(a.copy())
++        );
++
++        s.playerTimer = sharedTimers;
++
++        // Update the list of components for ID matching in actions.
++        s.addAllComponents();
++        return s;
++    }
++
+     /**
+      * Used by ForwardModel.next() to log history (very useful for debugging)
+      *
+diff --git a/src/main/java/core/FastOps.java b/src/main/java/core/FastOps.java
+new file mode 100644
+index 000000000..a56d3cad6
+--- /dev/null
++++ b/src/main/java/core/FastOps.java
+@@ -0,0 +1,236 @@
++package core;
++
++import core.actions.AbstractAction;
++import utilities.ElapsedCpuChessTimer;
++
++import java.util.List;
++import java.util.Random;
++
++import static core.CoreConstants.GameResult.*;
++
++/**
++ * Fast search operations for AI players (used from Python via PyTAG/JPype, see tag_games/fastops.py).
++ *
++ * <p>These ops move the per-node work of a forward search (copy the state, apply an action, read
++ * back terminality/current player/scores) into the JVM so that a search does not pay a JNI/JPype
++ * crossing per primitive call. All ops are pure additions: they call exactly the same framework
++ * entry points ({@link AbstractForwardModel#computeAvailableActions}, {@link AbstractForwardModel#next},
++ * game {@code _copy(-1)}) that a bot stepping states one call at a time would use, so a search run
++ * through FastOps reaches the same states, with the same action orders and the same chance
++ * outcomes, as the slow path of copy() + next().
++ *
++ * <p>The one performance-motivated deviation: search children are materialised with
++ * {@link AbstractGameState#fastSearchCopy}, which installs a shared dummy timer array instead of
++ * copying per-player chess timers. Timers are never read by game rules (only incremented by the
++ * framework's endPlayerTurn/endRound hooks), so this is unobservable to game logic and to anything
++ * a bot can inspect, apart from the timer counters themselves. Everything else about a fast child
++ * (game data, RNG branch, component index, history policy, actions in progress) is identical to
++ * {@code copy()}.
++ *
++ * <p>Result arrays: {@link #expand} returns child states in legal-action order (child i = the
++ * result of applying legal action i) plus a flat {@code double[] info} with, per child:
++ * {@code [terminal (0/1), currentPlayer, score_p0..pN, result_p0..pN, (heuristic)?]} where
++ * {@code stride = 2 + 2*nPlayers + (1 if heuristic requested else 0)} and {@code result} is +1 win,
++ * -1 loss, 0 draw/ongoing (same convention as the harness' gameapi.result). Playouts return the
++ * same layout for a single final state, except slot 1 holds the number of ticks played.
++ */
++public class FastOps {
++
++    /** Result of a bulk {@link FastOps#expand} call. */
++    public static class Children {
++        /** Child states in legal-action order; children[i] = state after legal action i. Never null. */
++        public AbstractGameState[] children = new AbstractGameState[0];
++        /**
++         * Flat per-child info array, {@code nChildren * stride} doubles. Per child:
++         * [terminal (0/1), currentPlayer, score_p0..p{n-1}, result_p0..p{n-1}, (heuristic)?].
++         */
++        public double[] info = new double[0];
++        /** Number of children actually materialised (&lt;= nActionsTotal when capped). */
++        public int nChildren = 0;
++        /** Total number of legal actions in the state before any cap was applied. */
++        public int nActionsTotal = 0;
++        /** Number of players in the game. */
++        public int nPlayers = 0;
++        /** Doubles per child in info: 2 + 2*nPlayers (+1 if a heuristic was requested). */
++        public int stride = 0;
++        /** Whether a heuristic value was appended per child. */
++        public boolean hasHeuristic = false;
++    }
++
++    private static final int DEFAULT_PLAYOUT_TICKS = 5000;
++
++    private FastOps() {
++    }
++
++    private static ElapsedCpuChessTimer[] sharedTimers(int nPlayers) {
++        ElapsedCpuChessTimer[] timers = new ElapsedCpuChessTimer[nPlayers];
++        for (int i = 0; i < nPlayers; i++) {
++            timers[i] = new ElapsedCpuChessTimer(0, 0, 0, 0, 0);
++        }
++        return timers;
++    }
++
++    private static void fillInfo(AbstractGameState s, double[] info, int base, int nPlayers,
++                                int heuristicForPlayer, boolean hasHeuristic) {
++        info[base] = s.isGameOver() ? 1.0 : 0.0;
++        info[base + 1] = s.getCurrentPlayer();
++        for (int p = 0; p < nPlayers; p++) {
++            info[base + 2 + p] = s.getGameScore(p);
++        }
++        CoreConstants.GameResult[] results = s.getPlayerResults();
++        for (int p = 0; p < nPlayers; p++) {
++            double v = 0.0;
++            if (results[p] == WIN_GAME) v = 1.0;
++            else if (results[p] == LOSE_GAME) v = -1.0;
++            info[base + 2 + nPlayers + p] = v;
++        }
++        if (hasHeuristic) {
++            info[base + 2 + 2 * nPlayers] = s.getHeuristicScore(heuristicForPlayer);
++        }
++    }
++
++    /**
++     * Materialise every legal action's successor state in one call.
++     *
++     * <p>Equivalent to, per legal action i: {@code child = state.copy(); fm.next(child, actions.get(i));}
++     * then reading child.isGameOver()/getCurrentPlayer()/getGameScore(p)/getPlayerResults()[p].
++     *
++     * @param state              - state to expand (never modified).
++     * @param fm                 - the state's forward model.
++     * @param maxChildren        - if &gt; 0, only the first that many legal actions are materialised
++     *                             (for very wide action spaces, e.g. Dominion buys); 0 = all.
++     * @param heuristicForPlayer - if &gt;= 0, append child.getHeuristicScore(heuristicForPlayer) per child.
++     * @return - children in legal-action order plus the flat info array.
++     */
++    public static Children expand(AbstractGameState state, AbstractForwardModel fm, int maxChildren, int heuristicForPlayer) {
++        List<AbstractAction> actions = fm.computeAvailableActions(state);
++        int nTotal = actions.size();
++        int n = nTotal;
++        if (maxChildren > 0 && maxChildren < n) n = maxChildren;
++
++        Children c = new Children();
++        c.nPlayers = state.getNPlayers();
++        c.hasHeuristic = heuristicForPlayer >= 0;
++        c.stride = 2 + 2 * c.nPlayers + (c.hasHeuristic ? 1 : 0);
++        c.nActionsTotal = nTotal;
++        c.nChildren = n;
++        c.children = new AbstractGameState[n];
++        c.info = new double[n * c.stride];
++
++        ElapsedCpuChessTimer[] timers = sharedTimers(c.nPlayers);
++        for (int i = 0; i < n; i++) {
++            AbstractGameState child = state.fastSearchCopy(timers);
++            fm.next(child, actions.get(i));
++            c.children[i] = child;
++            fillInfo(child, c.info, i * c.stride, c.nPlayers, heuristicForPlayer, c.hasHeuristic);
++        }
++        return c;
++    }
++
++    /**
++     * One fast child: copy of {@code state} with legal action {@code actionIdx} applied.
++     * Equivalent to {@code copy() + next(actions.get(actionIdx))}, minus per-child timer copies.
++     *
++     * @param state     - state to copy (never modified).
++     * @param fm        - the state's forward model.
++     * @param actionIdx - index into fm.computeAvailableActions(state).
++     * @return - the successor state.
++     */
++    public static AbstractGameState child(AbstractGameState state, AbstractForwardModel fm, int actionIdx) {
++        List<AbstractAction> actions = fm.computeAvailableActions(state);
++        if (actionIdx < 0 || actionIdx >= actions.size()) {
++            throw new IllegalArgumentException("Action index " + actionIdx + " out of range [0, " + actions.size() + ")");
++        }
++        AbstractGameState s = state.fastSearchCopy(sharedTimers(state.getNPlayers()));
++        fm.next(s, actions.get(actionIdx));
++        return s;
++    }
++
++    /**
++     * A fast copy of the state without applying any action (same semantics as copy(), minus
++     * per-player timer copies). Useful as a scratch state for in-place simulation/playouts.
++     *
++     * @param state - state to copy (never modified).
++     * @return - an independent copy of the state.
++     */
++    public static AbstractGameState copyFast(AbstractGameState state) {
++        return state.fastSearchCopy(sharedTimers(state.getNPlayers()));
++    }
++
++    /**
++     * Uniform random playout, applied IN PLACE to {@code state} (the state is consumed).
++     * At every tick one action is sampled uniformly from fm.computeAvailableActions(state),
++     * exactly as a Python loop with random.choice(legal_actions) would, until the game is over
++     * or {@code maxTicks} ticks were played (maxTicks &lt;= 0 means the default cap of 5000).
++     *
++     * <p>Sampling uses {@code new java.util.Random(seed)}: the same seed replays the same playout,
++     * but the stream differs from Python's random module (documented in fastops.py).
++     *
++     * @param state              - state to roll out; modified in place.
++     * @param fm                 - the state's forward model.
++     * @param seed               - seed for the action-sampling RNG.
++     * @param maxTicks           - tick budget; &lt;= 0 uses 5000.
++     * @param heuristicForPlayer - if &gt;= 0, append getHeuristicScore(heuristicForPlayer).
++     * @return - [terminal (0/1), ticks played, score_p0..pN, result_p0..pN, (heuristic)?].
++     */
++    public static double[] playout(AbstractGameState state, AbstractForwardModel fm, long seed, int maxTicks, int heuristicForPlayer) {
++        return playoutInternal(state, fm, -1, seed, maxTicks, heuristicForPlayer);
++    }
++
++    /**
++     * As {@link #playout}, but first applies legal action {@code actionIdx} to the state.
++     * This is the flat-Monte-Carlo inner loop (determinise, try action, roll out) in one call.
++     *
++     * @param state              - state to roll out; modified in place.
++     * @param fm                 - the state's forward model.
++     * @param actionIdx          - legal action to apply before rolling out.
++     * @param seed               - seed for the action-sampling RNG.
++     * @param maxTicks           - tick budget; &lt;= 0 uses 5000.
++     * @param heuristicForPlayer - if &gt;= 0, append getHeuristicScore(heuristicForPlayer).
++     * @return - [terminal (0/1), ticks played, score_p0..pN, result_p0..pN, (heuristic)?].
++     */
++    public static double[] playoutAfter(AbstractGameState state, AbstractForwardModel fm, int actionIdx, long seed, int maxTicks, int heuristicForPlayer) {
++        return playoutInternal(state, fm, actionIdx, seed, maxTicks, heuristicForPlayer);
++    }
++
++    private static double[] playoutInternal(AbstractGameState state, AbstractForwardModel fm, int actionIdx,
++                                            long seed, int maxTicks, int heuristicForPlayer) {
++        Random rnd = new Random(seed);
++        if (actionIdx >= 0) {
++            List<AbstractAction> acts = fm.computeAvailableActions(state);
++            if (actionIdx >= acts.size()) {
++                throw new IllegalArgumentException("Action index " + actionIdx + " out of range [0, " + acts.size() + ")");
++            }
++            fm.next(state, acts.get(actionIdx));
++        }
++        int tickBudget = maxTicks > 0 ? maxTicks : DEFAULT_PLAYOUT_TICKS;
++        int ticks = 0;
++        while (state.isNotTerminal() && ticks < tickBudget) {
++            List<AbstractAction> acts = fm.computeAvailableActions(state);
++            if (acts.isEmpty()) break;
++            fm.next(state, acts.get(rnd.nextInt(acts.size())));
++            ticks++;
++        }
++
++        int nP = state.getNPlayers();
++        boolean hasHeuristic = heuristicForPlayer >= 0;
++        int stride = 2 + 2 * nP + (hasHeuristic ? 1 : 0);
++        double[] info = new double[stride];
++        info[0] = state.isGameOver() ? 1.0 : 0.0;
++        info[1] = ticks;
++        for (int p = 0; p < nP; p++) {
++            info[2 + p] = state.getGameScore(p);
++        }
++        CoreConstants.GameResult[] results = state.getPlayerResults();
++        for (int p = 0; p < nP; p++) {
++            double v = 0.0;
++            if (results[p] == WIN_GAME) v = 1.0;
++            else if (results[p] == LOSE_GAME) v = -1.0;
++            info[2 + nP + p] = v;
++        }
++        if (hasHeuristic) {
++            info[2 + 2 * nP] = state.getHeuristicScore(heuristicForPlayer);
++        }
++        return info;
++    }
++}
+diff --git a/src/main/java/games/coltexpress/ColtExpressGameState.java b/src/main/java/games/coltexpress/ColtExpressGameState.java
+index 2cd5febc5..e3f5a60cf 100644
+--- a/src/main/java/games/coltexpress/ColtExpressGameState.java
++++ b/src/main/java/games/coltexpress/ColtExpressGameState.java
+@@ -203,14 +203,15 @@ public class ColtExpressGameState extends AbstractGameStateWithTurnOrder impleme
+ 
+             // Round cards are hidden for subsequent rounds, randomize those
+             // We exclude any visible RoundCard
++            ColtExpressParameters params = (ColtExpressParameters) getGameParameters();
+             List<RoundCard> exclusionList = copy.rounds.getVisibleComponents(playerId).stream()
+                     .filter(Objects::nonNull).collect(toList());
+             for (int i = 0; i < rounds.getSize(); i++) {
+                 if (!rounds.isComponentVisible(i, playerId)) {
+                     if (i == rounds.getSize() - 1) { // last card, so use an End Round Card
+-                        copy.rounds.setComponent(i, randomEndRoundCard((ColtExpressParameters) getGameParameters(), null));
++                        copy.rounds.setComponent(i, randomEndRoundCard(params, redeterminisationRnd));
+                     } else {
+-                        copy.rounds.setComponent(i, getRandomRoundCard((ColtExpressParameters) getGameParameters(), i, exclusionList));
++                        copy.rounds.setComponent(i, getRandomRoundCard(params, exclusionList, redeterminisationRnd));
+                         exclusionList.add(copy.rounds.get(i));
+                     }
+                 }
+@@ -486,12 +487,12 @@ public class ColtExpressGameState extends AbstractGameStateWithTurnOrder impleme
+         return null;
+     }
+ 
+-    private RoundCard getRandomRoundCard(ColtExpressParameters cep, int i, List<RoundCard> exclusionList) {
++    private RoundCard getRandomRoundCard(ColtExpressParameters cep, List<RoundCard> exclusionList, Random rng) {
+         List<String> namesToExclude = exclusionList.stream().map(RoundCard::getComponentName).collect(toList());
+         List<ColtExpressTypes.RegularRoundCard> availableTypes = Arrays.stream(cep.roundCards)
+                 .filter(rc -> !namesToExclude.contains(rc.name())).collect(toList());
+         int nRoundCards = availableTypes.size();
+-        int choice = rnd.nextInt(nRoundCards);
++        int choice = rng.nextInt(nRoundCards);
+         return getRoundCard(availableTypes.get(choice), getNPlayers());
+     }
+ 
+diff --git a/src/main/java/games/monopolydeal/MonopolyDealGameState.java b/src/main/java/games/monopolydeal/MonopolyDealGameState.java
+index 2a9eba102..b5eca4db1 100644
+--- a/src/main/java/games/monopolydeal/MonopolyDealGameState.java
++++ b/src/main/java/games/monopolydeal/MonopolyDealGameState.java
+@@ -113,7 +113,7 @@ public class MonopolyDealGameState extends AbstractGameState {
+             }
+         }
+         if(playerId != -1 && getCoreGameParameters().partialObservable) {
+-            retValue.drawPile.shuffle(rnd);
++            retValue.drawPile.shuffle(redeterminisationRnd);
+             // Redrawing hidden cards into hands
+             for (int p = 0; p < getNPlayers(); p++) {
+                 if (p != playerId) {
+diff --git a/src/test/java/core/SeatViewRandomnessTest.java b/src/test/java/core/SeatViewRandomnessTest.java
+new file mode 100644
+index 000000000..1526b7c32
+--- /dev/null
++++ b/src/test/java/core/SeatViewRandomnessTest.java
+@@ -0,0 +1,33 @@
++package core;
++
++import games.GameType;
++import org.junit.Test;
++
++import static org.junit.Assert.assertEquals;
++
++public class SeatViewRandomnessTest {
++
++    @Test
++    public void coltExpressSeatCopiesPreserveLiveRandomness() {
++        assertSeatCopiesPreserveLiveRandomness(GameType.ColtExpress);
++    }
++
++    @Test
++    public void monopolyDealSeatCopiesPreserveLiveRandomness() {
++        assertSeatCopiesPreserveLiveRandomness(GameType.MonopolyDeal);
++    }
++
++    private void assertSeatCopiesPreserveLiveRandomness(GameType gameType) {
++        long seed = 42;
++        AbstractGameState control = gameType.createGameInstance(2, seed).getGameState();
++        AbstractGameState observed = gameType.createGameInstance(2, seed).getGameState();
++
++        for (int repeat = 0; repeat < 5; repeat++) {
++            observed.copy(0);
++            observed.copy(1);
++        }
++
++        assertEquals("Seat copies advanced the live game's RNG",
++                control.getRnd().nextLong(), observed.getRnd().nextLong());
++    }
++}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BoardGameRSIBench, please cite it."
+title: "BoardGameRSIBench: Can Models Build Other Models That Play Board Games?"
+type: software
+authors:
+  - family-names: Magas
+    given-names: Dmitrii
+repository-code: "https://github.com/eamag/bgrsibench"
+url: "https://bgrsibench.eamag.me"
+license: MIT

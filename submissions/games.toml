@@ -1,0 +1,128 @@
+# Released practice games. Every challenge starts from the shared bot template (bot.py).
+# `id` links to a results page, `play` to a browser opponent, `bgg` to the game's BoardGameGeek
+# page, and `native_code` marks games that allow a compiled Rust extension. Clocks and budgets
+# come from benchmark/config.toml.
+
+[backgammon]
+title = "Backgammon"
+about = "Race your checkers home and bear them off. The dice add luck, so strong play manages risk."
+bgg = "https://boardgamegeek.com/boardgame/2397/backgammon"
+engine = "openspiel"
+game_string = "backgammon"
+information = "perfect"
+id = "backgammon"
+play = true
+
+[harmonies]
+title = "Harmonies"
+about = "Stack coloured tokens into habitats so the animals on your cards can find a home."
+bgg = "https://boardgamegeek.com/boardgame/414317/harmonies"
+engine = "rust"
+rust_name = "harmonies"
+rust_config = "side=A"
+rules = "harmonies/RULES.md"
+information = "imperfect"
+native_code = true
+id = "rs_harmonies"
+play = true
+
+[dune]
+title = "Dune: Imperium"
+about = "Build a deck and place agents to win influence, spice and victory points. Two engine seats join the two players."
+bgg = "https://boardgamegeek.com/boardgame/316554/dune-imperium"
+engine = "rust"
+rust_name = "dune_native"
+rust_config = ""
+rules = "dune_native/RULES.md"
+information = "imperfect"
+id = "rs_dune_native"
+play = true
+
+[lotr_duel]
+title = "Duel for Middle-earth"
+about = "Draft chapter cards. Win with the Ring quest, six Race symbols or a presence in all seven regions."
+bgg = "https://boardgamegeek.com/boardgame/421006/the-lord-of-the-rings-duel-for-middle-earth"
+engine = "rust"
+rust_name = "lotr_duel"
+rust_config = ""
+rules = "lotr_duel/RULES.md"
+information = "imperfect"
+id = "rs_lotr_duel"
+
+[breakthrough]
+title = "Breakthrough"
+about = "Pawns advance on an 8×8 board. Reach the far row or capture every enemy piece to win."
+bgg = "https://boardgamegeek.com/boardgame/3825/breakthrough"
+engine = "openspiel"
+game_string = "breakthrough"
+information = "perfect"
+id = "breakthrough5"
+
+[amazons]
+title = "Amazons"
+about = "Move a queen, then shoot an arrow that blocks a square. The player left without a move loses."
+bgg = "https://boardgamegeek.com/boardgame/2125/amazons"
+engine = "openspiel"
+game_string = "amazons(board_size=8)"
+information = "perfect"
+id = "amazons8"
+
+[clobber]
+title = "Clobber"
+about = "Move a stone onto an adjacent enemy stone to capture it. The player who cannot move loses."
+bgg = "https://boardgamegeek.com/boardgame/23864/clobber"
+engine = "openspiel"
+game_string = "clobber(rows=8,columns=8)"
+information = "perfect"
+id = "clobber88"
+
+[havannah]
+title = "Havannah"
+about = "Connect two corners, connect three edges or close a ring on a hexagonal board."
+bgg = "https://boardgamegeek.com/boardgame/2759/havannah"
+engine = "openspiel"
+game_string = "havannah(board_size=6)"
+information = "perfect"
+id = "havannah6"
+
+[pentago]
+title = "Pentago"
+about = "Place a marble, then twist one quadrant of the board. Five in a row wins."
+bgg = "https://boardgamegeek.com/boardgame/19841/pentago"
+engine = "openspiel"
+game_string = "pentago"
+information = "perfect"
+
+[oware]
+title = "Oware"
+about = "Sow seeds around twelve houses and capture houses that end with two or three seeds."
+bgg = "https://boardgamegeek.com/boardgame/28302/oware"
+engine = "openspiel"
+game_string = "oware"
+information = "perfect"
+
+[ewn]
+title = "EinStein würfelt nicht"
+about = "A die chooses which pieces may move. Reach the far corner or capture every enemy piece."
+bgg = "https://boardgamegeek.com/boardgame/18699/einstein-wurfelt-nicht"
+engine = "openspiel"
+game_string = "einstein_wurfelt_nicht"
+information = "perfect"
+id = "ewn"
+
+[pig]
+title = "Pig"
+about = "Roll as often as you dare. A one loses the points from that turn."
+bgg = "https://boardgamegeek.com/boardgame/161130/pig"
+engine = "openspiel"
+game_string = "pig"
+information = "perfect"
+
+[gin_rummy]
+title = "Gin Rummy"
+about = "Draw and discard to form melds, then knock with little deadwood. Your opponent's hand stays hidden."
+bgg = "https://boardgamegeek.com/boardgame/25574/gin-rummy"
+engine = "openspiel"
+game_string = "gin_rummy"
+information = "imperfect"
+id = "gin_rummy"

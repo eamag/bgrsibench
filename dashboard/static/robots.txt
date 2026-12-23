@@ -1,0 +1,5 @@
+# Search engines and AI assistants are welcome to read the whole site.
+User-agent: *
+Allow: /
+
+Sitemap: https://bgrsibench.eamag.me/sitemap.xml

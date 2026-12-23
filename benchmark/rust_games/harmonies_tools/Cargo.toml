@@ -1,0 +1,8 @@
+[package]
+name = "harmonies_tools"
+version.workspace = true
+edition.workspace = true
+description = "Fast rules-derived position statistics for Harmonies: score breakdown, card progress, cube options, features, turn outcomes"
+
+[dependencies]
+harmonies = { path = "../harmonies" }

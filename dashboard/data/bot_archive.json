@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 8,
+    "traces": 7,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "GLM 5.3",
+    "builds": 7,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "GLM 5.3 Flash",
+    "builds": 7,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "Gemini 3.8 Flash",
+    "builds": 4,
+    "traces": 4,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "Gemini 4 Hydrogen",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 1
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 1
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "Mistral Large 4",
+    "builds": 7,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 3,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "GLM 5.3",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "GLM 5.3 Flash",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Gemini 3.8 Flash",
+    "builds": 4,
+    "traces": 4,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Gemini 4 Hydrogen",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Hy4 Flash",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Mistral Large 4",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "breakthrough",
+    "game": "Breakthrough 8×8",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "breakthrough5",
+    "game": "Breakthrough 5×5",
+    "model": "Gemini 3.8 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "breakthrough5",
+    "game": "Breakthrough 5×5",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "breakthrough5",
+    "game": "Breakthrough 5×5",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "breakthrough6",
+    "game": "Breakthrough 6×6",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "Claude Sonnet 5.5",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 9,
+    "traces": 9,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "GLM 5.3",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "GLM 5.3 Flash",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 1
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "Hy4 Flash",
+    "builds": 6,
+    "traces": 6,
+    "weights": 1,
+    "replays": 1
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "Mistral Large 4",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "clobber88",
+    "game": "Clobber 8×8",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "Claude Sonnet 5.5",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "GLM 5.3",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "GLM 5.3 Flash",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "Gemini 3.8 Flash",
+    "builds": 4,
+    "traces": 4,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "Hy4 Flash",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "Mistral Large 4",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "gin_rummy",
+    "game": "Gin Rummy",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "GLM 5.3",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "GLM 5.3 Flash",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "GPT-6.1 Terra",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "Gemini 3.8 Flash",
+    "builds": 4,
+    "traces": 4,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "Gemini 4 Hydrogen",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 2
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "Hy4 Flash",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 2
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "Mistral Large 4",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "havannah6",
+    "game": "Havannah 6",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "liars_dice1",
+    "game": "Liar’s Dice (1 die)",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "liars_dice2",
+    "game": "Liar’s Dice (2 dice)",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "lotr_duel",
+    "game": "Duel for Middle-earth",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "nv_bidding_m",
+    "game": "Cipher (medium)",
+    "model": "Gemini 3.8 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_bidding_m",
+    "game": "Cipher (medium)",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_dice_m",
+    "game": "Vault (medium)",
+    "model": "Gemini 3.8 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_dice_m",
+    "game": "Vault (medium)",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "nv_dice_m",
+    "game": "Vault (medium)",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 3,
+    "replays": 0
+  },
+  {
+    "id": "nv_placement_m",
+    "game": "Nexus (medium)",
+    "model": "Gemini 3.8 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_placement_m",
+    "game": "Nexus (medium)",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_placement_m",
+    "game": "Nexus (medium)",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_race_m",
+    "game": "Stride (medium)",
+    "model": "Gemini 3.8 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_race_m",
+    "game": "Stride (medium)",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "nv_race_m",
+    "game": "Stride (medium)",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "os_cantstop",
+    "game": "Can’t Stop (OpenSpiel)",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "os_cantstop",
+    "game": "Can’t Stop (OpenSpiel)",
+    "model": "GLM 5.3",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "os_cantstop",
+    "game": "Can’t Stop (OpenSpiel)",
+    "model": "GPT-6.1 Terra",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "os_cantstop",
+    "game": "Can’t Stop (OpenSpiel)",
+    "model": "Gemini 3.8 Flash",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "os_cantstop",
+    "game": "Can’t Stop (OpenSpiel)",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 2
+  },
+  {
+    "id": "os_cantstop",
+    "game": "Can’t Stop (OpenSpiel)",
+    "model": "Hy4 Flash",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 2
+  },
+  {
+    "id": "os_cantstop",
+    "game": "Can’t Stop (OpenSpiel)",
+    "model": "Mistral Large 4",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_imperium",
+    "game": "Dune: Imperium (WASM)",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_imperium",
+    "game": "Dune: Imperium (WASM)",
+    "model": "GLM 5.3",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_imperium",
+    "game": "Dune: Imperium (WASM)",
+    "model": "GLM 5.3 Flash",
+    "builds": 3,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_imperium",
+    "game": "Dune: Imperium (WASM)",
+    "model": "GPT-6.1 Terra",
+    "builds": 2,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_imperium",
+    "game": "Dune: Imperium (WASM)",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_imperium",
+    "game": "Dune: Imperium (WASM)",
+    "model": "Mistral Large 4",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_native",
+    "game": "Dune: Imperium (Rust)",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_native",
+    "game": "Dune: Imperium (Rust)",
+    "model": "Hy4 Flash",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_native",
+    "game": "Dune: Imperium (Rust)",
+    "model": "Mistral 5 Flash",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_dune_native",
+    "game": "Dune: Imperium (Rust)",
+    "model": "Muse Ember 1.1",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies",
+    "game": "Harmonies",
+    "model": "Claude Sonnet 5.5",
+    "builds": 29,
+    "traces": 29,
+    "weights": 3,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies",
+    "game": "Harmonies",
+    "model": "GPT-6.1 Terra",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies",
+    "game": "Harmonies",
+    "model": "Gemini 3.8 Flash",
+    "builds": 9,
+    "traces": 9,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies",
+    "game": "Harmonies",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies",
+    "game": "Harmonies",
+    "model": "Hy4 Flash",
+    "builds": 9,
+    "traces": 9,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies",
+    "game": "Harmonies",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies2",
+    "game": "Harmonies v2",
+    "model": "Claude Sonnet 5.5",
+    "builds": 4,
+    "traces": 4,
+    "weights": 4,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies2",
+    "game": "Harmonies v2",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 7,
+    "traces": 7,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies2",
+    "game": "Harmonies v2",
+    "model": "GLM 5.3",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies2",
+    "game": "Harmonies v2",
+    "model": "GLM 5.3 Flash",
+    "builds": 6,
+    "traces": 6,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies2",
+    "game": "Harmonies v2",
+    "model": "Gemini 3.8 Flash",
+    "builds": 8,
+    "traces": 8,
+    "weights": 2,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies2",
+    "game": "Harmonies v2",
+    "model": "Gemini Helium",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies2",
+    "game": "Harmonies v2",
+    "model": "Mistral Large 4",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_lotr_duel",
+    "game": "Duel for Middle-earth",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_lotr_duel",
+    "game": "Duel for Middle-earth",
+    "model": "GLM 5.3",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_lotr_duel",
+    "game": "Duel for Middle-earth",
+    "model": "GPT-6.1 Terra",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_lotr_duel",
+    "game": "Duel for Middle-earth",
+    "model": "Hy4 Flash",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_lotr_duel",
+    "game": "Duel for Middle-earth",
+    "model": "Mistral Large 4",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "rs_lotr_duel",
+    "game": "Duel for Middle-earth",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "Claude Sonnet 5.5",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 9,
+    "traces": 8,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "GLM 5.3",
+    "builds": 8,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "GLM 5.3 Flash",
+    "builds": 6,
+    "traces": 5,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "GPT-6.1 Terra",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "Gemini 3.8 Flash",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "Mistral Large 4",
+    "builds": 8,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_cantstop",
+    "game": "Can’t Stop (TAG)",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "GLM 5.3",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "GLM 5.3 Flash",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "Mistral Large 4",
+    "builds": 5,
+    "traces": 5,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_coltexpress",
+    "game": "Colt Express",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_diamant",
+    "game": "Diamant",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_diamant",
+    "game": "Diamant",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_diamant",
+    "game": "Diamant",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_diamant",
+    "game": "Diamant",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_diamant",
+    "game": "Diamant",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_diamant",
+    "game": "Diamant",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_dominion",
+    "game": "Dominion",
+    "model": "Claude Sonnet 5.5",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_dominion",
+    "game": "Dominion",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "Claude Sonnet 5.5",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "GLM 5.3",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "GLM 5.3 Flash",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "Gemini 4 Hydrogen",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "Hy4 Flash",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "Mistral Large 4",
+    "builds": 1,
+    "traces": 0,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_loveletter",
+    "game": "Love Letter",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_monopolydeal",
+    "game": "Monopoly Deal",
+    "model": "Claude Sonnet 5.5",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_monopolydeal",
+    "game": "Monopoly Deal",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_monopolydeal",
+    "game": "Monopoly Deal",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_monopolydeal",
+    "game": "Monopoly Deal",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_monopolydeal",
+    "game": "Monopoly Deal",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_monopolydeal",
+    "game": "Monopoly Deal",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "GLM 5.3",
+    "builds": 5,
+    "traces": 5,
+    "weights": 2,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "GLM 5.3 Flash",
+    "builds": 6,
+    "traces": 6,
+    "weights": 3,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 2,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "Mistral Large 4",
+    "builds": 6,
+    "traces": 6,
+    "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 2,
+    "replays": 0
+  },
+  {
+    "id": "tag_pentegrammai",
+    "game": "Pente Grammai",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 7,
+    "traces": 7,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "GLM 5.3",
+    "builds": 6,
+    "traces": 5,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "GLM 5.3 Flash",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "Hy4 Flash",
+    "builds": 4,
+    "traces": 4,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "Mistral Large 4",
+    "builds": 6,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_seasaltpaper",
+    "game": "Sea Salt & Paper",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_sushigo",
+    "game": "Sushi Go!",
+    "model": "Claude Sonnet 5.5",
+    "builds": 1,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_sushigo",
+    "game": "Sushi Go!",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "builds": 8,
+    "traces": 7,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_sushigo",
+    "game": "Sushi Go!",
+    "model": "GLM 5.3",
+    "builds": 7,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_sushigo",
+    "game": "Sushi Go!",
+    "model": "GLM 5.3 Flash",
+    "builds": 7,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_sushigo",
+    "game": "Sushi Go!",
+    "model": "Hy4 Flash",
+    "builds": 2,
+    "traces": 1,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_sushigo",
+    "game": "Sushi Go!",
+    "model": "Mistral Large 4",
+    "builds": 7,
+    "traces": 6,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_sushigo",
+    "game": "Sushi Go!",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_virus",
+    "game": "Virus",
+    "model": "Claude Sonnet 5.5",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_virus",
+    "game": "Virus",
+    "model": "GPT-6.1 Terra",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_virus",
+    "game": "Virus",
+    "model": "Gemini 3.8 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_virus",
+    "game": "Virus",
+    "model": "Hy4 Flash",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_virus",
+    "game": "Virus",
+    "model": "Muse Ember 1.1",
+    "builds": 3,
+    "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "tag_virus",
+    "game": "Virus",
+    "model": "Nemotron 3.5 Super VL",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  }
+]

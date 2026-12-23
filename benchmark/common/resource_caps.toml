@@ -1,0 +1,22 @@
+# Default per-run resource caps, read by common/resources.py resolve_caps().
+# Command-line flags --max-cores / --mem-cap-gb override policy values per dimension
+# (pass 0 to explicitly disable a cap). Rules are checked in order; [defaults] applies
+# when no [[rule]] matches.
+
+[defaults]
+max_cores = 6
+mem_cap_gb = 8
+
+# High-concurrency small-budget iterations (2-3 runs in parallel on one workstation).
+[[rule]]
+runs_dir = "sq_*"
+min_attempt = 1
+max_cores = 4
+mem_cap_gb = 6
+
+# Multi-hour RL runs: cap later attempts to avoid swapping on a 24 GB unified-memory Mac.
+[[rule]]
+runs_dir = "rl_*"
+min_attempt = 2
+max_cores = 6
+mem_cap_gb = 8

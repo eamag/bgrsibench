@@ -1,0 +1,16 @@
+slug = "alphabeta"
+version = "0.1.0"
+contributor = "_template"
+game = "clobber"
+rules_digest = "sha256:c014d46c1a43416bf6e07d24cb30949b574e90062af417b8df6d4874c14e6309"
+interface_version = 1
+entry_point = "src/lib.rs"
+source_license = "MIT"
+weight_license = "none"
+method = "Iterative-deepening alpha-beta, paced by fuel_left"
+resource_mode = "heuristics"
+# parent_digest = "sha256:..."  # the wasm you built on, if any
+
+[built_with]
+model = "Claude Sonnet 5.6"
+tool = "Claude Code"

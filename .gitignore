@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+.env*
+*.key
+secrets/
+runs/
+runs_archive/
+results/
+scratch/
+target/
+benchmark/openspiel_ports/build/
+benchmark/rust_games/reference/
+benchmark/rust_games/referee/bin/
+benchmark/devrun/PI_STOP
+benchmark/devrun/pi_openrouter_baseline.json
+benchmark/harness/_heldout/
+benchmark/PyTAG/
+benchmark/TabletopGames/
+benchmark/open_spiel/
+benchmark/tag_games/jars/
+# Community bot build output
+dist/

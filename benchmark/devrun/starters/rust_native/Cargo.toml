@@ -1,0 +1,32 @@
+# Native part of a Harmonies bot. Build with ./build_native.sh (offline).
+[package]
+name = "harmonies_native"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+# The Python module name: `import harmonies_native`. Rename it here and in `#[pymodule]` in src/lib.rs together.
+name = "harmonies_native"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+pyo3 = { version = "0.29", features = ["extension-module"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# The Harmonies rules (read-only reference copy; the same engine the referee runs).
+harmonies = { path = "__BENCH_ROOT__/rust_games/reference/harmonies" }
+# Evaluation helpers (see the "Harmonies helpers" section of gameapi/BOT_API.md):
+harmonies_tools = { path = "__BENCH_ROOT__/rust_games/reference/harmonies_tools" }
+
+[build-dependencies]
+pyo3-build-config = "0.29"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "thin"
+
+# Its own workspace: cargo does not look for one in the directories above.
+[workspace]

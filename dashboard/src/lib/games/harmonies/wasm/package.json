@@ -1,0 +1,17 @@
+{
+  "name": "harmonies-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for Harmonies game engine",
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "files": [
+    "harmonies_wasm_bg.wasm",
+    "harmonies_wasm.js",
+    "harmonies_wasm.d.ts"
+  ],
+  "main": "harmonies_wasm.js",
+  "types": "harmonies_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

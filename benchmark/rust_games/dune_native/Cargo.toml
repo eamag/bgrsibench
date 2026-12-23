@@ -1,0 +1,12 @@
+[package]
+name = "dune_native"
+version.workspace = true
+edition.workspace = true
+description = "Native Rust rules engine for four-seat base Dune: Imperium (Ashen Concord), built test-first against the pinned engine"
+
+[dependencies]
+benchgame = { path = "../benchgame" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[dev-dependencies]

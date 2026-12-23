@@ -1,0 +1,13 @@
+node_modules/
+.svelte-kit/
+.wrangler/
+.env*
+.dev.vars*
+worker-configuration.d.ts
+test-results/
+playwright-report/
+src/lib/generated/
+static/data/
+static/build/
+static/llms.txt
+.practice/

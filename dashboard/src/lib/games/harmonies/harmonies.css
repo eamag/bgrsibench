@@ -1,0 +1,189 @@
+@import '@fontsource/londrina-solid/400.css';
+@import '@fontsource/londrina-solid/900.css';
+@import '@fontsource/patrick-hand';
+
+/* ============================================================
+   Harmonies: the look of the printed game.
+   Sun-warmed paper, dark bark panels, teal brush-stroke labels,
+   chunky wooden tokens. Colours are sampled from the rulebook.
+
+   Every rule is scoped under .harmonies-stage (the wrapper the
+   /play/harmonies layout renders) so zero styles bleed into the
+   rest of the dashboard. Custom properties are defined on the
+   stage itself; they inherit down to everything inside it.
+   ============================================================ */
+
+.harmonies-stage {
+  --paper: #f2e4c2;
+  --paper-deep: #e6d1a3;
+  --paper-shade: #d9c08c;
+  --cream: #fff6dc;
+
+  --ink: #33241a;
+  --ink-soft: #6b5743;
+  --ink-faint: #9a8568;
+
+  --bark: #2f2119;
+  --bark-2: #45311f;
+  --bark-line: #5d4630;
+
+  --teal: #1c93ad;
+  --teal-deep: #147388;
+  --teal-soft: #d3ecec;
+  --honey: #f3a83b;
+  --honey-soft: #fbe0a8;
+  --leaf: #7ea233;
+  --berry: #c8244f;
+  --cube: #e2762c;
+
+  --line: rgba(74, 44, 16, 0.18);
+  --hover: rgba(74, 44, 16, 0.06);
+
+  --font-display: 'Londrina Solid', 'Arial Narrow', system-ui, sans-serif;
+  --font-hand: 'Patrick Hand', 'Comic Sans MS', cursive;
+  --font-body: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+
+  --shadow-card: 0 2px 0 rgba(74, 44, 16, 0.18), 0 8px 18px rgba(74, 44, 16, 0.22);
+
+  min-height: calc(100vh - 64px);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.45;
+  background-color: var(--paper);
+  /* Paper: a faint grain over large soft blotches of light. */
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.22 0 0 0 0 0.08 0 0 0 0.11 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(1200px 700px at 12% -10%, #fbf0d2 0%, transparent 60%),
+    radial-gradient(900px 700px at 105% 110%, #e3cc98 0%, transparent 55%),
+    radial-gradient(700px 500px at 70% 20%, #f7e9c6 0%, transparent 60%);
+  -webkit-font-smoothing: antialiased;
+}
+
+.harmonies-stage button {
+  font: inherit;
+  color: inherit;
+}
+
+.harmonies-stage :focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+/* Section labels: white hand lettering on a stroke of teal paint. */
+.harmonies-stage .brush {
+  display: inline-block;
+  padding: 0.1em 0.9em 0.16em;
+  color: #fff;
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  background: var(--teal);
+  clip-path: polygon(
+    0.4% 22%,
+    2.2% 4%,
+    31% 0,
+    62% 5%,
+    97% 1%,
+    100% 30%,
+    98.6% 58%,
+    99.6% 94%,
+    71% 100%,
+    38% 95%,
+    3% 100%,
+    1.2% 72%
+  );
+}
+
+.harmonies-stage .brush.bark {
+  background: var(--bark);
+}
+
+.harmonies-stage .brush.berry {
+  background: var(--berry);
+}
+
+.harmonies-stage .brush.honey {
+  background: #d98a1c;
+}
+
+/* Buttons: a painted wooden tile. */
+.harmonies-stage .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+  padding: 0.5em 1.1em;
+  border: 0;
+  border-radius: 12px;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow:
+    inset 0 0 0 2px rgba(74, 44, 16, 0.16),
+    0 3px 0 rgba(74, 44, 16, 0.28);
+  transition:
+    translate 90ms,
+    box-shadow 90ms,
+    background-color 120ms;
+}
+
+.harmonies-stage .btn:hover:not(:disabled) {
+  background: #fff;
+}
+
+.harmonies-stage .btn:active:not(:disabled) {
+  translate: 0 3px;
+  box-shadow: inset 0 0 0 2px rgba(74, 44, 16, 0.16);
+}
+
+.harmonies-stage .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.harmonies-stage .btn.primary {
+  background: var(--teal);
+  color: #fff;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.18),
+    0 3px 0 var(--teal-deep);
+}
+
+.harmonies-stage .btn.primary:hover:not(:disabled) {
+  background: #22a3bf;
+}
+
+.harmonies-stage .btn.primary:active:not(:disabled) {
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.18);
+}
+
+.harmonies-stage .btn.ghost {
+  background: transparent;
+  box-shadow: inset 0 0 0 2px rgba(74, 44, 16, 0.22);
+}
+
+.harmonies-stage .btn.ghost:hover:not(:disabled) {
+  background: rgba(255, 246, 220, 0.7);
+}
+
+.harmonies-stage .btn.small {
+  padding: 0.3em 0.8em;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .harmonies-stage *,
+  .harmonies-stage *::before,
+  .harmonies-stage *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

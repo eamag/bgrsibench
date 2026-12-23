@@ -1,0 +1,105 @@
+[[cohorts]]
+id = "full_rr_20261223"
+label = "Round robin of every build · 23 Dec 2026"
+
+[[cohorts]]
+id = "nov_league_20261130"
+label = "30 Nov 2026 results"
+
+[[cohorts]]
+id = "nemotron_20261217"
+label = "Nemotron and capped peers · 17 Dec 2026"
+
+[[cohorts]]
+id = "2026-11 archive"
+label = "November 2026 results"
+
+[[cohorts]]
+id = "t3_gapfill_20261128/league"
+label = "28 Nov 2026 results"
+
+[[cohorts]]
+id = "t3_leaderboard_20261127/league"
+
+[[cohorts]]
+id = "capped_leagues_20261120"
+
+[[cohorts]]
+id = "nocap_20261121"
+
+[[cohorts]]
+id = "_interim_2026-11-17_1522"
+
+[[cohorts]]
+id = "replication_20261119"
+
+[[cohorts]]
+id = "_preview_2026-11-17"
+
+[[cohorts]]
+id = "harmonies_all_20261122"
+label = "Harmonies 4-model run · 22 Nov 2026"
+
+[[cohorts]]
+id = "harmonies_all_20261122_replay"
+
+[[cohorts]]
+id = "sonnet_effort_20261217"
+label = "Sonnet thinking levels · 17 Dec 2026"
+
+[[cohorts]]
+id = "pente_four_systems_20261121"
+label = "Pentegrammai 4-model run · 21 Nov 2026"
+
+[[cohorts]]
+id = "ladder_20261122_sonnet"
+
+[[cohorts]]
+id = "ladder_20261122_gemini"
+
+[[cohorts]]
+id = "ladder_20261122_hy4"
+
+[[cohorts]]
+id = "ladder_20261122_sonnet_replay"
+
+[[cohorts]]
+id = "ladder_20261122_gemini_replay"
+
+[[cohorts]]
+id = "ladder_20261122_hy4_replay"
+
+[[cohorts]]
+id = "dune_t3_pilot_20261126/league"
+
+[[cohorts]]
+id = "Dune four-seat follow-up"
+
+[[cohorts]]
+id = "dominion_builds_20261119/primary"
+
+[[cohorts]]
+id = "dominion_builds_20261119/fresh"
+
+[[cohorts]]
+id = "capped_leagues_20261120/preview"
+
+[[cohorts]]
+id = "muse_20261217"
+label = "Muse Ember and peers · 17 Dec 2026"
+
+[[cohorts]]
+id = "archive_peer_league_20261218"
+label = "Breakthrough follow-up · 18 Dec 2026"
+
+[[cohorts]]
+id = "helium_20261221"
+label = "Gemini Helium vs all available bots"
+
+[[cohorts]]
+id = "dune_build_20261222"
+label = "Dune · Helium, Mistral 5 Flash and Muse Ember · 22 Dec 2026"
+
+[[cohorts]]
+id = "mistral5_harmonies_20261223"
+label = "Harmonies · Mistral 5 Flash vs every build · 23 Dec 2026"

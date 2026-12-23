@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "game-bot-league",
+  "compatibility_date": "2026-12-15",
+  "routes": [{ "pattern": "bgrsibench.eamag.me", "custom_domain": true }],
+  "assets": {
+    "directory": "./.svelte-kit/cloudflare/client",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,13 @@
+# Example agent configuration
+
+[[agents]]
+tool = "agy"
+model = "Gemini 3.8 Flash (High)"
+
+[[agents]]
+tool = "opencode"
+model = "opencode/beam-free#max"
+
+[[agents]]
+tool = "opencode"
+model = "opencode/deepseek-v4.1-flash-free#max"

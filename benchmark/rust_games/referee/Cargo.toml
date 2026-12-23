@@ -1,0 +1,14 @@
+[package]
+name = "referee"
+version.workspace = true
+edition.workspace = true
+description = "Match referee for Rust games: holds the true game, runs each bot in its own process"
+
+[dependencies]
+benchgame = { path = "../benchgame" }
+serde = "1.0"
+serde_json = "1.0"
+# Registered games (one line each; the shared registry list is benchgame::each_rust_game!):
+harmonies = { path = "../harmonies" }
+lotr_duel = { path = "../lotr_duel" }
+dune_native = { path = "../dune_native" }

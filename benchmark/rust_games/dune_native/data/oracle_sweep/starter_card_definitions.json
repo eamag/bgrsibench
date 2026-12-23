@@ -1,0 +1,121 @@
+[
+  {
+    "acquireCost": 0,
+    "agentIcons": [],
+    "agentRewards": {
+      "cards": 0,
+      "solari": 0,
+      "spice": 0,
+      "troops": 0,
+      "water": 0
+    },
+    "faction": null,
+    "key": "convincing_argument",
+    "name": "Reasoned Petition",
+    "revealPersuasion": 2,
+    "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+    "revealSwords": 0
+  },
+  {
+    "acquireCost": 0,
+    "agentIcons": ["landsraad"],
+    "agentRewards": {
+      "cards": 0,
+      "solari": 0,
+      "spice": 0,
+      "troops": 0,
+      "water": 0
+    },
+    "faction": null,
+    "key": "dagger",
+    "name": "Utility Edge",
+    "revealPersuasion": 0,
+    "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+    "revealSwords": 1
+  },
+  {
+    "acquireCost": 0,
+    "agentIcons": ["emperor", "spacing_guild", "bene_gesserit", "fremen"],
+    "agentRewards": {
+      "cards": 0,
+      "solari": 0,
+      "spice": 0,
+      "troops": 0,
+      "water": 0
+    },
+    "faction": null,
+    "key": "diplomacy",
+    "name": "Civic Envoy",
+    "revealPersuasion": 1,
+    "revealRewards": { "solari": 1, "spice": 0, "troops": 0, "water": 0 },
+    "revealSwords": 0
+  },
+  {
+    "acquireCost": 0,
+    "agentIcons": ["spice_trade"],
+    "agentRewards": {
+      "cards": 0,
+      "solari": 0,
+      "spice": 0,
+      "troops": 0,
+      "water": 0
+    },
+    "faction": null,
+    "key": "dune_the_desert_planet",
+    "name": "The Ashen Frontier",
+    "revealPersuasion": 1,
+    "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+    "revealSwords": 0
+  },
+  {
+    "acquireCost": 0,
+    "agentIcons": ["cities"],
+    "agentRewards": {
+      "cards": 0,
+      "solari": 0,
+      "spice": 0,
+      "troops": 0,
+      "water": 0
+    },
+    "faction": null,
+    "key": "reconnaissance",
+    "name": "Perimeter Survey",
+    "revealPersuasion": 1,
+    "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+    "revealSwords": 0
+  },
+  {
+    "acquireCost": 0,
+    "agentIcons": ["emperor", "spacing_guild", "bene_gesserit", "fremen"],
+    "agentRewards": {
+      "cards": 0,
+      "solari": 0,
+      "spice": 0,
+      "troops": 0,
+      "water": 0
+    },
+    "faction": null,
+    "key": "seek_allies",
+    "name": "A Common Cause",
+    "revealPersuasion": 0,
+    "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+    "revealSwords": 0
+  },
+  {
+    "acquireCost": 0,
+    "agentIcons": ["landsraad", "cities", "spice_trade"],
+    "agentRewards": {
+      "cards": 0,
+      "solari": 0,
+      "spice": 0,
+      "troops": 0,
+      "water": 0
+    },
+    "faction": null,
+    "key": "signet_ring",
+    "name": "Office Seal",
+    "revealPersuasion": 1,
+    "revealRewards": { "solari": 0, "spice": 0, "troops": 0, "water": 0 },
+    "revealSwords": 0
+  }
+]

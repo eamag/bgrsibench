@@ -1,0 +1,594 @@
+game_id,cohort,model,configuration,opponent,opponent_configuration,points,games,score_95_low,score_95_high,interval_method
+amazons8,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,400.0,800,0.0,100.0,Pair totals
+amazons8,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,200.0,800,0.0,54.0,Pair totals
+amazons8,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,357.0,400,74.5,100.0,Pair totals
+amazons8,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,209.0,800,0.0,53.0,Pair totals
+amazons8,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,391.0,400,93.5,100.0,Pair totals
+amazons8,_interim_2026-11-17_1522,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,400.0,400,99.04877,100.0,Wilson
+backgammon,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,777.0,1600,38.25,55.5,Pair totals
+backgammon,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,635.0,1600,32.49688,45.62812,Pair totals
+backgammon,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,385.0,800,42.5,53.75,Pair totals
+backgammon,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,698.0,1600,37.75,49.50312,Pair totals
+backgammon,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,359.0,800,37.75,52.0,Pair totals
+backgammon,_interim_2026-11-17_1522,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,486.0,800,54.75,67.0,Pair totals
+gin_rummy,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,751.0,2000,32.14875,43.3,Pair totals
+gin_rummy,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,1392.0,4000,29.9,40.0,Pair totals
+gin_rummy,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,787.5,2000,34.35,44.45125,Pair totals
+gin_rummy,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,915.5,2000,43.05,48.5,Pair totals
+gin_rummy,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,483.0,1000,45.09875,51.45,Pair totals
+gin_rummy,_interim_2026-11-17_1522,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,1056.5,2000,49.82438,55.9,Pair totals
+havannah6,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,449.0,800,40.4875,66.5,Pair totals
+havannah6,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,485.0,1200,29.41458,55.25625,Pair totals
+havannah6,_interim_2026-11-17_1522,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,385.0,400,93.5,98.5,Pair totals
+havannah6,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,563.0,1200,26.16667,68.66875,Pair totals
+havannah6,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,393.0,400,95.5,100.0,Pair totals
+havannah6,_interim_2026-11-17_1522,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,554.0,600,84.1625,97.5,Pair totals
+tag_cantstop,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,160.0,400,35.25,44.75,Pair totals
+tag_loveletter,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,213.0,400,48.5,58.0,Pair totals
+tag_sushigo,_interim_2026-11-17_1522,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,146.5,400,32.125,41.125,Pair totals
+backgammon,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,424.0,800,48.625,57.0,Pair totals
+backgammon,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,347.0,800,34.0,52.25625,Pair totals
+backgammon,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,391.0,800,44.0,53.75,Pair totals
+backgammon,_preview_2026-11-17,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,168.0,400,37.25,47.0,Pair totals
+backgammon,_preview_2026-11-17,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,170.0,400,37.75,47.0,Pair totals
+backgammon,_preview_2026-11-17,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,220.0,400,50.0,59.75,Pair totals
+gin_rummy,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,758.0,2000,32.0,43.95,Pair totals
+gin_rummy,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,661.0,2000,28.9,37.4,Pair totals
+gin_rummy,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,763.5,2000,31.9,44.60125,Pair totals
+gin_rummy,_preview_2026-11-17,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,461.0,1000,42.95,49.2,Pair totals
+gin_rummy,_preview_2026-11-17,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,491.0,1000,45.99875,52.1,Pair totals
+gin_rummy,_preview_2026-11-17,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,540.0,1000,50.74875,57.05,Pair totals
+havannah6,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,162.0,400,30.5,50.0,Pair totals
+havannah6,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,216.0,400,45.5,63.5,Pair totals
+havannah6,_preview_2026-11-17,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,375.0,400,89.5,97.5,Pair totals
+havannah6,_preview_2026-11-17,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,151.0,200,69.5,81.5,Pair totals
+havannah6,_preview_2026-11-17,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,198.0,200,97.5,100.0,Pair totals
+havannah6,_preview_2026-11-17,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,163.0,200,76.0,87.0,Pair totals
+breakthrough5,archive_peer_league_20261218,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,67.0,160,0.0,100.0,Pair totals
+clobber88,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,1145.0,4500,7.79944,60.37889,Pair totals
+ewn,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,4573.0,9000,40.63333,58.56694,Pair totals
+tag_coltexpress,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,1039.0,2520,21.90327,54.94097,Pair totals
+tag_diamant,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,3815.5,8100,43.69028,51.53102,Pair totals
+tag_monopolydeal,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,165.5,1350,0.0,21.77778,Pair totals
+tag_pentegrammai,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,680.0,1350,44.0,57.11111,Pair totals
+tag_seasaltpaper,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,699.0,1440,26.38715,79.79167,Pair totals
+tag_virus,capped_leagues_20261120,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,620.0,1530,35.68627,45.88235,Pair totals
+clobber88,capped_leagues_20261120/preview,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,86.0,288,7.63021,62.84722,Pair totals
+tag_pentegrammai,capped_leagues_20261120/preview,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,109.0,192,43.75,68.75,Pair totals
+tag_dominion,dominion_builds_20261119/fresh,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,188.5,400,36.25,59.0,Pair totals
+tag_dominion,dominion_builds_20261119/primary,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,81.0,400,13.75,27.25,Pair totals
+rs_dune_imperium,dune_t3_pilot_20261126/league,Hy4 Flash,OpenCode · High,GLM 5.3 Flash,OpenCode · ZAI · Max,130.0,160,66.25,93.125,Pair totals
+rs_harmonies,harmonies_all_20261122,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,812.0,1800,0.33333,80.75,Pair totals
+rs_harmonies,harmonies_all_20261122,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,165.0,600,0.0,56.5,Pair totals
+rs_harmonies,harmonies_all_20261122,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,730.5,1800,0.0,77.91736,Pair totals
+rs_harmonies,harmonies_all_20261122,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,139.5,600,15.32917,31.5,Pair totals
+rs_harmonies,harmonies_all_20261122,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,758.5,1800,19.16667,66.94583,Pair totals
+rs_harmonies,harmonies_all_20261122,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,374.0,600,45.83125,80.3375,Pair totals
+rs_harmonies,harmonies_all_20261122_replay,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,812.0,1800,0.33333,80.75,Pair totals
+rs_harmonies,harmonies_all_20261122_replay,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,165.0,600,0.0,56.5,Pair totals
+rs_harmonies,harmonies_all_20261122_replay,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,730.5,1800,0.0,77.91736,Pair totals
+rs_harmonies,harmonies_all_20261122_replay,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,139.5,600,15.32917,31.5,Pair totals
+rs_harmonies,harmonies_all_20261122_replay,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,758.5,1800,19.16667,66.94583,Pair totals
+rs_harmonies,harmonies_all_20261122_replay,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,374.0,600,45.83125,80.3375,Pair totals
+rs_harmonies,ladder_20261122_gemini,Gemini 3.8 Flash,Antigravity · High · Tier 1,Gemini 3.8 Flash,Antigravity · High · Tier 2,688.5,1800,0.49583,71.77917,Pair totals
+rs_harmonies,ladder_20261122_gemini,Gemini 3.8 Flash,Antigravity · High · Tier 1,Gemini 3.8 Flash,Antigravity · High · Tier 3,304.0,1800,0.0,38.77778,Pair totals
+rs_harmonies,ladder_20261122_gemini,Gemini 3.8 Flash,Antigravity · High · Tier 2,Gemini 3.8 Flash,Antigravity · High · Tier 3,436.0,1800,8.49722,43.83889,Pair totals
+rs_harmonies,ladder_20261122_gemini_replay,Gemini 3.8 Flash,Antigravity · High · Tier 1,Gemini 3.8 Flash,Antigravity · High · Tier 2,688.5,1800,0.49583,71.77917,Pair totals
+rs_harmonies,ladder_20261122_gemini_replay,Gemini 3.8 Flash,Antigravity · High · Tier 1,Gemini 3.8 Flash,Antigravity · High · Tier 3,304.0,1800,0.0,38.77778,Pair totals
+rs_harmonies,ladder_20261122_gemini_replay,Gemini 3.8 Flash,Antigravity · High · Tier 2,Gemini 3.8 Flash,Antigravity · High · Tier 3,436.0,1800,8.49722,43.83889,Pair totals
+rs_harmonies,ladder_20261122_hy4,Hy4 Flash,OpenCode · High · Tier 1,Hy4 Flash,OpenCode · High · Tier 2,917.5,1800,23.16389,78.66806,Pair totals
+rs_harmonies,ladder_20261122_hy4,Hy4 Flash,OpenCode · High · Tier 1,Hy4 Flash,OpenCode · High · Tier 3,651.0,1800,18.63542,54.66667,Pair totals
+rs_harmonies,ladder_20261122_hy4,Hy4 Flash,OpenCode · High · Tier 2,Hy4 Flash,OpenCode · High · Tier 3,649.5,1800,16.16458,53.5,Pair totals
+rs_harmonies,ladder_20261122_hy4_replay,Hy4 Flash,OpenCode · High · Tier 1,Hy4 Flash,OpenCode · High · Tier 2,917.5,1800,23.16389,78.66806,Pair totals
+rs_harmonies,ladder_20261122_hy4_replay,Hy4 Flash,OpenCode · High · Tier 1,Hy4 Flash,OpenCode · High · Tier 3,651.0,1800,18.63542,54.66667,Pair totals
+rs_harmonies,ladder_20261122_hy4_replay,Hy4 Flash,OpenCode · High · Tier 2,Hy4 Flash,OpenCode · High · Tier 3,649.5,1800,16.16458,53.5,Pair totals
+rs_harmonies,ladder_20261122_sonnet,Claude Sonnet 5.5,Claude Code · High · Tier 1,Claude Sonnet 5.5,Claude Code · High · Tier 2,368.5,1800,7.6625,32.08403,Pair totals
+rs_harmonies,ladder_20261122_sonnet,Claude Sonnet 5.5,Claude Code · High · Tier 1,Claude Sonnet 5.5,Claude Code · High · Tier 3,166.0,1800,1.66667,17.66806,Pair totals
+rs_harmonies,ladder_20261122_sonnet,Claude Sonnet 5.5,Claude Code · High · Tier 2,Claude Sonnet 5.5,Claude Code · High · Tier 3,591.0,1800,13.33194,55.33333,Pair totals
+rs_harmonies,ladder_20261122_sonnet_replay,Claude Sonnet 5.5,Claude Code · High · Tier 1,Claude Sonnet 5.5,Claude Code · High · Tier 2,368.5,1800,7.6625,32.08403,Pair totals
+rs_harmonies,ladder_20261122_sonnet_replay,Claude Sonnet 5.5,Claude Code · High · Tier 1,Claude Sonnet 5.5,Claude Code · High · Tier 3,166.0,1800,1.66667,17.66806,Pair totals
+rs_harmonies,ladder_20261122_sonnet_replay,Claude Sonnet 5.5,Claude Code · High · Tier 2,Claude Sonnet 5.5,Claude Code · High · Tier 3,591.0,1800,13.33194,55.33333,Pair totals
+amazons8,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,500.0,1200,0.0,100.0,Pair totals
+amazons8,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,300.0,1200,0.0,51.66667,Pair totals
+amazons8,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,377.0,400,85.5,100.0,Pair totals
+amazons8,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,503.0,1800,1.33333,50.94583,Pair totals
+amazons8,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,510.0,600,59.9875,100.0,Pair totals
+amazons8,2026-11 archive,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,600.0,600,99.36383,100.0,Wilson
+backgammon,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,1301.0,2400,42.99792,65.33437,Pair totals
+backgammon,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,1040.0,2400,36.49792,51.25,Pair totals
+backgammon,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,384.0,800,43.25,52.5,Pair totals
+backgammon,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,1362.0,3600,24.74583,48.52917,Pair totals
+backgammon,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,448.0,1200,21.75,48.75,Pair totals
+backgammon,2026-11 archive,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,673.0,1200,49.16667,63.0,Pair totals
+gin_rummy,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,2123.0,6000,30.39917,40.7175,Pair totals
+gin_rummy,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,2114.5,6000,30.0325,41.75,Pair totals
+gin_rummy,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,759.0,2000,31.84875,44.35,Pair totals
+gin_rummy,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,4533.0,9000,46.69958,53.61153,Pair totals
+gin_rummy,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,1554.0,3000,48.31625,55.3,Pair totals
+gin_rummy,2026-11 archive,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,1589.5,3000,50.34958,55.58417,Pair totals
+havannah6,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,607.0,1200,32.0,70.66667,Pair totals
+havannah6,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,479.0,1200,24.5,57.66875,Pair totals
+havannah6,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,392.0,400,96.0,99.5,Pair totals
+havannah6,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,737.0,1800,23.27639,62.5125,Pair totals
+havannah6,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,590.0,600,96.33333,99.83333,Pair totals
+havannah6,2026-11 archive,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,564.0,600,86.33333,99.5,Pair totals
+nv_bidding_m,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,40456.0,80000,49.51988,51.63012,Pair totals
+nv_dice_m,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,36531.0,80000,40.99987,50.47256,Pair totals
+nv_placement_m,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,800.0,800,99.52211,100.0,Wilson
+nv_race_m,2026-11 archive,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,424.5,800,20.5,71.75312,Pair totals
+tag_cantstop,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,160.0,400,35.25,44.75,Pair totals
+tag_dominion,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,44.0,200,16.5,27.75,Pair totals
+tag_loveletter,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,179.0,400,40.0,49.5,Pair totals
+tag_sushigo,2026-11 archive,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,134.5,400,29.125,38.0,Pair totals
+amazons8,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,74.0,120,35.83333,83.33333,Joint deals
+clobber88,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,190.0,360,11.66667,87.5,Joint deals
+clobber88,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,159.0,360,5.83333,92.77778,Joint deals
+clobber88,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,231.0,360,31.11111,93.33333,Joint deals
+clobber88,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,122.0,360,6.11111,66.66667,Joint deals
+clobber88,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,288.0,360,49.98611,100.0,Joint deals
+clobber88,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,292.0,360,59.4375,98.33333,Joint deals
+ewn,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,198.0,360,39.72222,70.0,Joint deals
+ewn,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,194.0,360,34.72222,75.00694,Joint deals
+ewn,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,216.0,360,39.16667,76.94444,Joint deals
+ewn,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,206.0,360,40.83333,74.16667,Joint deals
+ewn,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,202.0,360,42.77778,69.16667,Joint deals
+ewn,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,212.0,360,41.38194,75.84028,Joint deals
+rs_harmonies,muse_20261217,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,151.5,360,0.0,72.77778,Joint deals
+rs_harmonies,muse_20261217,Gemini 3.8 Flash,Antigravity · High,Muse Ember 1.1,Muse · Max,69.0,360,1.66667,43.89583,Joint deals
+rs_harmonies,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,9.0,360,0.0,6.66667,Joint deals
+tag_cantstop,muse_20261217,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,22.0,40,40.0,70.0,Joint deals
+tag_cantstop,muse_20261217,Gemini 3.8 Flash,Antigravity · High,Muse Ember 1.1,Muse · Max,47.0,120,20.83333,60.0,Joint deals
+tag_cantstop,muse_20261217,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,29.0,40,57.5,85.0,Joint deals
+tag_cantstop,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,37.0,120,17.5,45.0,Joint deals
+tag_cantstop,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,21.0,40,37.5,67.5,Joint deals
+tag_cantstop,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,91.0,120,65.8125,86.66667,Joint deals
+tag_coltexpress,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,159.0,360,20.0,71.38889,Joint deals
+tag_coltexpress,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,238.5,360,47.21875,84.16667,Joint deals
+tag_coltexpress,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,244.0,360,46.38194,85.83333,Joint deals
+tag_coltexpress,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,255.0,360,50.82639,90.83333,Joint deals
+tag_coltexpress,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,241.0,360,41.66667,89.72917,Joint deals
+tag_coltexpress,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,175.0,360,23.33333,75.29167,Joint deals
+tag_diamant,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,169.0,360,36.25,57.08333,Joint deals
+tag_diamant,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,196.0,360,44.71875,63.47917,Joint deals
+tag_diamant,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,209.5,360,42.5,75.14236,Joint deals
+tag_diamant,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,192.5,360,43.46875,63.33333,Joint deals
+tag_diamant,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,232.5,360,48.75,80.0,Joint deals
+tag_diamant,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,206.0,360,39.58333,76.66667,Joint deals
+tag_monopolydeal,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,17.0,360,0.0,15.00694,Joint deals
+tag_monopolydeal,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,101.0,360,0.83333,64.16667,Joint deals
+tag_monopolydeal,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,134.0,360,5.83333,73.0625,Joint deals
+tag_monopolydeal,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,198.0,360,40.0,69.16667,Joint deals
+tag_monopolydeal,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,307.0,360,68.05556,100.0,Joint deals
+tag_monopolydeal,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,256.0,360,33.33333,100.0,Joint deals
+tag_pentegrammai,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,154.0,360,29.16667,56.66667,Joint deals
+tag_pentegrammai,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,168.0,360,32.5,60.55556,Joint deals
+tag_pentegrammai,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,161.0,360,31.11111,58.0625,Joint deals
+tag_pentegrammai,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,177.0,360,35.83333,63.33333,Joint deals
+tag_pentegrammai,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,169.0,360,33.33333,60.28472,Joint deals
+tag_pentegrammai,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,171.0,360,32.77778,61.95139,Joint deals
+tag_seasaltpaper,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,93.5,360,6.11111,55.0,Joint deals
+tag_seasaltpaper,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,160.0,360,15.55556,77.5,Joint deals
+tag_seasaltpaper,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,172.5,360,18.33333,72.08333,Joint deals
+tag_seasaltpaper,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,187.5,360,27.77778,77.22917,Joint deals
+tag_seasaltpaper,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,283.5,360,56.38889,95.83333,Joint deals
+tag_seasaltpaper,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,279.5,360,68.33333,86.11111,Joint deals
+tag_virus,muse_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,158.0,360,31.11111,55.83333,Joint deals
+tag_virus,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,156.0,360,31.10417,55.83333,Joint deals
+tag_virus,muse_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,192.0,360,38.88194,66.95139,Joint deals
+tag_virus,muse_20261217,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,165.0,360,34.44444,56.66667,Joint deals
+tag_virus,muse_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,221.0,360,45.83333,74.17361,Joint deals
+tag_virus,muse_20261217,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,196.0,360,40.0,66.66667,Joint deals
+clobber88,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,93.0,360,5.0,63.0625,Joint deals
+clobber88,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,260.0,360,34.99306,93.33333,Joint deals
+clobber88,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,OpenCode · XHigh,92.0,120,50.0,97.5,Joint deals
+clobber88,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,159.0,240,33.33333,88.33333,Joint deals
+clobber88,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,271.0,360,46.65972,100.0,Joint deals
+clobber88,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,OpenCode · XHigh,120.0,120,96.89808,100.0,Wilson
+clobber88,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,197.0,240,59.16667,98.75,Joint deals
+clobber88,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,OpenCode · XHigh,98.0,120,50.0,100.0,Joint deals
+clobber88,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,143.0,240,15.0,95.0,Joint deals
+clobber88,nemotron_20261217,Nemotron 3.5 Super VL,OpenCode · XHigh,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,32.0,80,7.5,75.0,Joint deals
+ewn,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,196.0,360,37.77083,70.83333,Joint deals
+ewn,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,210.0,360,39.15972,75.28472,Joint deals
+ewn,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,OpenCode · XHigh,76.0,120,47.5,77.5,Joint deals
+ewn,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,110.0,120,77.5,100.0,Joint deals
+ewn,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,202.0,360,42.21528,69.72222,Joint deals
+ewn,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,OpenCode · XHigh,81.0,120,55.0,79.16667,Joint deals
+ewn,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,101.0,120,72.5,94.1875,Joint deals
+ewn,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,OpenCode · XHigh,77.0,120,49.16667,77.5,Joint deals
+ewn,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,100.0,120,70.0,94.16667,Joint deals
+ewn,nemotron_20261217,Nemotron 3.5 Super VL,OpenCode · XHigh,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,29.0,40,57.5,85.0,Joint deals
+tag_coltexpress,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,184.0,360,30.0,73.05556,Joint deals
+tag_coltexpress,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,246.0,360,42.5,86.66667,Joint deals
+tag_coltexpress,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,OpenCode · XHigh,65.0,120,40.83333,67.5,Joint deals
+tag_coltexpress,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,74.0,120,50.0,73.33333,Joint deals
+tag_coltexpress,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,275.0,360,55.0,91.66667,Joint deals
+tag_coltexpress,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,OpenCode · XHigh,65.0,120,32.5,75.0,Joint deals
+tag_coltexpress,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,83.0,120,48.33333,87.5,Joint deals
+tag_coltexpress,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,OpenCode · XHigh,40.5,120,11.25,60.0,Joint deals
+tag_coltexpress,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,53.0,120,24.16667,67.5,Joint deals
+tag_coltexpress,nemotron_20261217,Nemotron 3.5 Super VL,OpenCode · XHigh,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,22.0,40,40.0,70.0,Joint deals
+tag_diamant,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,171.5,360,35.82986,60.0,Joint deals
+tag_diamant,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,205.0,360,43.33333,70.97569,Joint deals
+tag_diamant,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,108.0,120,77.5,98.33333,Joint deals
+tag_diamant,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,223.5,360,49.58333,75.0,Joint deals
+tag_diamant,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,103.0,120,74.16667,95.83333,Joint deals
+tag_diamant,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,91.0,120,64.16667,87.5,Joint deals
+tag_monopolydeal,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,22.0,360,0.0,15.83333,Joint deals
+tag_monopolydeal,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,154.0,360,7.5,75.83333,Joint deals
+tag_monopolydeal,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,87.0,120,57.5,84.16667,Joint deals
+tag_monopolydeal,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,306.0,360,68.05556,100.0,Joint deals
+tag_monopolydeal,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,111.0,120,82.5,99.16667,Joint deals
+tag_monopolydeal,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,97.0,120,66.66667,92.5,Joint deals
+tag_pentegrammai,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,160.0,360,30.83333,58.33333,Joint deals
+tag_pentegrammai,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,158.0,360,30.27778,57.5,Joint deals
+tag_pentegrammai,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,95.0,120,63.33333,92.5,Joint deals
+tag_pentegrammai,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,164.0,360,31.9375,59.16667,Joint deals
+tag_pentegrammai,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,103.0,120,76.66667,93.33333,Joint deals
+tag_pentegrammai,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,99.0,120,73.33333,90.83333,Joint deals
+tag_seasaltpaper,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,97.0,360,6.66667,54.72222,Joint deals
+tag_seasaltpaper,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,165.5,360,11.66667,73.88889,Joint deals
+tag_seasaltpaper,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,OpenCode · XHigh,119.0,120,95.0,100.0,Joint deals
+tag_seasaltpaper,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,39.0,120,8.33333,63.75,Joint deals
+tag_seasaltpaper,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,283.5,360,56.9375,95.0,Joint deals
+tag_seasaltpaper,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,OpenCode · XHigh,120.0,120,96.89808,100.0,Wilson
+tag_seasaltpaper,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,80.0,120,36.65625,90.83333,Joint deals
+tag_seasaltpaper,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,OpenCode · XHigh,116.0,120,90.83333,100.0,Joint deals
+tag_seasaltpaper,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,55.0,120,30.0,62.08333,Joint deals
+tag_seasaltpaper,nemotron_20261217,Nemotron 3.5 Super VL,OpenCode · XHigh,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,1.0,40,0.0,7.5,Joint deals
+tag_virus,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,161.0,360,33.04861,55.84028,Joint deals
+tag_virus,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,199.0,360,42.5,68.33333,Joint deals
+tag_virus,nemotron_20261217,Claude Sonnet 5.5,Claude Code · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,84.0,120,57.5,80.83333,Joint deals
+tag_virus,nemotron_20261217,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,222.0,360,45.83333,75.5625,Joint deals
+tag_virus,nemotron_20261217,GPT-6.1 Terra,Codex · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,80.0,120,51.66667,80.0,Joint deals
+tag_virus,nemotron_20261217,Hy4 Flash,OpenCode · High,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,74.0,120,49.14583,75.0,Joint deals
+clobber88,nocap_20261121,Claude Sonnet 5.5,Claude Code · High,Claude Sonnet 5.5,Claude Code · High · Uncapped,862.0,1800,9.33333,91.66667,Pair totals
+clobber88,nocap_20261121,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,518.0,1800,9.61111,62.44583,Pair totals
+clobber88,nocap_20261121,Claude Sonnet 5.5,Claude Code · High · Uncapped,GPT-6.1 Terra,Codex · High,460.0,1800,1.99583,62.16806,Pair totals
+ewn,nocap_20261121,Claude Sonnet 5.5,Claude Code · High,Claude Sonnet 5.5,Claude Code · High · Uncapped,878.0,1800,37.99861,58.5,Pair totals
+ewn,nocap_20261121,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,894.0,1800,38.88889,58.83333,Pair totals
+ewn,nocap_20261121,Claude Sonnet 5.5,Claude Code · High · Uncapped,GPT-6.1 Terra,Codex · High,948.0,1800,46.8875,58.33333,Pair totals
+tag_monopolydeal,nocap_20261121,Claude Sonnet 5.5,Claude Code · High,Claude Sonnet 5.5,Claude Code · High · Uncapped,647.0,1800,5.16667,61.0,Pair totals
+tag_monopolydeal,nocap_20261121,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,228.5,1800,0.0,21.50139,Pair totals
+tag_monopolydeal,nocap_20261121,Claude Sonnet 5.5,Claude Code · High · Uncapped,GPT-6.1 Terra,Codex · High,278.0,1800,9.66667,21.33333,Pair totals
+tag_pentegrammai,pente_four_systems_20261121,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,519.0,1350,4.88889,58.88889,Pair totals
+tag_pentegrammai,pente_four_systems_20261121,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,483.0,1350,4.44444,56.66667,Pair totals
+tag_pentegrammai,pente_four_systems_20261121,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,523.0,1350,4.44444,59.40926,Pair totals
+tag_pentegrammai,pente_four_systems_20261121,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,681.0,1350,44.44444,57.33333,Pair totals
+tag_pentegrammai,pente_four_systems_20261121,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,709.0,1350,47.25741,57.55556,Pair totals
+tag_pentegrammai,pente_four_systems_20261121,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,731.0,1350,48.59259,59.77778,Pair totals
+backgammon,replication_20261119,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,101.0,288,22.56076,47.91667,Pair totals
+tag_dominion,replication_20261119,Claude Sonnet 5.5,Claude Code · High,GPT-6.1 Terra,Codex · High,45.0,200,17.0,28.5,Pair totals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · High,Claude Sonnet 5.5,Claude Code · Low,252.5,360,51.65972,84.16667,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · High,Claude Sonnet 5.5,Claude Code · Max,171.5,240,30.0,100.0,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · High,Claude Sonnet 5.5,Claude Code · Medium,206.0,360,32.5,79.17361,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · High,Claude Sonnet 5.5,Claude Code · XHigh,185.5,360,21.38889,81.94444,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · Low,Claude Sonnet 5.5,Claude Code · Max,155.0,240,20.83333,100.0,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · Low,Claude Sonnet 5.5,Claude Code · Medium,126.0,360,22.22222,48.05556,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · Low,Claude Sonnet 5.5,Claude Code · XHigh,143.5,360,18.88889,67.5,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · Max,Claude Sonnet 5.5,Claude Code · Medium,65.0,240,0.0,64.58333,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · Max,Claude Sonnet 5.5,Claude Code · XHigh,70.0,240,0.0,77.5,Joint deals
+rs_harmonies,sonnet_effort_20261217,Claude Sonnet 5.5,Claude Code · Medium,Claude Sonnet 5.5,Claude Code · XHigh,193.0,360,26.94444,90.0,Joint deals
+amazons8,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,39.0,40,92.5,100.0,Pair totals
+amazons8,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,40.0,40,91.23784,100.0,Wilson
+amazons8,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+amazons8,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,23.0,40,42.5,72.5,Pair totals
+amazons8,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,40.0,40,91.23784,100.0,Wilson
+amazons8,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,18.0,40,30.0,60.0,Pair totals
+amazons8,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,0.0,40,0.0,8.76216,Wilson
+amazons8,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,0.0,40,0.0,8.76216,Wilson
+amazons8,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,0.0,40,0.0,8.76216,Wilson
+amazons8,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,20.0,40,35.0,65.0,Pair totals
+backgammon,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,24.0,40,45.0,75.0,Pair totals
+backgammon,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,32.0,40,67.5,92.5,Pair totals
+backgammon,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,32.0,40,67.5,92.5,Pair totals
+backgammon,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,25.0,40,47.5,77.5,Pair totals
+backgammon,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,21.0,40,37.5,67.5,Pair totals
+backgammon,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,31.0,40,65.0,90.0,Pair totals
+backgammon,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,21.0,40,37.5,67.5,Pair totals
+backgammon,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,27.0,40,52.5,82.5,Pair totals
+backgammon,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,15.0,40,22.5,52.5,Pair totals
+backgammon,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,11.0,40,15.0,42.5,Pair totals
+gin_rummy,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,18.0,40,30.0,60.0,Pair totals
+gin_rummy,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,16.0,40,25.0,55.0,Pair totals
+gin_rummy,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,21.5,40,37.5,68.75,Pair totals
+gin_rummy,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,16.0,40,25.0,55.0,Pair totals
+gin_rummy,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,18.5,40,31.25,61.25,Pair totals
+gin_rummy,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,20.0,40,35.0,65.0,Pair totals
+havannah6,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+havannah6,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,39.0,40,92.5,100.0,Pair totals
+havannah6,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,39.0,40,92.5,100.0,Pair totals
+havannah6,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+havannah6,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,0.0,40,0.0,8.76216,Wilson
+havannah6,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,2.0,40,0.0,12.5,Pair totals
+havannah6,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,0.0,40,0.0,8.76216,Wilson
+havannah6,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,3.0,40,0.0,17.5,Pair totals
+havannah6,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,20.0,40,35.0,65.0,Pair totals
+havannah6,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,35.0,40,77.5,97.5,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,65.5,80,68.75,92.5,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · High,Mistral Large 4,Mistral Vibe · High,60.5,80,59.96875,90.0,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · High,GLM 5.3 Flash,Mistral Vibe · Max,65.5,80,68.75,92.5,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · High,GLM 5.3,Mistral Vibe · Max,60.0,80,63.75,85.0,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,172.0,240,52.08333,85.41667,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · High,GLM 5.3 Flash,OpenCode · ZAI · Max,145.5,160,85.0,96.25,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,13.5,40,21.25,47.5,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,14.5,40,22.5,48.75,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,15.0,40,25.0,51.25,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,48.0,120,26.66667,53.33333,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,OpenCode · ZAI · Max,55.0,80,56.25,82.5,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,24.5,40,47.5,73.75,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,26.5,40,53.75,78.75,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,49.0,120,25.83333,57.91667,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,OpenCode · ZAI · Max,56.5,80,60.0,81.89062,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,27.0,40,55.0,80.0,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,47.0,120,26.25,52.91667,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3 Flash,OpenCode · ZAI · Max,63.0,80,63.75,90.0,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,35.5,120,18.33333,41.26042,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,GLM 5.3,Mistral Vibe · Max,GLM 5.3 Flash,OpenCode · ZAI · Max,48.5,80,47.5,73.75,Pair totals
+rs_dune_imperium,t3_gapfill_20261128/league,Hy4 Flash,OpenCode · High,GLM 5.3 Flash,OpenCode · ZAI · Max,191.5,240,70.83333,87.5,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · Max,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,17.5,40,27.5,58.75,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · Max,Mistral Large 4,Mistral Vibe · High,21.5,40,38.75,68.75,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · Max,GLM 5.3,Mistral Vibe · Max,29.0,40,57.5,85.0,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,GPT-6.1 Terra,Codex · Max,Hy4 Flash,OpenCode · High,38.5,40,90.0,100.0,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,19.0,40,32.5,62.5,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,28.5,40,57.5,85.0,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,38.0,40,87.5,100.0,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,29.0,40,57.5,85.0,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,38.0,40,87.5,100.0,Pair totals
+rs_lotr_duel,t3_gapfill_20261128/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,32.0,40,67.5,90.0,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,28.0,40,55.0,85.0,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,23.0,40,42.5,72.5,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,19.0,40,32.5,62.5,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,16.0,40,25.0,55.0,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,17.0,40,27.5,57.5,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,21.0,40,37.5,67.5,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,19.0,40,32.5,62.5,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,25.0,40,47.5,77.5,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,16.0,40,25.0,55.0,Pair totals
+tag_cantstop,t3_gapfill_20261128/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,12.0,40,17.5,45.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,29.0,40,57.5,87.5,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,31.0,40,65.0,90.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,26.0,40,50.0,80.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,30.0,40,60.0,87.5,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Gemini 4 Hydrogen,Antigravity · High,Hy4 Flash,OpenCode · High,29.0,40,57.5,85.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,14.0,40,20.0,50.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,19.0,40,32.5,62.5,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,12.0,40,15.0,45.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,15.0,40,22.5,52.5,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,19.0,40,32.5,62.5,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,14.0,40,20.0,50.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,15.0,40,22.5,52.5,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,14.0,40,20.0,50.0,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,13.0,40,17.5,47.5,Pair totals
+tag_loveletter,t3_gapfill_20261128/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,22.0,40,40.0,70.0,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,33.0,40,70.0,95.0,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+tag_sushigo,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,31.0,40,62.5,90.0,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,40.0,40,91.23784,100.0,Wilson
+tag_sushigo,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,37.0,40,82.5,100.0,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,13.5,40,20.0,47.5,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,34.0,40,72.5,95.0,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,1.5,40,0.0,10.0,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,20.0,40,35.0,65.0,Pair totals
+tag_sushigo,t3_gapfill_20261128/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,36.0,40,80.0,97.5,Pair totals
+amazons8,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,40.0,40,91.23784,100.0,Wilson
+amazons8,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,39.0,40,92.5,100.0,Pair totals
+amazons8,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,28.0,40,55.0,82.5,Pair totals
+amazons8,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,0.0,40,0.0,8.76216,Wilson
+amazons8,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,0.0,40,0.0,8.76216,Wilson
+amazons8,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,20.0,40,34.9375,65.0,Pair totals
+backgammon,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,32.0,40,67.5,92.5,Pair totals
+backgammon,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,33.0,40,70.0,92.5,Pair totals
+backgammon,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,24.0,40,45.0,75.0,Pair totals
+backgammon,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,25.0,40,47.5,77.5,Pair totals
+backgammon,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,9.0,40,10.0,35.0,Pair totals
+backgammon,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,12.0,40,17.5,45.0,Pair totals
+gin_rummy,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,19.0,40,32.4375,62.5,Pair totals
+gin_rummy,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,20.0,40,35.0,65.0,Pair totals
+gin_rummy,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,23.5,40,42.5,73.75,Pair totals
+havannah6,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,40.0,40,91.23784,100.0,Wilson
+havannah6,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,39.0,40,92.5,100.0,Pair totals
+havannah6,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+havannah6,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,3.0,40,0.0,17.5,Pair totals
+havannah6,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,25.0,40,47.5,77.5,Pair totals
+havannah6,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+rs_dune_imperium,t3_leaderboard_20261127/league,GPT-6.1 Terra,Codex · High,Mistral Large 4,Mistral Vibe · High,48.0,80,47.5,72.5,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GPT-6.1 Terra,Codex · High,GLM 5.3 Flash,Mistral Vibe · Max,54.5,80,52.5,83.75,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GPT-6.1 Terra,Codex · High,GLM 5.3,Mistral Vibe · Max,64.0,80,63.75,92.5,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,109.5,160,51.25,81.25,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GPT-6.1 Terra,Codex · High,GLM 5.3 Flash,OpenCode · ZAI · Max,142.5,160,81.25,96.25,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,21.5,40,41.25,66.25,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,28.0,40,57.46875,81.25,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,26.5,80,17.5,50.0,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,OpenCode · ZAI · Max,59.5,80,62.5,85.0,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,23.5,40,45.0,71.25,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,19.5,80,13.10938,37.5,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3 Flash,OpenCode · ZAI · Max,58.5,80,61.25,83.75,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,26.0,80,16.25,48.75,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,GLM 5.3,Mistral Vibe · Max,GLM 5.3 Flash,OpenCode · ZAI · Max,58.0,80,57.5,86.25,Pair totals
+rs_dune_imperium,t3_leaderboard_20261127/league,Hy4 Flash,OpenCode · High,GLM 5.3 Flash,OpenCode · ZAI · Max,126.0,160,63.125,93.125,Pair totals
+tag_cantstop,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,13.0,40,17.5,47.5,Pair totals
+tag_cantstop,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,25.0,40,47.5,77.5,Pair totals
+tag_cantstop,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,20.0,40,35.0,65.0,Pair totals
+tag_cantstop,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,25.0,40,47.5,77.5,Pair totals
+tag_cantstop,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,20.0,40,35.0,65.0,Pair totals
+tag_cantstop,t3_leaderboard_20261127/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,19.0,40,32.5,62.5,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,29.0,40,57.5,87.5,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,30.0,40,60.0,87.5,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,28.0,40,55.0,82.5,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,Gemini 4 Hydrogen,Antigravity · High,Hy4 Flash,OpenCode · High,26.0,40,50.0,80.0,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,23.0,40,42.5,72.5,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,19.0,40,32.5,62.5,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,17.0,40,27.5,57.5,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,20.0,40,35.0,65.0,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,20.0,40,35.0,65.0,Pair totals
+tag_loveletter,t3_leaderboard_20261127/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,21.0,40,37.5,67.5,Pair totals
+tag_sushigo,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,35.5,40,78.75,97.5,Pair totals
+tag_sushigo,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,12.0,40,17.5,45.0,Pair totals
+tag_sushigo,t3_leaderboard_20261127/league,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,29.5,40,61.25,86.25,Pair totals
+tag_sushigo,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,2.0,40,0.0,12.5,Pair totals
+tag_sushigo,t3_leaderboard_20261127/league,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,20.0,40,35.0,65.0,Pair totals
+tag_sushigo,t3_leaderboard_20261127/league,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,36.0,40,80.0,97.5,Pair totals
+rs_dune_imperium,Dune four-seat follow-up,Hy4 Flash,OpenCode · High,GLM 5.3 Flash,OpenCode · ZAI · Max,42.5,48,76.55698,94.81447,Wilson
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,Hy4 Flash,OpenCode · High,40.0,40,91.23784,100.0,Wilson
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,51.0,240,4.58333,40.0,Joint deals
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,Mistral Large 4,Mistral Vibe · High,3.0,240,0.0,4.16667,Joint deals
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,GLM 5.3 Flash,Mistral Vibe · Max,47.0,200,0.0,62.0,Joint deals
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,GLM 5.3,Mistral Vibe · Max,0.0,240,0.0,1.57539,Wilson
+amazons8,nov_league_20261130,Hy4 Flash,OpenCode · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,0.0,240,0.0,1.57539,Wilson
+amazons8,nov_league_20261130,Hy4 Flash,OpenCode · High,Mistral Large 4,Mistral Vibe · High,0.0,240,0.0,1.57539,Wilson
+amazons8,nov_league_20261130,Hy4 Flash,OpenCode · High,GLM 5.3 Flash,Mistral Vibe · Max,40.0,200,0.0,60.0,Joint deals
+amazons8,nov_league_20261130,Hy4 Flash,OpenCode · High,GLM 5.3,Mistral Vibe · Max,0.0,240,0.0,1.57539,Wilson
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,463.0,1440,6.94271,63.5434,Joint deals
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,560.0,1200,12.32083,80.0,Joint deals
+amazons8,nov_league_20261130,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,230.0,1440,0.41667,41.875,Joint deals
+amazons8,nov_league_20261130,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,798.0,1200,30.74792,94.83542,Joint deals
+amazons8,nov_league_20261130,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,217.0,1440,2.91667,31.25174,Joint deals
+amazons8,nov_league_20261130,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,194.0,1200,0.33125,45.66875,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,Hy4 Flash,OpenCode · High,54.0,160,5.0,70.0,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,173.0,480,16.25,57.91667,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,Mistral Large 4,Mistral Vibe · High,143.0,480,10.0,56.26042,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,GLM 5.3 Flash,Mistral Vibe · Max,379.0,480,53.33333,95.625,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,GLM 5.3,Mistral Vibe · Max,244.0,400,35.0,84.0,Joint deals
+clobber88,nov_league_20261130,Hy4 Flash,OpenCode · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,287.0,480,32.08333,87.91667,Joint deals
+clobber88,nov_league_20261130,Hy4 Flash,OpenCode · High,Mistral Large 4,Mistral Vibe · High,285.0,480,26.66667,83.75,Joint deals
+clobber88,nov_league_20261130,Hy4 Flash,OpenCode · High,GLM 5.3 Flash,Mistral Vibe · Max,406.0,480,57.89583,99.58333,Joint deals
+clobber88,nov_league_20261130,Hy4 Flash,OpenCode · High,GLM 5.3,Mistral Vibe · Max,251.0,400,11.0,96.5,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,626.0,1440,17.35764,68.96007,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,1142.0,1440,52.91146,97.29167,Joint deals
+clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,834.0,1200,45.57917,89.25208,Joint deals
+clobber88,nov_league_20261130,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,1159.0,1440,55.48438,97.91667,Joint deals
+clobber88,nov_league_20261130,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,885.0,1200,47.99583,94.41667,Joint deals
+clobber88,nov_league_20261130,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,467.0,1200,12.6625,68.5,Joint deals
+rs_dune_native,dune_build_20261222,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,37.0,40,85.0,100.0,Joint deals
+rs_dune_native,dune_build_20261222,Gemini Helium,Antigravity · XHigh,Mistral 5 Flash,Mistral Vibe · Max,37.5,40,85.0,100.0,Joint deals
+rs_dune_native,dune_build_20261222,Muse Ember 1.1,Muse · Max,Mistral 5 Flash,Mistral Vibe · Max,21.0,40,37.5,67.5,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,Gemini Helium,Antigravity · XHigh,13.0,40,17.5,47.5,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,Gemini 3.8 Flash,Antigravity · High,114.0,160,59.375,82.5,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,86.0,120,56.66667,84.1875,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,26.0,40,50.0,80.0,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,Mistral Large 4,Mistral Vibe · High,31.0,40,62.5,90.0,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,36.0,40,80.0,97.5,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,GLM 5.3,Mistral Vibe · Max,27.0,40,52.5,82.5,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,Muse Ember 1.1,Muse · Max,91.0,120,54.16667,100.0,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,Hy4 Flash,OpenCode · High,29.0,40,57.5,85.0,Joint deals
+backgammon,full_rr_20261223,Gemini 4 Hydrogen,Antigravity · High,Mistral 5 Flash,Mistral Vibe · Max,34.0,40,72.5,95.0,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,136.0,160,75.0,93.75,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · High,103.0,120,75.83333,94.16667,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,27.0,40,52.5,82.5,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Mistral Large 4,Mistral Vibe · High,32.0,40,67.5,92.5,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,GLM 5.3 Flash,Mistral Vibe · Max,38.0,40,87.5,100.0,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,GLM 5.3,Mistral Vibe · Max,31.0,40,65.0,90.0,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,104.0,120,72.5,100.0,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,32.0,40,67.5,92.5,Joint deals
+backgammon,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Mistral 5 Flash,Mistral Vibe · Max,33.0,40,70.0,95.0,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,Claude Sonnet 5.5,Claude Code · High,270.0,480,42.91667,70.0,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,67.0,160,28.75,56.25,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,Mistral Large 4,Mistral Vibe · High,94.0,160,45.625,71.875,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,GLM 5.3 Flash,Mistral Vibe · Max,119.0,160,60.60938,86.875,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,GLM 5.3,Mistral Vibe · Max,60.0,160,25.0,52.5,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,Muse Ember 1.1,Muse · Max,274.0,480,26.875,97.5,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,71.0,160,33.125,55.625,Joint deals
+backgammon,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,Mistral 5 Flash,Mistral Vibe · Max,104.0,160,51.875,76.875,Joint deals
+backgammon,full_rr_20261223,Claude Sonnet 5.5,Claude Code · High,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,51.0,120,27.5,57.5,Joint deals
+backgammon,full_rr_20261223,Claude Sonnet 5.5,Claude Code · High,Mistral Large 4,Mistral Vibe · High,55.0,120,28.33333,63.33333,Joint deals
+backgammon,full_rr_20261223,Claude Sonnet 5.5,Claude Code · High,GLM 5.3 Flash,Mistral Vibe · Max,90.0,120,62.5,87.5,Joint deals
+backgammon,full_rr_20261223,Claude Sonnet 5.5,Claude Code · High,GLM 5.3,Mistral Vibe · Max,37.0,120,15.0,50.0,Joint deals
+backgammon,full_rr_20261223,Claude Sonnet 5.5,Claude Code · High,Muse Ember 1.1,Muse · Max,198.0,360,25.83333,95.83333,Joint deals
+backgammon,full_rr_20261223,Claude Sonnet 5.5,Claude Code · High,Hy4 Flash,OpenCode · High,50.0,120,23.33333,61.66667,Joint deals
+backgammon,full_rr_20261223,Claude Sonnet 5.5,Claude Code · High,Mistral 5 Flash,Mistral Vibe · Max,64.0,120,33.33333,72.5,Joint deals
+backgammon,full_rr_20261223,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral Large 4,Mistral Vibe · High,24.0,40,45.0,75.0,Joint deals
+backgammon,full_rr_20261223,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3 Flash,Mistral Vibe · Max,29.0,40,57.5,85.0,Joint deals
+backgammon,full_rr_20261223,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,17.0,40,27.5,57.5,Joint deals
+backgammon,full_rr_20261223,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Muse Ember 1.1,Muse · Max,67.0,120,25.83333,95.0,Joint deals
+backgammon,full_rr_20261223,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,25.0,40,47.5,77.5,Joint deals
+backgammon,full_rr_20261223,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,Mistral 5 Flash,Mistral Vibe · Max,23.0,40,42.5,72.5,Joint deals
+backgammon,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,26.0,40,50.0,80.0,Joint deals
+backgammon,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,10.0,40,12.5,40.0,Joint deals
+backgammon,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,Muse Ember 1.1,Muse · Max,65.0,120,22.5,100.0,Joint deals
+backgammon,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,14.0,40,20.0,50.0,Joint deals
+backgammon,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,Mistral 5 Flash,Mistral Vibe · Max,25.0,40,47.5,77.5,Joint deals
+backgammon,full_rr_20261223,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,4.0,40,2.5,20.0,Joint deals
+backgammon,full_rr_20261223,GLM 5.3 Flash,Mistral Vibe · Max,Muse Ember 1.1,Muse · Max,48.0,120,13.33333,77.5,Joint deals
+backgammon,full_rr_20261223,GLM 5.3 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,12.0,40,17.5,45.0,Joint deals
+backgammon,full_rr_20261223,GLM 5.3 Flash,Mistral Vibe · Max,Mistral 5 Flash,Mistral Vibe · Max,16.0,40,25.0,55.0,Joint deals
+backgammon,full_rr_20261223,GLM 5.3,Mistral Vibe · Max,Muse Ember 1.1,Muse · Max,73.0,120,33.33333,97.5,Joint deals
+backgammon,full_rr_20261223,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,25.0,40,47.5,77.5,Joint deals
+backgammon,full_rr_20261223,GLM 5.3,Mistral Vibe · Max,Mistral 5 Flash,Mistral Vibe · Max,34.0,40,72.5,95.0,Joint deals
+backgammon,full_rr_20261223,Muse Ember 1.1,Muse · Max,Hy4 Flash,OpenCode · High,52.0,120,7.5,73.33333,Joint deals
+backgammon,full_rr_20261223,Muse Ember 1.1,Muse · Max,Mistral 5 Flash,Mistral Vibe · Max,65.0,120,22.5,80.0,Joint deals
+backgammon,full_rr_20261223,Hy4 Flash,OpenCode · High,Mistral 5 Flash,Mistral Vibe · Max,28.0,40,55.0,85.0,Joint deals
+os_cantstop,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,23.0,40,42.5,72.5,Joint deals
+os_cantstop,full_rr_20261223,Gemini Helium,Antigravity · XHigh,GPT-6.1 Terra,Codex · High,29.0,40,57.5,85.0,Joint deals
+os_cantstop,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Mistral Large 4,Mistral Vibe · High,32.0,40,67.5,92.5,Joint deals
+os_cantstop,full_rr_20261223,Gemini Helium,Antigravity · XHigh,GLM 5.3,Mistral Vibe · Max,31.0,40,65.0,90.0,Joint deals
+os_cantstop,full_rr_20261223,Gemini Helium,Antigravity · XHigh,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,24.0,40,45.0,75.0,Joint deals
+os_cantstop,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,28.0,40,55.0,85.0,Joint deals
+os_cantstop,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,GPT-6.1 Terra,Codex · High,23.0,40,42.5,72.5,Joint deals
+os_cantstop,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,Mistral Large 4,Mistral Vibe · High,32.0,40,67.5,92.5,Joint deals
+os_cantstop,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,GLM 5.3,Mistral Vibe · Max,31.0,40,65.0,90.0,Joint deals
+os_cantstop,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,17.0,40,27.5,57.5,Joint deals
+os_cantstop,full_rr_20261223,Gemini 3.8 Flash,Antigravity · High,Hy4 Flash,OpenCode · High,19.0,40,32.5,62.5,Joint deals
+os_cantstop,full_rr_20261223,GPT-6.1 Terra,Codex · High,Mistral Large 4,Mistral Vibe · High,27.0,40,52.5,82.5,Joint deals
+os_cantstop,full_rr_20261223,GPT-6.1 Terra,Codex · High,GLM 5.3,Mistral Vibe · Max,23.0,40,42.5,72.5,Joint deals
+os_cantstop,full_rr_20261223,GPT-6.1 Terra,Codex · High,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,16.0,40,25.0,55.0,Joint deals
+os_cantstop,full_rr_20261223,GPT-6.1 Terra,Codex · High,Hy4 Flash,OpenCode · High,20.0,40,35.0,65.0,Joint deals
+os_cantstop,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,19.0,40,32.5,65.0,Joint deals
+os_cantstop,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,10.0,40,12.5,37.5625,Joint deals
+os_cantstop,full_rr_20261223,Mistral Large 4,Mistral Vibe · High,Hy4 Flash,OpenCode · High,15.0,40,22.5,52.5,Joint deals
+os_cantstop,full_rr_20261223,GLM 5.3,Mistral Vibe · Max,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,16.0,40,25.0,55.0,Joint deals
+os_cantstop,full_rr_20261223,GLM 5.3,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,17.0,40,27.5,60.0,Joint deals
+os_cantstop,full_rr_20261223,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,Hy4 Flash,OpenCode · High,26.0,40,50.0,80.0,Joint deals
+rs_dune_native,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,37.5,40,86.25,100.0,Joint deals
+rs_dune_native,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Mistral 5 Flash,Mistral Vibe · Max,116.5,120,92.5,100.0,Joint deals
+rs_dune_native,full_rr_20261223,Muse Ember 1.1,Muse · Max,Mistral 5 Flash,Mistral Vibe · Max,82.0,120,53.75,82.5,Joint deals
+amazons8,helium_20261221,Gemini 4 Hydrogen,Antigravity · High,Gemini Helium,Antigravity · XHigh,3.0,40,0.0,17.5,Joint deals
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,160.0,160,97.65538,100.0,Wilson
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · High,118.0,120,93.33333,100.0,Joint deals
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,206.0,240,68.33333,98.75,Joint deals
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,Mistral Large 4,Mistral Vibe · High,269.0,280,90.35714,100.0,Joint deals
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,GLM 5.3 Flash,Mistral Vibe · Max,220.0,240,82.5,98.33333,Joint deals
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,GLM 5.3,Mistral Vibe · Max,155.0,280,33.92857,78.21429,Joint deals
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,120.0,120,96.89808,100.0,Wilson
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,37.0,40,82.5,100.0,Joint deals
+amazons8,helium_20261221,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,80.0,80,95.41819,100.0,Wilson
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,70.0,120,38.33333,78.33333,Joint deals
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · High,183.0,240,60.40625,89.16667,Joint deals
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,GPT-6.1 Terra,Codex · High,116.0,120,88.33333,100.0,Joint deals
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,236.0,240,95.0,100.0,Joint deals
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,Mistral Large 4,Mistral Vibe · High,240.0,240,98.42461,100.0,Wilson
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,GLM 5.3 Flash,Mistral Vibe · Max,240.0,240,98.42461,100.0,Wilson
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,GLM 5.3,Mistral Vibe · Max,160.0,160,97.65538,100.0,Wilson
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,117.0,120,90.0,100.0,Joint deals
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,120.0,120,96.89808,100.0,Wilson
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,194.0,200,92.5,100.0,Joint deals
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,Nemotron 3.5 Super VL,OpenCode · XHigh,39.0,40,92.5,100.0,Joint deals
+clobber88,helium_20261221,Gemini Helium,Antigravity · XHigh,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,78.0,80,92.5,100.0,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,342.0,360,89.44444,98.88889,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · High,644.5,680,90.44118,98.08824,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Low,116.0,120,90.83333,100.0,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Max,35.0,40,77.5,97.5,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Medium,105.0,120,79.16667,95.0,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · XHigh,103.0,120,75.0,95.0,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,GPT-6.1 Terra,Codex · High,37.5,40,85.0,100.0,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,82.5,120,56.66667,80.0,Joint deals
+rs_harmonies,helium_20261221,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,321.0,360,81.11111,95.55556,Joint deals
+havannah6,helium_20261221,Gemini 4 Hydrogen,Antigravity · High,Gemini Helium,Antigravity · XHigh,2.0,40,0.0,12.5,Joint deals
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,157.0,160,92.5,100.0,Joint deals
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · High,89.0,120,42.5,100.0,Joint deals
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,Mistral Large 4,Mistral Vibe · High,40.0,40,91.23784,100.0,Wilson
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,GLM 5.3 Flash,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,GLM 5.3,Mistral Vibe · Max,27.0,40,52.5,82.5,Joint deals
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,91.0,120,55.0,100.0,Joint deals
+havannah6,helium_20261221,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,40.0,40,91.23784,100.0,Wilson
+rs_harmonies,mistral5_harmonies_20261223,Gemini Helium,Antigravity · XHigh,Mistral 5 Flash,Mistral Vibe · Max,40.0,40,91.23784,100.0,Wilson
+rs_harmonies,mistral5_harmonies_20261223,Gemini 3.8 Flash,Antigravity · High,Mistral 5 Flash,Mistral Vibe · Max,195.0,360,33.33333,73.61806,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,Claude Sonnet 5.5,Claude Code · High,Mistral 5 Flash,Mistral Vibe · Max,473.5,680,57.71875,81.17831,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,Claude Sonnet 5.5,Claude Code · Low,Mistral 5 Flash,Mistral Vibe · Max,81.0,120,52.5,80.83333,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,Claude Sonnet 5.5,Claude Code · Max,Mistral 5 Flash,Mistral Vibe · Max,32.0,40,67.5,90.0,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,Claude Sonnet 5.5,Claude Code · Medium,Mistral 5 Flash,Mistral Vibe · Max,96.0,120,68.33333,90.0,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,Claude Sonnet 5.5,Claude Code · XHigh,Mistral 5 Flash,Mistral Vibe · Max,87.5,120,46.66667,95.0,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,GPT-6.1 Terra,Codex · High,Mistral 5 Flash,Mistral Vibe · Max,25.0,40,47.5,75.0,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,Mistral 5 Flash,Mistral Vibe · Max,Muse Ember 1.1,Muse · Max,9.5,120,1.66667,17.5,Joint deals
+rs_harmonies,mistral5_harmonies_20261223,Mistral 5 Flash,Mistral Vibe · Max,Hy4 Flash,OpenCode · High,203.0,360,42.22222,70.14236,Joint deals

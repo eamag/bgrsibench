@@ -1,0 +1,86 @@
+# Linux image the whole benchmark run happens in (see container/README.md).
+#
+# Toolchains and Python dependencies only. The repository is mounted at run time by
+# container/run.sh, so the image holds no code, run data, secrets or credentials.
+#
+# Build from the benchmark/ directory:
+#   docker build -f container/Dockerfile.agent --build-arg BENCH_UID="$(id -u)" \
+#     -t bgrsibench-agent:latest .
+#
+# Agent CLIs are not installed by default. Add them as npm packages:
+#   --build-arg AGENT_CLIS="@anthropic-ai/claude-code @openai/codex @earendil-works/pi-coding-agent"
+
+ARG PY_IMAGE=python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+ARG NODE_IMAGE=node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6
+
+FROM ${NODE_IMAGE} AS node
+
+FROM ${PY_IMAGE}
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Build tools (cargo, the Can't Stop port), Java 21 and Maven (TAG games), and what agents expect
+# of a shell.
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+      build-essential \
+      ca-certificates \
+      clang \
+      cmake \
+      curl \
+      git \
+      jq \
+      less \
+      maven \
+      openjdk-21-jdk-headless \
+      pkg-config \
+      procps \
+      ripgrep \
+      unzip \
+ && rm -rf /var/lib/apt/lists/* \
+ && ln -s "$(dirname "$(dirname "$(readlink -f "$(command -v javac)")")")" /opt/java-home
+
+ENV JAVA_HOME=/opt/java-home
+
+# Node.js 24 (Debian's is too old for some agent CLIs).
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules /usr/local/lib/node_modules
+RUN ln -s ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
+ && ln -s ../lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx \
+ && node --version && npm --version
+
+# Rust toolchain (rustc, cargo, rustfmt, clippy) plus the wasm target.
+ENV RUSTUP_HOME=/usr/local/rustup \
+    CARGO_HOME=/usr/local/cargo \
+    PATH=/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+ARG RUST_VERSION=1.100.0
+RUN curl -sSf https://sh.rustup.rs -o /tmp/rustup.sh \
+ && sh /tmp/rustup.sh -y --no-modify-path --profile default --default-toolchain "${RUST_VERSION}" \
+ && rm -f /tmp/rustup.sh \
+ && rustup target add wasm32-unknown-unknown \
+ && rustc --version && cargo --version \
+ && chmod -R a+rX /usr/local/rustup /usr/local/cargo
+
+# Python dependencies (OpenSpiel, numpy, Jinja2, psutil, JPype1, maturin) and uv.
+COPY requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt uv==0.12.0 \
+ && rm -f /tmp/requirements.txt
+
+ARG AGENT_CLIS=""
+RUN if [ -n "${AGENT_CLIS}" ]; then npm install -g ${AGENT_CLIS} && npm cache clean --force; fi
+
+# run.sh runs as the invoking uid. A passwd entry for it keeps tools that look up the current user
+# (node's os.userInfo, git) working.
+ARG BENCH_UID=1000
+RUN if ! getent passwd "${BENCH_UID}" >/dev/null; then \
+      echo "bench:x:${BENCH_UID}:${BENCH_UID}:bench:/home/bench:/bin/bash" >> /etc/passwd; fi \
+ && mkdir -p /home/bench && chmod 1777 /home/bench
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    HOME=/home/bench
+
+USER ${BENCH_UID}
+
+LABEL org.opencontainers.image.title="bgrsibench run container" \
+      org.opencontainers.image.description="Python 3.12 + Rust (wasm32) + Node.js + Java 21"

@@ -1,0 +1,24 @@
+# Browser build of the benchmark's own Dune engine (benchmark/rust_games/dune_native) for /play/dune.
+# Rebuild with ./build.sh; the output is committed at src/lib/games/dune/dune_engine.wasm.
+[package]
+name = "dune_web"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+benchgame = { path = "../../../benchmark/rust_games/benchgame" }
+dune_native = { path = "../../../benchmark/rust_games/dune_native" }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[workspace]

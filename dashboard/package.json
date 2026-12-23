@@ -1,0 +1,50 @@
+{
+  "name": "game-bot-league",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "data": "bun scripts/data.ts",
+    "dev": "bun scripts/dev.ts",
+    "build": "bun run data && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "bun run data && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "bun run data && bun test tests/data.test.ts src/lib/games/backgammon src/lib/games/dune",
+    "test:browser": "bun run build && playwright test",
+    "test:practice": "PRACTICE=1 playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "cf:types": "wrangler types",
+    "cf:check": "bun run build && wrangler deploy --dry-run",
+    "deploy": "bun run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.2",
+    "@sveltejs/adapter-cloudflare": "9",
+    "@sveltejs/kit": "^3.5.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/bun": "^1.4.5",
+    "fflate": "0.8.3",
+    "prettier": "^3.10.3",
+    "prettier-plugin-svelte": "^4.2.0",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
+    "typescript": "6.0.3",
+    "vite": "^8.4.4",
+    "wrangler": "^4.174.0",
+    "zod": "^4.6.7"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/londrina-solid": "^5.3.1",
+    "@fontsource/patrick-hand": "^5.3.1",
+    "@lobehub/icons-static-svg": "^1.107.0",
+    "@lucide/svelte": "^1.93.0",
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  }
+}

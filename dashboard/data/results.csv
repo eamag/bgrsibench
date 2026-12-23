@@ -1,0 +1,394 @@
+game,game_id,model,configuration,cohort,result,score_metric,score_pct,score_95_low,score_95_high,interval_method,points,games,builds,forfeits
+Harmonies,rs_harmonies,GPT-6.1 Terra,Codex · High,harmonies_all_20261122_replay,Peer scores,Match points,70.5278,59.05486,81.19444,Pair totals,1269.5,1800,1,0
+Amazons 8,amazons8,Gemini 4 Hydrogen,Antigravity · High,t3_gapfill_20261128/league,Peer scores,Match points,88.75,85.0,93.125,Pair totals,142.0,160,1,0
+Amazons 8,amazons8,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,73.125,67.5,78.75,Pair totals,117.0,160,1,0
+Amazons 8,amazons8,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,51.25,45.625,56.875,Pair totals,82.0,160,1,0
+Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,36.875,33.125,40.625,Pair totals,59.0,160,1,0
+Amazons 8,amazons8,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,0.0,0.0,2.34462,Wilson,0.0,160,1,0
+Backgammon (OpenSpiel),backgammon,Gemini 4 Hydrogen,Antigravity · High,t3_gapfill_20261128/league,Peer scores,Match points,70.625,63.75,77.5,Pair totals,113.0,160,1,0
+Backgammon (OpenSpiel),backgammon,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,55.625,48.125,62.5,Pair totals,89.0,160,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,55.0,47.5,62.5,Pair totals,88.0,160,1,0
+Backgammon (OpenSpiel),backgammon,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,43.125,36.25,50.0,Pair totals,69.0,160,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,25.625,18.75,32.5,Pair totals,41.0,160,1,0
+Can’t Stop (TAG),tag_cantstop,Hy4 Flash,OpenCode · High,t3_gapfill_20261128/league,Peer scores,Match points,60.625,53.75,68.125,Pair totals,97.0,160,1,0
+Can’t Stop (TAG),tag_cantstop,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,53.75,46.25,61.875,Pair totals,86.0,160,1,0
+Can’t Stop (TAG),tag_cantstop,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,50.625,43.125,58.125,Pair totals,81.0,160,1,0
+Can’t Stop (TAG),tag_cantstop,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,43.125,35.625,50.625,Pair totals,69.0,160,1,0
+Can’t Stop (TAG),tag_cantstop,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,41.875,34.375,49.39062,Pair totals,67.0,160,1,0
+Duel for Middle-earth,rs_lotr_duel,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,67.5,60.92969,74.0625,Pair totals,108.0,160,1,0
+Duel for Middle-earth,rs_lotr_duel,GPT-6.1 Terra,Codex · Max,t3_gapfill_20261128/league,Peer scores,Match points,66.5625,59.6875,72.8125,Pair totals,106.5,160,1,0
+Duel for Middle-earth,rs_lotr_duel,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,66.5625,60.3125,73.125,Pair totals,106.5,160,1,0
+Duel for Middle-earth,rs_lotr_duel,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,40.9375,34.375,47.19531,Pair totals,65.5,160,1,0
+Duel for Middle-earth,rs_lotr_duel,Hy4 Flash,OpenCode · High,t3_gapfill_20261128/league,Peer scores,Match points,8.4375,4.6875,12.5,Pair totals,13.5,160,1,0
+Dune: Imperium (WASM),rs_dune_imperium,GPT-6.1 Terra,Codex · High,t3_gapfill_20261128/league,Peer scores,Submitted-seat VP points,79.0278,69.58333,86.67014,Pair totals,569.0,720,2,0
+Dune: Imperium (WASM),rs_dune_imperium,Hy4 Flash,OpenCode · High,t3_gapfill_20261128/league,Peer scores,Submitted-seat VP points,58.3333,50.9375,67.5,Pair totals,560.0,960,3,0
+Dune: Imperium (WASM),rs_dune_imperium,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Submitted-seat VP points,50.625,44.125,57.125,Pair totals,202.5,400,1,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Submitted-seat VP points,48.125,42.375,54.25312,Pair totals,192.5,400,1,0
+Dune: Imperium (WASM),rs_dune_imperium,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Submitted-seat VP points,40.125,34.125,45.875,Pair totals,160.5,400,1,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Submitted-seat VP points,38.875,33.62188,44.25,Pair totals,155.5,400,1,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3 Flash,OpenCode · ZAI · Max,t3_gapfill_20261128/league,Peer scores,Submitted-seat VP points,22.2222,18.33333,25.97222,Pair totals,160.0,720,2,0
+Gin Rummy,gin_rummy,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,56.6667,47.5,65.02083,Pair totals,68.0,120,1,0
+Gin Rummy,gin_rummy,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,50.0,41.66667,58.33333,Pair totals,60.0,120,1,0
+Gin Rummy,gin_rummy,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,47.0833,38.33333,55.83333,Pair totals,56.5,120,1,0
+Gin Rummy,gin_rummy,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,46.25,37.5,55.0,Pair totals,55.5,120,1,0
+Havannah 6,havannah6,Gemini 4 Hydrogen,Antigravity · High,t3_gapfill_20261128/league,Peer scores,Match points,98.75,96.875,100.0,Pair totals,158.0,160,1,0
+Havannah 6,havannah6,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,69.375,65.625,73.125,Pair totals,111.0,160,1,0
+Havannah 6,havannah6,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,40.625,36.25,45.625,Pair totals,65.0,160,1,0
+Havannah 6,havannah6,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,40.0,35.625,44.375,Pair totals,64.0,160,1,0
+Havannah 6,havannah6,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,1.25,0.0,3.125,Pair totals,2.0,160,1,0
+Love Letter,tag_loveletter,Gemini 4 Hydrogen,Antigravity · High,t3_gapfill_20261128/league,Peer scores,Match points,72.5,66.0,78.5,Pair totals,145.0,200,1,0
+Love Letter,tag_loveletter,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,56.0,49.5,62.5,Pair totals,112.0,200,1,0
+Love Letter,tag_loveletter,Hy4 Flash,OpenCode · High,t3_gapfill_20261128/league,Peer scores,Match points,53.0,46.5,59.5,Pair totals,106.0,200,1,0
+Love Letter,tag_loveletter,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,41.5,35.0,48.0,Pair totals,83.0,200,1,0
+Love Letter,tag_loveletter,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,41.5,35.4875,47.5125,Pair totals,83.0,200,1,0
+Love Letter,tag_loveletter,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,35.5,28.5,41.5125,Pair totals,71.0,200,1,0
+Sushi Go!,tag_sushigo,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,90.0,85.625,94.375,Pair totals,144.0,160,1,0
+Sushi Go!,tag_sushigo,GLM 5.3,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,68.75,63.42969,74.0625,Pair totals,110.0,160,1,0
+Sushi Go!,tag_sushigo,Mistral Large 4,Mistral Vibe · High,t3_gapfill_20261128/league,Peer scores,Match points,57.1875,51.25,62.5,Pair totals,91.5,160,1,0
+Sushi Go!,tag_sushigo,Hy4 Flash,OpenCode · High,t3_gapfill_20261128/league,Peer scores,Match points,18.75,13.75,24.375,Pair totals,30.0,160,1,0
+Sushi Go!,tag_sushigo,GLM 5.3 Flash,Mistral Vibe · Max,t3_gapfill_20261128/league,Peer scores,Match points,15.3125,10.625,20.0,Pair totals,24.5,160,1,0
+Amazons 8,amazons8,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,77.6944,58.66458,99.0,Pair totals,2797.0,3600,3,
+Amazons 8,amazons8,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,47.5833,24.74792,69.97292,Pair totals,1713.0,3600,3,
+Amazons 8,amazons8,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,42.0357,12.5,74.28571,Pair totals,1177.0,2800,2,
+Amazons 8,amazons8,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,7.0625,0.375,16.375,Pair totals,113.0,1600,1,
+Amazons 8,amazons8,GPT-6.1 Terra,Codex · High,_interim_2026-11-17_1522,Peer scores,Match points,79.55,58.1,100.0,Pair totals,1591.0,2000,2,
+Amazons 8,amazons8,Claude Sonnet 5.5,Claude Code · High,_interim_2026-11-17_1522,Peer scores,Match points,50.0,20.34875,80.00125,Pair totals,1000.0,2000,2,
+Amazons 8,amazons8,Gemini 3.8 Flash,Antigravity · High,_interim_2026-11-17_1522,Peer scores,Match points,47.85,15.5,80.2,Pair totals,957.0,2000,2,
+Amazons 8,amazons8,Hy4 Flash,OpenCode · High,_interim_2026-11-17_1522,Peer scores,Match points,4.3333,0.0,9.5,Pair totals,52.0,1200,1,
+Amazons 8,amazons8,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,61.6667,35.83333,83.33333,Joint deals,74.0,120,3,46
+Amazons 8,amazons8,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,38.3333,16.66667,64.16667,Joint deals,46.0,120,1,0
+Amazons 8,amazons8,Gemini 4 Hydrogen,Antigravity · High,t3_leaderboard_20261127/league,Peer scores,Match points,89.1667,84.16667,94.16667,Pair totals,107.0,120,1,0
+Amazons 8,amazons8,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,60.0,53.33333,67.5,Pair totals,72.0,120,1,0
+Amazons 8,amazons8,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,50.8333,45.0,55.83333,Pair totals,61.0,120,1,0
+Amazons 8,amazons8,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Match points,0.0,0.0,3.10192,Wilson,0.0,120,1,0
+Amazons 8,amazons8,GLM 5.3,Mistral Vibe · Max,nov_league_20261130,Peer scores,Match points,85.943,72.41228,95.59265,Joint deals,3919.0,4560,6,9
+Amazons 8,amazons8,Mistral Large 4,Mistral Vibe · High,nov_league_20261130,Peer scores,Match points,54.1447,37.89419,68.44572,Joint deals,2469.0,4560,6,0
+Amazons 8,amazons8,GLM 5.3 Flash,Mistral Vibe · Max,nov_league_20261130,Peer scores,Match points,38.725,14.47438,66.47562,Joint deals,1549.0,4000,5,801
+Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,nov_league_20261130,Peer scores,Match points,36.886,16.00768,60.17599,Joint deals,1682.0,4560,6,9
+Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,nov_league_20261130,Peer scores,Match points,14.6875,6.77083,24.27344,Joint deals,141.0,960,1,0
+Amazons 8,amazons8,Hy4 Flash,OpenCode · High,nov_league_20261130,Peer scores,Match points,4.1667,0.0,12.5,Joint deals,40.0,960,1,920
+Backgammon (OpenSpiel),backgammon,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,59.3194,52.33299,67.19479,Pair totals,4271.0,7200,3,
+Backgammon (OpenSpiel),backgammon,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,52.9688,47.52891,59.18828,Pair totals,1695.0,3200,1,
+Backgammon (OpenSpiel),backgammon,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,48.6607,42.10625,54.96429,Pair totals,2725.0,5600,2,
+Backgammon (OpenSpiel),backgammon,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,40.4028,27.62396,50.75,Pair totals,2909.0,7200,3,
+Backgammon (OpenSpiel),backgammon,GPT-6.1 Terra,Codex · High,_interim_2026-11-17_1522,Peer scores,Match points,58.825,54.09875,64.05,Pair totals,2353.0,4000,2,
+Backgammon (OpenSpiel),backgammon,Hy4 Flash,OpenCode · High,_interim_2026-11-17_1522,Peer scores,Match points,48.75,45.25,52.29271,Pair totals,1170.0,2400,1,
+Backgammon (OpenSpiel),backgammon,Claude Sonnet 5.5,Claude Code · High,_interim_2026-11-17_1522,Peer scores,Match points,47.0,41.89875,52.8525,Pair totals,1880.0,4000,2,
+Backgammon (OpenSpiel),backgammon,Gemini 3.8 Flash,Antigravity · High,_interim_2026-11-17_1522,Peer scores,Match points,44.925,38.8975,49.35,Pair totals,1797.0,4000,2,
+Backgammon (OpenSpiel),backgammon,GPT-6.1 Terra,Codex · High,_preview_2026-11-17,Peer scores,Match points,56.5625,51.93594,61.625,Pair totals,905.0,1600,1,
+Backgammon (OpenSpiel),backgammon,Hy4 Flash,OpenCode · High,_preview_2026-11-17,Peer scores,Match points,51.1875,48.31094,54.125,Pair totals,819.0,1600,1,
+Backgammon (OpenSpiel),backgammon,Gemini 3.8 Flash,Antigravity · High,_preview_2026-11-17,Peer scores,Match points,48.4167,43.91667,52.75,Pair totals,1162.0,2400,2,
+Backgammon (OpenSpiel),backgammon,Claude Sonnet 5.5,Claude Code · High,_preview_2026-11-17,Peer scores,Match points,44.625,41.9375,47.4375,Pair totals,714.0,1600,1,
+Backgammon (OpenSpiel),backgammon,GPT-6.1 Terra,Codex · High,replication_20261119,Peer scores,Match points,64.9306,52.08333,77.43924,Pair totals,187.0,288,3,0
+Backgammon (OpenSpiel),backgammon,Claude Sonnet 5.5,Claude Code · High,replication_20261119,Peer scores,Match points,35.0694,22.56076,47.91667,Pair totals,101.0,288,3,0
+Backgammon (OpenSpiel),backgammon,Gemini 4 Hydrogen,Antigravity · High,t3_leaderboard_20261127/league,Peer scores,Match points,74.1667,66.64583,81.66667,Pair totals,89.0,120,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,62.5,54.16667,70.83333,Pair totals,75.0,120,1,0
+Backgammon (OpenSpiel),backgammon,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Match points,35.0,27.5,42.5,Pair totals,42.0,120,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,28.3333,20.83333,35.83333,Pair totals,34.0,120,1,0
+Breakthrough 5×5,breakthrough5,Hy4 Flash,OpenCode · High,archive_peer_league_20261218,Peer scores,Match points,58.125,0.0,100.0,Pair totals,93.0,160,2,0
+Breakthrough 5×5,breakthrough5,Gemini 3.8 Flash,Antigravity · High,archive_peer_league_20261218,Peer scores,Match points,41.875,0.0,100.0,Pair totals,67.0,160,2,0
+Can’t Stop (TAG),tag_cantstop,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,60.0,55.25,64.75,Pair totals,240.0,400,1,
+Can’t Stop (TAG),tag_cantstop,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,40.0,35.25,44.75,Pair totals,160.0,400,1,
+Can’t Stop (TAG),tag_cantstop,GPT-6.1 Terra,Codex · High,_interim_2026-11-17_1522,Peer scores,Match points,60.0,55.25,64.75,Pair totals,240.0,400,1,
+Can’t Stop (TAG),tag_cantstop,Claude Sonnet 5.5,Claude Code · High,_interim_2026-11-17_1522,Peer scores,Match points,40.0,35.25,44.75,Pair totals,160.0,400,1,
+Can’t Stop (TAG),tag_cantstop,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,68.6111,59.72222,76.66667,Joint deals,247.0,360,3,0
+Can’t Stop (TAG),tag_cantstop,Gemini 3.8 Flash,Antigravity · High,muse_20261217,Peer scores,Match points,49.0,37.0,62.5,Joint deals,98.0,200,1,0
+Can’t Stop (TAG),tag_cantstop,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,38.0,30.0,46.5,Joint deals,76.0,200,1,0
+Can’t Stop (TAG),tag_cantstop,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,29.5,21.5,38.0,Joint deals,59.0,200,1,0
+Can’t Stop (TAG),tag_cantstop,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,60.0,51.66667,69.16667,Pair totals,72.0,120,1,0
+Can’t Stop (TAG),tag_cantstop,Hy4 Flash,OpenCode · High,t3_leaderboard_20261127/league,Peer scores,Match points,50.8333,41.66667,60.0,Pair totals,61.0,120,1,0
+Can’t Stop (TAG),tag_cantstop,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Match points,48.3333,40.0,56.66667,Pair totals,58.0,120,1,0
+Can’t Stop (TAG),tag_cantstop,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,40.8333,32.5,49.16667,Pair totals,49.0,120,1,0
+Cipher (medium),nv_bidding_m,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,50.57,49.51988,51.63012,Pair totals,40456.0,80000,2,
+Cipher (medium),nv_bidding_m,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,49.43,48.36988,50.48012,Pair totals,39544.0,80000,2,
+Clobber 8×8,clobber88,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,74.5556,39.62111,92.20056,Pair totals,3355.0,4500,3,0
+Clobber 8×8,clobber88,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,25.4444,7.79944,60.37889,Pair totals,1145.0,4500,3,0
+Clobber 8×8,clobber88,GPT-6.1 Terra,Codex · High,capped_leagues_20261120/preview,Peer scores,Match points,70.1389,37.15278,92.36979,Pair totals,202.0,288,3,0
+Clobber 8×8,clobber88,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120/preview,Peer scores,Match points,29.8611,7.63021,62.84722,Pair totals,86.0,288,3,0
+Clobber 8×8,clobber88,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,67.6852,40.83102,91.66667,Joint deals,731.0,1080,3,171
+Clobber 8×8,clobber88,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,53.7037,30.27778,78.0625,Joint deals,580.0,1080,3,1
+Clobber 8×8,clobber88,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,53.7037,31.10648,75.28009,Joint deals,580.0,1080,3,76
+Clobber 8×8,clobber88,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,24.9074,4.8125,47.77778,Joint deals,269.0,1080,3,29
+Clobber 8×8,clobber88,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,79.1667,58.24074,93.98148,Joint deals,855.0,1080,3,0
+Clobber 8×8,clobber88,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,55.9259,34.07407,74.44676,Joint deals,604.0,1080,3,0
+Clobber 8×8,clobber88,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,39.8148,16.10417,65.38889,Joint deals,430.0,1080,3,0
+Clobber 8×8,clobber88,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,33.625,15.74375,54.75625,Joint deals,269.0,800,2,0
+Clobber 8×8,clobber88,Nemotron 3.5 Super VL,OpenCode · XHigh,nemotron_20261217,Peer scores,Match points,18.6364,7.5,32.04545,Joint deals,82.0,440,1,0
+Clobber 8×8,clobber88,GPT-6.1 Terra,Codex · High,nocap_20261121,Peer scores,Match points,72.8333,42.08056,90.61319,Pair totals,2622.0,3600,3,5
+Clobber 8×8,clobber88,Claude Sonnet 5.5,Claude Code · High · Uncapped,nocap_20261121,Peer scores,Match points,38.8333,5.08333,70.67083,Pair totals,1398.0,3600,3,10
+Clobber 8×8,clobber88,Claude Sonnet 5.5,Claude Code · High,nocap_20261121,Peer scores,Match points,38.3333,15.49861,64.36597,Pair totals,1380.0,3600,3,4
+Clobber 8×8,clobber88,Mistral Large 4,Mistral Vibe · High,nov_league_20261130,Peer scores,Match points,67.2619,45.96577,85.71478,Joint deals,3390.0,5040,6,11
+Clobber 8×8,clobber88,Hy4 Flash,OpenCode · High,nov_league_20261130,Peer scores,Match points,66.75,41.0975,88.0,Joint deals,1335.0,2000,2,5
+Clobber 8×8,clobber88,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,nov_league_20261130,Peer scores,Match points,61.5476,45.55308,76.78571,Joint deals,3102.0,5040,6,2
+Clobber 8×8,clobber88,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,nov_league_20261130,Peer scores,Match points,49.65,35.7,62.5025,Joint deals,993.0,2000,2,1
+Clobber 8×8,clobber88,GLM 5.3,Mistral Vibe · Max,nov_league_20261130,Peer scores,Match points,39.0682,22.54489,54.525,Joint deals,1719.0,4400,5,0
+Clobber 8×8,clobber88,GLM 5.3 Flash,Mistral Vibe · Max,nov_league_20261130,Peer scores,Match points,24.2262,7.85615,44.3254,Joint deals,1221.0,5040,6,845
+Colt Express,tag_coltexpress,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,58.7698,45.05903,78.09673,Pair totals,1481.0,2520,3,0
+Colt Express,tag_coltexpress,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,41.2302,21.90327,54.94097,Pair totals,1039.0,2520,3,0
+Colt Express,tag_coltexpress,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,64.537,47.26736,79.72222,Joint deals,697.0,1080,3,154
+Colt Express,tag_coltexpress,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,59.3981,46.66551,72.87269,Joint deals,641.5,1080,3,1
+Colt Express,tag_coltexpress,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,38.8889,20.0,59.16667,Joint deals,420.0,1080,3,176
+Colt Express,tag_coltexpress,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,37.1759,17.36111,53.98843,Joint deals,401.5,1080,3,240
+Colt Express,tag_coltexpress,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,62.3958,44.78906,76.875,Joint deals,599.0,960,3,158
+Colt Express,tag_coltexpress,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,59.2708,44.68229,72.1875,Joint deals,569.0,960,3,3
+Colt Express,tag_coltexpress,Nemotron 3.5 Super VL,OpenCode · XHigh,nemotron_20261217,Peer scores,Match points,52.875,41.49688,63.375,Joint deals,211.5,400,1,78
+Colt Express,tag_coltexpress,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,42.0,31.75,52.00625,Joint deals,168.0,400,1,0
+Colt Express,tag_coltexpress,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,30.4688,15.3125,50.3151,Joint deals,292.5,960,3,211
+Diamant,tag_diamant,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,52.8951,48.46898,56.30972,Pair totals,4284.5,8100,3,0
+Diamant,tag_diamant,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,47.1049,43.69028,51.53102,Pair totals,3815.5,8100,3,0
+Diamant,tag_diamant,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,57.037,49.49074,64.90741,Joint deals,616.0,1080,3,0
+Diamant,tag_diamant,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,53.1944,45.87963,61.11111,Joint deals,574.5,1080,3,0
+Diamant,tag_diamant,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,49.7685,41.52778,58.05556,Joint deals,537.5,1080,3,3
+Diamant,tag_diamant,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,40.0,23.19444,53.7037,Joint deals,432.0,1080,3,6
+Diamant,tag_diamant,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,61.3095,53.27232,69.94196,Joint deals,515.0,840,3,0
+Diamant,tag_diamant,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,57.6786,50.17857,66.07292,Joint deals,484.5,840,3,0
+Diamant,tag_diamant,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,45.5357,34.82143,55.95536,Joint deals,382.5,840,3,2
+Diamant,tag_diamant,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,16.1111,9.44444,24.16667,Joint deals,58.0,360,1,0
+Dominion,tag_dominion,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,78.0,72.25,83.5,Pair totals,156.0,200,1,
+Dominion,tag_dominion,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,22.0,16.5,27.75,Pair totals,44.0,200,1,
+Dominion,tag_dominion,GPT-6.1 Terra,Codex · High,dominion_builds_20261119/fresh,Peer scores,Match points,52.875,41.0,63.75,Pair totals,211.5,400,2,0
+Dominion,tag_dominion,Claude Sonnet 5.5,Claude Code · High,dominion_builds_20261119/fresh,Peer scores,Match points,47.125,36.25,59.0,Pair totals,188.5,400,1,0
+Dominion,tag_dominion,GPT-6.1 Terra,Codex · High,dominion_builds_20261119/primary,Peer scores,Match points,79.75,72.75,86.25,Pair totals,319.0,400,2,0
+Dominion,tag_dominion,Claude Sonnet 5.5,Claude Code · High,dominion_builds_20261119/primary,Peer scores,Match points,20.25,13.75,27.25,Pair totals,81.0,400,1,0
+Dominion,tag_dominion,GPT-6.1 Terra,Codex · High,replication_20261119,Peer scores,Match points,77.5,71.5,83.0,Pair totals,155.0,200,1,0
+Dominion,tag_dominion,Claude Sonnet 5.5,Claude Code · High,replication_20261119,Peer scores,Match points,22.5,17.0,28.5,Pair totals,45.0,200,1,0
+Dune: Imperium (WASM),rs_dune_imperium,Hy4 Flash,OpenCode · High,Dune four-seat follow-up,Peer scores,Submitted-seat VP points,88.5417,76.55698,94.81447,Wilson,42.5,48,2,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3 Flash,OpenCode · ZAI · Max,Dune four-seat follow-up,Peer scores,Submitted-seat VP points,11.4583,5.18553,23.44302,Wilson,5.5,48,2,0
+Dune: Imperium (WASM),rs_dune_imperium,Hy4 Flash,OpenCode · High,dune_t3_pilot_20261126/league,Peer scores,Submitted-seat VP points,81.25,66.25,93.125,Pair totals,130.0,160,2,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3 Flash,OpenCode · ZAI · Max,dune_t3_pilot_20261126/league,Peer scores,Submitted-seat VP points,18.75,6.875,33.75,Pair totals,30.0,160,2,0
+Dune: Imperium (WASM),rs_dune_imperium,GPT-6.1 Terra,Codex · High,t3_leaderboard_20261127/league,Peer scores,Submitted-seat VP points,74.7321,66.07143,81.96429,Pair totals,418.5,560,2,0
+Dune: Imperium (WASM),rs_dune_imperium,Hy4 Flash,OpenCode · High,t3_leaderboard_20261127/league,Peer scores,Submitted-seat VP points,61.5179,51.60714,72.32143,Pair totals,344.5,560,2,0
+Dune: Imperium (WASM),rs_dune_imperium,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Submitted-seat VP points,52.3438,46.40625,58.4375,Pair totals,167.5,320,1,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Submitted-seat VP points,45.4688,39.37109,51.875,Pair totals,145.5,320,1,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Submitted-seat VP points,40.1562,33.4375,46.875,Pair totals,128.5,320,1,0
+Dune: Imperium (WASM),rs_dune_imperium,GLM 5.3 Flash,OpenCode · ZAI · Max,t3_leaderboard_20261127/league,Peer scores,Submitted-seat VP points,20.625,15.53571,25.89509,Pair totals,115.5,560,2,0
+EinStein würfelt nicht,ewn,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,50.8111,40.63333,58.56694,Pair totals,4573.0,9000,3,0
+EinStein würfelt nicht,ewn,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,49.1889,41.43306,59.36667,Pair totals,4427.0,9000,3,0
+EinStein würfelt nicht,ewn,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,56.2963,42.77778,69.16667,Joint deals,608.0,1080,3,0
+EinStein würfelt nicht,ewn,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,52.7778,44.07407,61.38889,Joint deals,570.0,1080,3,1
+EinStein würfelt nicht,ewn,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,49.2593,32.95833,63.05556,Joint deals,532.0,1080,3,0
+EinStein würfelt nicht,ewn,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,41.6667,30.82639,53.42593,Joint deals,450.0,1080,3,0
+EinStein würfelt nicht,ewn,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,61.6667,46.875,74.79427,Joint deals,592.0,960,3,0
+EinStein würfelt nicht,ewn,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,57.0833,49.16667,65.20833,Joint deals,548.0,960,3,0
+EinStein würfelt nicht,ewn,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,50.5208,41.25,61.25,Joint deals,485.0,960,3,0
+EinStein würfelt nicht,ewn,Nemotron 3.5 Super VL,OpenCode · XHigh,nemotron_20261217,Peer scores,Match points,38.75,30.0,48.0,Joint deals,155.0,400,1,0
+EinStein würfelt nicht,ewn,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,15.0,7.75,24.25,Joint deals,60.0,400,1,0
+EinStein würfelt nicht,ewn,Claude Sonnet 5.5,Claude Code · High · Uncapped,nocap_20261121,Peer scores,Match points,51.9444,45.74861,58.38958,Pair totals,1870.0,3600,3,0
+EinStein würfelt nicht,ewn,Claude Sonnet 5.5,Claude Code · High,nocap_20261121,Peer scores,Match points,49.2222,38.80417,57.75,Pair totals,1772.0,3600,3,0
+EinStein würfelt nicht,ewn,GPT-6.1 Terra,Codex · High,nocap_20261121,Peer scores,Match points,48.8333,43.13819,55.13958,Pair totals,1758.0,3600,3,3
+Gin Rummy,gin_rummy,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,55.3556,52.03326,58.21674,Pair totals,9964.0,18000,3,
+Gin Rummy,gin_rummy,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,55.2333,52.28576,57.98354,Pair totals,9942.0,18000,3,
+Gin Rummy,gin_rummy,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,51.2188,48.89359,53.48156,Pair totals,4097.5,8000,1,
+Gin Rummy,gin_rummy,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,35.6893,31.06375,40.815,Pair totals,4996.5,14000,2,
+Gin Rummy,gin_rummy,GPT-6.1 Terra,Codex · High,_interim_2026-11-17_1522,Peer scores,Match points,59.3625,56.69359,62.0625,Pair totals,4749.0,8000,2,
+Gin Rummy,gin_rummy,Hy4 Flash,OpenCode · High,_interim_2026-11-17_1522,Peer scores,Match points,53.46,50.99,55.87,Pair totals,2673.0,5000,1,
+Gin Rummy,gin_rummy,Claude Sonnet 5.5,Claude Code · High,_interim_2026-11-17_1522,Peer scores,Match points,52.95,50.31975,55.58025,Pair totals,2647.5,5000,1,
+Gin Rummy,gin_rummy,Gemini 3.8 Flash,Antigravity · High,_interim_2026-11-17_1522,Peer scores,Match points,36.6313,32.28719,41.13781,Pair totals,2930.5,8000,2,
+Gin Rummy,gin_rummy,GPT-6.1 Terra,Codex · High,_preview_2026-11-17,Peer scores,Match points,60.45,57.99969,62.71281,Pair totals,2418.0,4000,1,
+Gin Rummy,gin_rummy,Hy4 Flash,OpenCode · High,_preview_2026-11-17,Peer scores,Match points,55.1375,51.6875,58.47531,Pair totals,2205.5,4000,1,
+Gin Rummy,gin_rummy,Claude Sonnet 5.5,Claude Code · High,_preview_2026-11-17,Peer scores,Match points,54.85,51.59969,57.90094,Pair totals,2194.0,4000,1,
+Gin Rummy,gin_rummy,Gemini 3.8 Flash,Antigravity · High,_preview_2026-11-17,Peer scores,Match points,36.375,31.81667,41.11708,Pair totals,2182.5,6000,2,
+Gin Rummy,gin_rummy,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,55.625,45.0,66.875,Pair totals,44.5,80,1,0
+Gin Rummy,gin_rummy,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Match points,48.75,37.5,60.0,Pair totals,39.0,80,1,0
+Gin Rummy,gin_rummy,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,45.625,34.98438,55.64062,Pair totals,36.5,80,1,0
+Harmonies,rs_harmonies,GPT-6.1 Terra,Codex · High,harmonies_all_20261122,Peer scores,Match points,70.5278,59.05486,81.19444,Pair totals,1269.5,1800,1,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High,harmonies_all_20261122,Peer scores,Match points,55.6429,31.03065,77.97768,Pair totals,2337.0,4200,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,harmonies_all_20261122,Peer scores,Match points,44.9048,24.9994,64.35982,Pair totals,1886.0,4200,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,harmonies_all_20261122,Peer scores,Match points,40.6548,0.14286,72.92857,Pair totals,1707.5,4200,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High,harmonies_all_20261122_replay,Peer scores,Match points,55.6429,31.03065,77.97768,Pair totals,2337.0,4200,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,harmonies_all_20261122_replay,Peer scores,Match points,44.9048,24.9994,64.35982,Pair totals,1886.0,4200,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,harmonies_all_20261122_replay,Peer scores,Match points,40.6548,0.14286,72.92857,Pair totals,1707.5,4200,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High · Tier 3,ladder_20261122_gemini,Peer scores,Match points,79.4444,62.52708,91.79271,Pair totals,2860.0,3600,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High · Tier 2,ladder_20261122_gemini,Peer scores,Match points,42.9861,20.99931,63.25069,Pair totals,1547.5,3600,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High · Tier 1,ladder_20261122_gemini,Peer scores,Match points,27.5694,0.24792,53.25278,Pair totals,992.5,3600,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High · Tier 3,ladder_20261122_gemini_replay,Peer scores,Match points,79.4444,62.52708,91.79271,Pair totals,2860.0,3600,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High · Tier 2,ladder_20261122_gemini_replay,Peer scores,Match points,42.9861,20.99931,63.25069,Pair totals,1547.5,3600,3,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High · Tier 1,ladder_20261122_gemini_replay,Peer scores,Match points,27.5694,0.24792,53.25278,Pair totals,992.5,3600,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High · Tier 3,ladder_20261122_hy4,Peer scores,Match points,63.875,50.45417,76.73681,Pair totals,2299.5,3600,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High · Tier 1,ladder_20261122_hy4,Peer scores,Match points,43.5694,22.65208,64.79444,Pair totals,1568.5,3600,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High · Tier 2,ladder_20261122_hy4,Peer scores,Match points,42.5556,21.29132,62.85035,Pair totals,1532.0,3600,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High · Tier 3,ladder_20261122_hy4_replay,Peer scores,Match points,63.875,50.45417,76.73681,Pair totals,2299.5,3600,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High · Tier 1,ladder_20261122_hy4_replay,Peer scores,Match points,43.5694,22.65208,64.79444,Pair totals,1568.5,3600,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High · Tier 2,ladder_20261122_hy4_replay,Peer scores,Match points,42.5556,21.29132,62.85035,Pair totals,1532.0,3600,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High · Tier 3,ladder_20261122_sonnet,Peer scores,Match points,78.9722,65.25937,91.4184,Pair totals,2843.0,3600,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High · Tier 2,ladder_20261122_sonnet,Peer scores,Match points,56.1806,42.87465,72.19583,Pair totals,2022.5,3600,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High · Tier 1,ladder_20261122_sonnet,Peer scores,Match points,14.8472,7.52674,23.16667,Pair totals,534.5,3600,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High · Tier 3,ladder_20261122_sonnet_replay,Peer scores,Match points,78.9722,65.25937,91.4184,Pair totals,2843.0,3600,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High · Tier 2,ladder_20261122_sonnet_replay,Peer scores,Match points,56.1806,42.87465,72.19583,Pair totals,2022.5,3600,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High · Tier 1,ladder_20261122_sonnet_replay,Peer scores,Match points,14.8472,7.52674,23.16667,Pair totals,534.5,3600,3,0
+Harmonies,rs_harmonies,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,89.1667,77.07986,98.19444,Joint deals,642.0,720,3,58
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,muse_20261217,Peer scores,Match points,30.625,4.16667,55.42014,Joint deals,220.5,720,3,23
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,30.2083,14.30556,50.55556,Joint deals,217.5,720,3,5
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,sonnet_effort_20261217,Peer scores,Match points,61.7803,39.76705,78.86553,Joint deals,815.5,1320,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,sonnet_effort_20261217,Peer scores,Match points,57.2727,43.18182,70.83712,Joint deals,756.0,1320,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,sonnet_effort_20261217,Peer scores,Match points,55.1515,27.42045,76.44129,Joint deals,728.0,1320,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,sonnet_effort_20261217,Peer scores,Match points,40.303,27.34659,53.5625,Joint deals,532.0,1320,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,sonnet_effort_20261217,Peer scores,Match points,30.0521,0.0,67.70833,Joint deals,288.5,960,2,0
+Havannah 6,havannah6,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,65.2222,47.6625,78.63889,Pair totals,2348.0,3600,3,
+Havannah 6,havannah6,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,53.3333,40.41528,66.58333,Pair totals,1920.0,3600,3,
+Havannah 6,havannah6,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,52.7857,40.85357,65.50536,Pair totals,1478.0,2800,2,
+Havannah 6,havannah6,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,3.375,1.125,6.31406,Pair totals,54.0,1600,1,
+Havannah 6,havannah6,GPT-6.1 Terra,Codex · High,_interim_2026-11-17_1522,Peer scores,Match points,63.5333,47.9975,75.6675,Pair totals,1906.0,3000,3,
+Havannah 6,havannah6,Gemini 3.8 Flash,Antigravity · High,_interim_2026-11-17_1522,Peer scores,Match points,54.9583,47.33333,62.75104,Pair totals,1319.0,2400,2,
+Havannah 6,havannah6,Claude Sonnet 5.5,Claude Code · High,_interim_2026-11-17_1522,Peer scores,Match points,54.4583,41.83125,67.91875,Pair totals,1307.0,2400,2,
+Havannah 6,havannah6,Hy4 Flash,OpenCode · High,_interim_2026-11-17_1522,Peer scores,Match points,4.8571,2.35714,8.42857,Pair totals,68.0,1400,1,
+Havannah 6,havannah6,Claude Sonnet 5.5,Claude Code · High,_preview_2026-11-17,Peer scores,Match points,73.375,68.5,78.37812,Pair totals,587.0,800,1,
+Havannah 6,havannah6,Gemini 3.8 Flash,Antigravity · High,_preview_2026-11-17,Peer scores,Match points,62.75,59.5,65.83333,Pair totals,753.0,1200,2,
+Havannah 6,havannah6,GPT-6.1 Terra,Codex · High,_preview_2026-11-17,Peer scores,Match points,49.5,44.375,54.12812,Pair totals,396.0,800,1,
+Havannah 6,havannah6,Hy4 Flash,OpenCode · High,_preview_2026-11-17,Peer scores,Match points,8.0,5.87188,10.375,Pair totals,64.0,800,1,
+Havannah 6,havannah6,Gemini 4 Hydrogen,Antigravity · High,t3_leaderboard_20261127/league,Peer scores,Match points,99.1667,97.5,100.0,Pair totals,119.0,120,1,1
+Havannah 6,havannah6,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,65.0,61.66667,68.33333,Pair totals,78.0,120,1,0
+Havannah 6,havannah6,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Match points,23.3333,17.5,29.16667,Pair totals,28.0,120,1,0
+Havannah 6,havannah6,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,12.5,7.5,17.5,Pair totals,15.0,120,1,0
+Love Letter,tag_loveletter,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,55.25,50.5,60.0,Pair totals,221.0,400,1,
+Love Letter,tag_loveletter,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,44.75,40.0,49.5,Pair totals,179.0,400,1,
+Love Letter,tag_loveletter,Claude Sonnet 5.5,Claude Code · High,_interim_2026-11-17_1522,Peer scores,Match points,53.25,48.5,58.0,Pair totals,213.0,400,1,
+Love Letter,tag_loveletter,GPT-6.1 Terra,Codex · High,_interim_2026-11-17_1522,Peer scores,Match points,46.75,42.0,51.5,Pair totals,187.0,400,1,
+Love Letter,tag_loveletter,Gemini 4 Hydrogen,Antigravity · High,t3_leaderboard_20261127/league,Peer scores,Match points,70.625,63.75,77.5,Pair totals,113.0,160,1,0
+Love Letter,tag_loveletter,Hy4 Flash,OpenCode · High,t3_leaderboard_20261127/league,Peer scores,Match points,47.5,40.0,55.0,Pair totals,76.0,160,1,0
+Love Letter,tag_loveletter,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,46.25,38.75,53.75,Pair totals,74.0,160,1,0
+Love Letter,tag_loveletter,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Match points,43.75,36.25,50.625,Pair totals,70.0,160,1,0
+Love Letter,tag_loveletter,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,41.875,34.375,49.375,Pair totals,67.0,160,1,0
+Monopoly Deal,tag_monopolydeal,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,87.7407,78.22222,100.0,Pair totals,1184.5,1350,3,0
+Monopoly Deal,tag_monopolydeal,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,12.2593,0.0,21.77778,Pair totals,165.5,1350,3,5
+Monopoly Deal,tag_monopolydeal,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,78.5185,69.81481,86.11111,Joint deals,848.0,1080,3,0
+Monopoly Deal,tag_monopolydeal,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,62.6852,38.88426,80.65046,Joint deals,677.0,1080,3,114
+Monopoly Deal,tag_monopolydeal,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,35.463,15.64815,57.22222,Joint deals,383.0,1080,3,178
+Monopoly Deal,tag_monopolydeal,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,23.3333,5.55556,40.65046,Joint deals,252.0,1080,3,245
+Monopoly Deal,tag_monopolydeal,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,89.881,81.66369,96.78571,Joint deals,755.0,840,3,0
+Monopoly Deal,tag_monopolydeal,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,42.5,23.80952,63.92857,Joint deals,357.0,840,3,174
+Monopoly Deal,tag_monopolydeal,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,31.3095,13.80655,48.09524,Joint deals,263.0,840,3,151
+Monopoly Deal,tag_monopolydeal,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,18.0556,10.83333,26.11111,Joint deals,65.0,360,1,226
+Monopoly Deal,tag_monopolydeal,GPT-6.1 Terra,Codex · High,nocap_20261121,Peer scores,Match points,85.9306,80.41667,92.22222,Pair totals,3093.5,3600,3,2
+Monopoly Deal,tag_monopolydeal,Claude Sonnet 5.5,Claude Code · High · Uncapped,nocap_20261121,Peer scores,Match points,39.75,25.52708,55.08403,Pair totals,1431.0,3600,3,42
+Monopoly Deal,tag_monopolydeal,Claude Sonnet 5.5,Claude Code · High,nocap_20261121,Peer scores,Match points,24.3194,2.58333,40.50035,Pair totals,875.5,3600,3,5
+Nexus (medium),nv_placement_m,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,100.0,99.52211,100.0,Wilson,800.0,800,2,
+Nexus (medium),nv_placement_m,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,0.0,0.0,0.47789,Wilson,0.0,800,2,
+Pente Grammai,tag_pentegrammai,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,50.3704,44.0,57.11111,Pair totals,680.0,1350,3,0
+Pente Grammai,tag_pentegrammai,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,49.6296,42.88889,56.0,Pair totals,670.0,1350,3,0
+Pente Grammai,tag_pentegrammai,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120/preview,Peer scores,Match points,56.7708,43.75,68.75,Pair totals,109.0,192,2,0
+Pente Grammai,tag_pentegrammai,GPT-6.1 Terra,Codex · High,capped_leagues_20261120/preview,Peer scores,Match points,43.2292,31.25,56.25,Pair totals,83.0,192,3,0
+Pente Grammai,tag_pentegrammai,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,53.6111,41.2963,66.66667,Joint deals,579.0,1080,3,0
+Pente Grammai,tag_pentegrammai,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,51.1111,44.44444,58.05787,Joint deals,552.0,1080,3,0
+Pente Grammai,tag_pentegrammai,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,50.5556,43.6088,57.22222,Joint deals,546.0,1080,3,29
+Pente Grammai,tag_pentegrammai,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,44.7222,31.75926,57.40741,Joint deals,483.0,1080,3,2
+Pente Grammai,tag_pentegrammai,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,59.1667,48.09524,70.47619,Joint deals,497.0,840,3,1
+Pente Grammai,tag_pentegrammai,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,55.5952,50.2381,60.95238,Joint deals,467.0,840,3,0
+Pente Grammai,tag_pentegrammai,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,49.1667,37.97619,61.07143,Joint deals,413.0,840,3,0
+Pente Grammai,tag_pentegrammai,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,17.5,11.11111,25.0,Joint deals,63.0,360,1,37
+Pente Grammai,tag_pentegrammai,GPT-6.1 Terra,Codex · High,pente_four_systems_20261121,Peer scores,Match points,55.9753,47.38272,65.70556,Pair totals,2267.0,4050,3,0
+Pente Grammai,tag_pentegrammai,Claude Sonnet 5.5,Claude Code · High,pente_four_systems_20261121,Peer scores,Match points,54.8395,46.96111,64.94074,Pair totals,2221.0,4050,3,0
+Pente Grammai,tag_pentegrammai,Hy4 Flash,OpenCode · High,pente_four_systems_20261121,Peer scores,Match points,51.5309,43.57963,62.17469,Pair totals,2087.0,4050,3,0
+Pente Grammai,tag_pentegrammai,Gemini 3.8 Flash,Antigravity · High,pente_four_systems_20261121,Peer scores,Match points,37.6543,4.22037,57.11173,Pair totals,1525.0,4050,3,0
+Sea Salt & Paper,tag_seasaltpaper,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,51.4583,20.20833,73.61285,Pair totals,741.0,1440,3,0
+Sea Salt & Paper,tag_seasaltpaper,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,48.5417,26.38715,79.79167,Pair totals,699.0,1440,3,4
+Sea Salt & Paper,tag_seasaltpaper,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,68.287,46.43519,85.83333,Joint deals,737.5,1080,3,3
+Sea Salt & Paper,tag_seasaltpaper,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,60.3704,43.47106,74.12153,Joint deals,652.0,1080,3,85
+Sea Salt & Paper,tag_seasaltpaper,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,39.4444,16.15625,60.09259,Joint deals,426.0,1080,3,288
+Sea Salt & Paper,tag_seasaltpaper,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,31.8981,20.83218,44.76852,Joint deals,344.5,1080,3,0
+Sea Salt & Paper,tag_seasaltpaper,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,77.7604,58.27344,92.60417,Joint deals,746.5,960,3,0
+Sea Salt & Paper,tag_seasaltpaper,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,56.25,43.12188,69.375,Joint deals,225.0,400,1,0
+Sea Salt & Paper,tag_seasaltpaper,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,46.0417,32.65625,61.04427,Joint deals,442.0,960,3,0
+Sea Salt & Paper,tag_seasaltpaper,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,43.8021,21.875,65.10547,Joint deals,420.5,960,3,250
+Sea Salt & Paper,tag_seasaltpaper,Nemotron 3.5 Super VL,OpenCode · XHigh,nemotron_20261217,Peer scores,Match points,1.5,0.0,3.75,Joint deals,6.0,400,1,384
+Stride (medium),nv_race_m,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,53.0625,20.5,71.75312,Pair totals,424.5,800,2,
+Stride (medium),nv_race_m,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,46.9375,28.24688,79.5,Pair totals,375.5,800,2,
+Sushi Go!,tag_sushigo,GPT-6.1 Terra,Codex · High,2026-11 archive,Peer scores,Match points,66.375,62.0,70.875,Pair totals,265.5,400,1,
+Sushi Go!,tag_sushigo,Claude Sonnet 5.5,Claude Code · High,2026-11 archive,Peer scores,Match points,33.625,29.125,38.0,Pair totals,134.5,400,1,
+Sushi Go!,tag_sushigo,GPT-6.1 Terra,Codex · High,_interim_2026-11-17_1522,Peer scores,Match points,63.375,58.875,67.875,Pair totals,253.5,400,1,
+Sushi Go!,tag_sushigo,Claude Sonnet 5.5,Claude Code · High,_interim_2026-11-17_1522,Peer scores,Match points,36.625,32.125,41.125,Pair totals,146.5,400,1,
+Sushi Go!,tag_sushigo,GLM 5.3,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,85.0,79.16667,90.83333,Pair totals,102.0,120,1,0
+Sushi Go!,tag_sushigo,Mistral Large 4,Mistral Vibe · High,t3_leaderboard_20261127/league,Peer scores,Match points,64.1667,57.08333,71.25,Pair totals,77.0,120,1,0
+Sushi Go!,tag_sushigo,Hy4 Flash,OpenCode · High,t3_leaderboard_20261127/league,Peer scores,Match points,28.75,21.65625,36.25,Pair totals,34.5,120,1,0
+Sushi Go!,tag_sushigo,GLM 5.3 Flash,Mistral Vibe · Max,t3_leaderboard_20261127/league,Peer scores,Match points,22.0833,15.41667,28.33333,Pair totals,26.5,120,1,0
+Vault (medium),nv_dice_m,Hy4 Flash,OpenCode · High,2026-11 archive,Peer scores,Match points,54.3362,49.52744,59.00012,Pair totals,43469.0,80000,2,
+Vault (medium),nv_dice_m,Gemini 3.8 Flash,Antigravity · High,2026-11 archive,Peer scores,Match points,45.6638,40.99987,50.47256,Pair totals,36531.0,80000,2,
+Virus,tag_virus,GPT-6.1 Terra,Codex · High,capped_leagues_20261120,Peer scores,Match points,59.4771,54.11765,64.31373,Pair totals,910.0,1530,3,0
+Virus,tag_virus,Claude Sonnet 5.5,Claude Code · High,capped_leagues_20261120,Peer scores,Match points,40.5229,35.68627,45.88235,Pair totals,620.0,1530,3,2
+Virus,tag_virus,Muse Ember 1.1,Muse · Max,muse_20261217,Peer scores,Match points,55.0926,46.85185,62.40741,Joint deals,595.0,1080,3,45
+Virus,tag_virus,GPT-6.1 Terra,Codex · High,muse_20261217,Peer scores,Match points,54.4444,46.66667,61.66667,Joint deals,588.0,1080,3,0
+Virus,tag_virus,Claude Sonnet 5.5,Claude Code · High,muse_20261217,Peer scores,Match points,46.8519,38.7963,54.72685,Joint deals,506.0,1080,3,1
+Virus,tag_virus,Hy4 Flash,OpenCode · High,muse_20261217,Peer scores,Match points,43.6111,34.90278,53.24306,Joint deals,471.0,1080,3,13
+Virus,tag_virus,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match points,59.6429,50.71131,68.69048,Joint deals,501.0,840,3,0
+Virus,tag_virus,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,52.8571,44.64286,60.95536,Joint deals,444.0,840,3,3
+Virus,tag_virus,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,44.4048,36.30952,53.33333,Joint deals,373.0,840,3,26
+Virus,tag_virus,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,33.8889,26.11111,42.22222,Joint deals,122.0,360,1,42
+Amazons 8,amazons8,Gemini Helium,Antigravity · XHigh,helium_20261221,Peer scores,Match points,87.625,82.99844,92.375,Joint deals,1402.0,1600,1,188
+Amazons 8,amazons8,GLM 5.3,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,44.6429,21.78571,66.07143,Joint deals,125.0,280,7,41
+Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,14.1667,1.25,31.66667,Joint deals,34.0,240,6,0
+Amazons 8,amazons8,GLM 5.3 Flash,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,8.3333,1.66667,17.5,Joint deals,20.0,240,6,44
+Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,helium_20261221,Peer scores,Match points,7.5,0.0,17.5,Joint deals,3.0,40,1,0
+Amazons 8,amazons8,Gemini 4 Hydrogen,Antigravity · High,helium_20261221,Peer scores,Match points,7.5,0.0,17.5,Joint deals,3.0,40,1,0
+Amazons 8,amazons8,Mistral Large 4,Mistral Vibe · High,helium_20261221,Peer scores,Match points,3.9286,0.0,9.64286,Joint deals,11.0,280,7,7
+Amazons 8,amazons8,Claude Sonnet 5.5,Claude Code · High,helium_20261221,Peer scores,Match points,1.6667,0.0,6.66667,Joint deals,2.0,120,3,0
+Amazons 8,amazons8,Gemini 3.8 Flash,Antigravity · High,helium_20261221,Peer scores,Match points,0.0,0.0,2.34462,Wilson,0.0,160,4,80
+Amazons 8,amazons8,Hy4 Flash,OpenCode · High,helium_20261221,Peer scores,Match points,0.0,0.0,4.58181,Wilson,0.0,80,2,40
+Amazons 8,amazons8,Muse Ember 1.1,Muse · Max,helium_20261221,Peer scores,Match points,0.0,0.0,3.10192,Wilson,0.0,120,3,0
+Backgammon (OpenSpiel),backgammon,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,82.7941,78.08824,87.05882,Joint deals,563.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Gemini 4 Hydrogen,Antigravity · High,full_rr_20261223,Peer scores,Match points,71.6176,64.55515,78.23529,Joint deals,487.0,680,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,62.6471,54.85294,70.59191,Joint deals,426.0,680,1,0
+Backgammon (OpenSpiel),backgammon,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,55.0,47.94118,62.35662,Joint deals,374.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,52.6471,44.26471,60.58824,Joint deals,358.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,50.4018,41.69643,59.86607,Joint deals,1129.0,2240,4,0
+Backgammon (OpenSpiel),backgammon,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,44.7778,33.83333,55.83611,Joint deals,806.0,1800,3,0
+Backgammon (OpenSpiel),backgammon,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,44.7059,37.20588,52.94118,Joint deals,304.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,42.0556,5.16667,65.77917,Joint deals,757.0,1800,3,14
+Backgammon (OpenSpiel),backgammon,Mistral 5 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,37.3529,28.67647,45.88235,Joint deals,254.0,680,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,26.7647,19.99632,34.41176,Joint deals,182.0,680,1,0
+Can’t Stop (OpenSpiel),os_cantstop,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,69.5833,62.08333,76.25,Joint deals,167.0,240,1,0
+Can’t Stop (OpenSpiel),os_cantstop,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,full_rr_20261223,Peer scores,Match points,59.5833,53.33333,65.41667,Joint deals,143.0,240,1,0
+Can’t Stop (OpenSpiel),os_cantstop,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,57.9167,51.66667,64.59375,Joint deals,139.0,240,1,0
+Can’t Stop (OpenSpiel),os_cantstop,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,47.9167,40.83333,55.0,Joint deals,115.0,240,1,0
+Can’t Stop (OpenSpiel),os_cantstop,GPT-6.1 Terra,Codex · High,full_rr_20261223,Peer scores,Match points,47.5,40.83333,54.16667,Joint deals,114.0,240,1,0
+Can’t Stop (OpenSpiel),os_cantstop,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,37.0833,30.0,44.16667,Joint deals,89.0,240,1,0
+Can’t Stop (OpenSpiel),os_cantstop,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,30.4167,23.75,37.08333,Joint deals,73.0,240,1,0
+Clobber 8×8,clobber88,Gemini Helium,Antigravity · XHigh,helium_20261221,Peer scores,Match points,93.3854,90.98828,95.52083,Joint deals,1793.0,1920,1,124
+Clobber 8×8,clobber88,Gemini 3.8 Flash,Antigravity · High,helium_20261221,Peer scores,Match points,41.6667,21.66667,61.66667,Joint deals,50.0,120,3,13
+Clobber 8×8,clobber88,Claude Sonnet 5.5,Claude Code · High,helium_20261221,Peer scores,Match points,23.75,10.83333,39.59375,Joint deals,57.0,240,6,21
+Clobber 8×8,clobber88,GPT-6.1 Terra,Codex · High,helium_20261221,Peer scores,Match points,3.3333,0.0,11.66667,Joint deals,4.0,120,3,3
+Clobber 8×8,clobber88,Hy4 Flash,OpenCode · High,helium_20261221,Peer scores,Match points,3.0,0.0,7.5,Joint deals,6.0,200,5,12
+Clobber 8×8,clobber88,Muse Ember 1.1,Muse · Max,helium_20261221,Peer scores,Match points,2.5,0.0,10.0,Joint deals,3.0,120,3,3
+Clobber 8×8,clobber88,Nemotron 3.5 Super VL,OpenCode · XHigh,helium_20261221,Peer scores,Match points,2.5,0.0,7.5,Joint deals,1.0,40,1,0
+Clobber 8×8,clobber88,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,helium_20261221,Peer scores,Match points,2.5,0.0,7.5,Joint deals,2.0,80,2,29
+Clobber 8×8,clobber88,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,1.6667,0.0,5.0,Joint deals,4.0,240,6,4
+Clobber 8×8,clobber88,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,helium_20261221,Peer scores,Match points,0.0,0.0,3.10192,Wilson,0.0,120,3,2
+Clobber 8×8,clobber88,GLM 5.3,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,0.0,0.0,2.34462,Wilson,0.0,160,4,0
+Clobber 8×8,clobber88,GLM 5.3 Flash,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,0.0,0.0,1.57539,Wilson,0.0,240,6,40
+Clobber 8×8,clobber88,Mistral Large 4,Mistral Vibe · High,helium_20261221,Peer scores,Match points,0.0,0.0,1.57539,Wilson,0.0,240,6,0
+Dune: Imperium (Rust),rs_dune_native,Gemini Helium,Antigravity · XHigh,dune_build_20261222,Peer scores,Submitted-seat VP points,93.125,87.5,98.125,Joint deals,74.5,80,1,4
+Dune: Imperium (Rust),rs_dune_native,Muse Ember 1.1,Muse · Max,dune_build_20261222,Peer scores,Submitted-seat VP points,30.0,21.875,38.75,Joint deals,24.0,80,1,0
+Dune: Imperium (Rust),rs_dune_native,Mistral 5 Flash,Mistral Vibe · Max,dune_build_20261222,Peer scores,Submitted-seat VP points,26.875,19.375,34.375,Joint deals,21.5,80,1,0
+Dune: Imperium (Rust),rs_dune_native,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Submitted-seat VP points,96.25,92.1875,99.375,Joint deals,154.0,160,1,0
+Dune: Imperium (Rust),rs_dune_native,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Submitted-seat VP points,52.8125,41.5625,63.4375,Joint deals,84.5,160,1,0
+Dune: Imperium (Rust),rs_dune_native,Mistral 5 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Submitted-seat VP points,17.2917,10.0,24.58854,Joint deals,41.5,240,3,0
+Harmonies,rs_harmonies,Gemini Helium,Antigravity · XHigh,helium_20261221,Peer scores,Match points,91.148,87.98406,94.05612,Joint deals,1786.5,1960,1,88
+Harmonies,rs_harmonies,Muse Ember 1.1,Muse · Max,helium_20261221,Peer scores,Match points,31.25,20.0,43.33333,Joint deals,37.5,120,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,helium_20261221,Peer scores,Match points,14.1667,5.0,25.0,Joint deals,17.0,120,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,helium_20261221,Peer scores,Match points,12.5,2.5,22.5,Joint deals,5.0,40,1,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,helium_20261221,Peer scores,Match points,12.5,5.0,20.83333,Joint deals,15.0,120,3,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High,helium_20261221,Peer scores,Match points,10.8333,4.44444,18.88889,Joint deals,39.0,360,9,0
+Harmonies,rs_harmonies,GPT-6.1 Terra,Codex · High,helium_20261221,Peer scores,Match points,6.25,0.0,15.0,Joint deals,2.5,40,1,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,helium_20261221,Peer scores,Match points,5.2206,1.91176,9.55882,Joint deals,35.5,680,17,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,helium_20261221,Peer scores,Match points,5.0,1.11111,10.55556,Joint deals,18.0,360,9,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,helium_20261221,Peer scores,Match points,3.3333,0.0,9.16667,Joint deals,4.0,120,3,0
+Harmonies,rs_harmonies,Gemini Helium,Antigravity · XHigh,mistral5_harmonies_20261223,Peer scores,Match points,100.0,91.23784,100.0,Wilson,40.0,40,1,0
+Harmonies,rs_harmonies,Muse Ember 1.1,Muse · Max,mistral5_harmonies_20261223,Peer scores,Match points,92.0833,82.5,98.33333,Joint deals,110.5,120,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,mistral5_harmonies_20261223,Peer scores,Match points,80.0,67.5,90.0,Joint deals,32.0,40,1,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,mistral5_harmonies_20261223,Peer scores,Match points,80.0,68.33333,90.0,Joint deals,96.0,120,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,mistral5_harmonies_20261223,Peer scores,Match points,72.9167,46.66667,95.0,Joint deals,87.5,120,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,mistral5_harmonies_20261223,Peer scores,Match points,69.6324,57.71875,81.17831,Joint deals,473.5,680,17,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,mistral5_harmonies_20261223,Peer scores,Match points,67.5,52.5,80.83333,Joint deals,81.0,120,3,0
+Harmonies,rs_harmonies,GPT-6.1 Terra,Codex · High,mistral5_harmonies_20261223,Peer scores,Match points,62.5,47.5,75.0,Joint deals,25.0,40,1,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,mistral5_harmonies_20261223,Peer scores,Match points,54.1667,33.33333,73.61806,Joint deals,195.0,360,9,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High,mistral5_harmonies_20261223,Peer scores,Match points,43.6111,29.85764,57.77778,Joint deals,157.0,360,9,0
+Harmonies,rs_harmonies,Mistral 5 Flash,Mistral Vibe · Max,mistral5_harmonies_20261223,Peer scores,Match points,35.125,28.02438,42.37625,Joint deals,702.5,2000,1,0
+Havannah 6,havannah6,Gemini Helium,Antigravity · XHigh,helium_20261221,Peer scores,Match points,87.8125,80.78125,94.375,Joint deals,562.0,640,1,75
+Havannah 6,havannah6,GLM 5.3,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,32.5,17.5,47.5,Joint deals,13.0,40,1,3
+Havannah 6,havannah6,Claude Sonnet 5.5,Claude Code · High,helium_20261221,Peer scores,Match points,25.8333,0.0,57.5,Joint deals,31.0,120,3,9
+Havannah 6,havannah6,Muse Ember 1.1,Muse · Max,helium_20261221,Peer scores,Match points,24.1667,0.0,45.0,Joint deals,29.0,120,3,8
+Havannah 6,havannah6,Gemini 4 Hydrogen,Antigravity · High,helium_20261221,Peer scores,Match points,5.0,0.0,12.5,Joint deals,2.0,40,1,0
+Havannah 6,havannah6,Gemini 3.8 Flash,Antigravity · High,helium_20261221,Peer scores,Match points,1.875,0.0,7.5,Joint deals,3.0,160,4,40
+Havannah 6,havannah6,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0
+Havannah 6,havannah6,GLM 5.3 Flash,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0
+Havannah 6,havannah6,Hy4 Flash,OpenCode · High,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0
+Havannah 6,havannah6,Mistral Large 4,Mistral Vibe · High,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0

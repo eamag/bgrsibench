@@ -1,0 +1,12 @@
+{
+  "default": {
+    "backend": "npu",
+    "vision_backend": "gpu",
+    "audio_backend": "cpu",
+    "cache": "disk"
+  },
+  "models": {
+    "gemma-4-e2b-coreai-32k": { "max_num_tokens": 32768 },
+    "gemma-4-e2b-coreai-4k": { "max_num_tokens": 4096 }
+  }
+}

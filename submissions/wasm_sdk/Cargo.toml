@@ -1,0 +1,9 @@
+# The only crate a community bot may depend on. No dependencies, no build script, no proc-macros.
+[package]
+name = "arena-sdk"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
