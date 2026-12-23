@@ -13,9 +13,10 @@ import random
 from pathlib import Path
 from typing import Any
 
-from harness.games.base import REPO_ROOT, GameAdapter, RefereeState
+from harness import CODE_ROOT
+from harness.games.base import GameAdapter, RefereeState
 
-RUST_ROOT = REPO_ROOT / "rust_games"
+RUST_ROOT = CODE_ROOT / "rust_games"
 REFERENCE = (
     RUST_ROOT / "reference"
 )  # read-only copy of the rules sources (rust_games/tools/sync_reference.py)

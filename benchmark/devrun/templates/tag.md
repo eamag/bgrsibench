@@ -6,7 +6,7 @@ Win = 1, draw = 0.5, loss = 0. Any crash, timeout, illegal move, or failed `__in
 
 ## Game Rules & Engine
 
-- Read-only Java rules & forward model: `{{ repo_root }}/TabletopGames/src/main/java/games/{{ java_pkg }}/`
+- Read-only Java rules & forward model: `{{ project_root }}/TabletopGames/src/main/java/games/{{ java_pkg }}/`
 - Local simulation: `tag_games.load_game("{{ game }}", seed=1)` (add `{{ repo_root }}` to `PYTHONPATH` for standalone scripts).
 
 ## Bot API (`{{ repo_root }}/gameapi/BOT_API.md`)

@@ -18,10 +18,11 @@ try:
 except ImportError:
     import tomli as tomllib  # type: ignore
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-if str(REPO_ROOT) not in sys.path:
-    sys.path.insert(0, str(REPO_ROOT))
+CODE_ROOT = Path(__file__).resolve().parent.parent
+if str(CODE_ROOT) not in sys.path:
+    sys.path.insert(0, str(CODE_ROOT))
 
+from harness import PROJECT_ROOT
 from harness.config import DEVELOPMENT_GAMES, OPEN_METHOD_CONDITION
 
 # After a quota/auth stop an agent is skipped by later passes for this long (BENCH_MATRIX_QUOTA_COOLDOWN seconds).
@@ -306,7 +307,7 @@ class MatrixRunner:
                 resume_existing = True
 
             # Build command to run run_dev.py
-            run_dev_script = self.repo_root / "devrun" / "run_dev.py"
+            run_dev_script = CODE_ROOT / "devrun" / "run_dev.py"
             cmd = [
                 str(self.python_bin),
                 str(run_dev_script),
@@ -413,7 +414,7 @@ class MatrixRunner:
                             pass
 
             # Call score script on completed runs unless --no-score
-            score_script = self.repo_root / "harness" / "score.py"
+            score_script = CODE_ROOT / "harness" / "score.py"
             if (
                 not self.no_score
                 and status not in ("quota", "auth", "infra_fail")
@@ -640,7 +641,7 @@ def main() -> int:
         )
     unsafe_no_sandbox = args.unsafe_no_sandbox or args.no_sandbox
 
-    repo_root = REPO_ROOT
+    repo_root = PROJECT_ROOT
     python_bin = repo_root / ".venv" / "bin" / "python"
     agents_file = Path(args.agents)
     if not agents_file.is_absolute():

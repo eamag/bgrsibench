@@ -20,9 +20,9 @@ from collections.abc import Sequence
 from datetime import UTC, datetime
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-if str(REPO_ROOT) not in sys.path:
-    sys.path.insert(0, str(REPO_ROOT))
+CODE_ROOT = Path(__file__).resolve().parent.parent
+if str(CODE_ROOT) not in sys.path:
+    sys.path.insert(0, str(CODE_ROOT))
 
 import jinja2
 
@@ -47,6 +47,7 @@ from devrun.budget import (
     metered_cpu_seconds,
     parse_tokens,
 )
+from harness import PROJECT_ROOT
 from harness.config import (
     DEVELOPMENT_GAMES,
     GAME_INFO,
@@ -895,8 +896,8 @@ def vibe_error_text(workspace: Path) -> str:
 #  4. the account's `usage` (GET /api/v1/key) is checked before and after every pi run against the baseline in
 #     PI_BASELINE; any rise (or a failed check) stops all pi runs via the PI_STOP file.
 # ---------------------------------------------------------------------------------------------------------------------
-PI_STOP = REPO_ROOT / "devrun" / "PI_STOP"
-PI_BASELINE = REPO_ROOT / "devrun" / "pi_openrouter_baseline.json"
+PI_STOP = PROJECT_ROOT / "devrun" / "PI_STOP"
+PI_BASELINE = PROJECT_ROOT / "devrun" / "pi_openrouter_baseline.json"
 
 # Local LiteRT-LM route (19 Dec 2026): each run starts its own `litert-lm serve` child on an ephemeral localhost port,
 # with Gemma 4 E2B on Apple Core AI (Neural Engine). pi drives it through a run-private models.json (provider
@@ -904,7 +905,7 @@ PI_BASELINE = REPO_ROOT / "devrun" / "pi_openrouter_baseline.json"
 # its CPU and memory are charged to the build; runner ownership also makes its end-of-run rusage exact. OpenRouter's
 # account guards do not apply to these runs. LITERT_BASE_URL is only the dry-run/default test endpoint.
 LITERT_BASE_URL = "http://127.0.0.1:19379/v1"
-LITERT_CONFIG = REPO_ROOT / "devrun" / "litert_config.json"
+LITERT_CONFIG = CODE_ROOT / "devrun" / "litert_config.json"
 LITERT_MODELS = {
     "gemma-4-e2b-coreai-32k": {
         "name": "Gemma 4 E2B Core AI 32k (ANE)",
@@ -1008,7 +1009,7 @@ def wait_for_litert(
 # CPU and memory are charged to the build; runner ownership also makes its end-of-run rusage exact. OpenRouter's
 # account guards do not apply to these runs. MLX_BASE_URL is only the dry-run/default test endpoint.
 MLX_BASE_URL = "http://127.0.0.1:19380/v1"
-MLX_CONFIG = REPO_ROOT / "devrun" / "mlx_config.json"
+MLX_CONFIG = CODE_ROOT / "devrun" / "mlx_config.json"
 MLX_SERVER_ENV = "BENCH_MLX_SERVER"
 MLX_ADAPTER_ENV = "BENCH_MLX_ADAPTER_PATH"
 # The only request id for which mlx_lm.server applies its CLI --model/--adapter-path (see setup_pi_home).
@@ -1550,9 +1551,9 @@ def build_launch_cmd(
         return cmd + ["-p", prompt]
     elif tool == "vibe":
         ws = workspace if workspace is not None else Path("<workspace>")
-        home = tool_home if tool_home is not None else REPO_ROOT / "devrun"
+        home = tool_home if tool_home is not None else CODE_ROOT / "devrun"
         return [
-            str(REPO_ROOT / ".venv" / "bin" / "python"),
+            str(PROJECT_ROOT / ".venv" / "bin" / "python"),
             str(home / "acp_client.py"),
             "--vibe-bin",
             VIBE_ACP,
@@ -1816,10 +1817,9 @@ def main() -> int:
     agent = slugify_agent(args.tool, args.model)
 
     # Base workspace path
-    repo_root = REPO_ROOT
     runs_base = Path(args.runs_dir)
     if not runs_base.is_absolute():
-        runs_base = repo_root / runs_base
+        runs_base = PROJECT_ROOT / runs_base
 
     workspace = runs_base / agent / args.game / OPEN_METHOD_CONDITION / att_key
 
@@ -1927,11 +1927,11 @@ def main() -> int:
             "it is kept out of new runs.\n"
         )
         return 1
-    template_path = repo_root / "devrun" / "templates" / f"{engine}.md"
+    template_path = CODE_ROOT / "devrun" / "templates" / f"{engine}.md"
     if not template_path.is_file():
         sys.stderr.write(f"Error: Template not found at {template_path}\n")
         return 1
-    starter_path = repo_root / "devrun" / "starters" / f"{engine}.py"
+    starter_path = CODE_ROOT / "devrun" / "starters" / f"{engine}.py"
     if not starter_path.is_file():
         sys.stderr.write(f"Error: Starter bot not found at {starter_path}\n")
         return 1
@@ -2133,7 +2133,7 @@ def main() -> int:
     if (
         args.dry_run
         and not is_resume
-        and runs_base.resolve() == (repo_root / "runs").resolve()
+        and runs_base.resolve() == (PROJECT_ROOT / "runs").resolve()
     ):
         print(format_cmd_display(launch_cmd))
         return 0
@@ -2143,7 +2143,7 @@ def main() -> int:
         except FileExistsError:
             parser.error(f"Workspace already exists: {workspace}")
 
-    python_bin = str(repo_root / ".venv" / "bin" / "python")
+    python_bin = str(PROJECT_ROOT / ".venv" / "bin" / "python")
     workspace_dir = str(workspace.resolve())
 
     templates = jinja2.Environment(loader=jinja2.FileSystemLoader(template_path.parent))
@@ -2172,7 +2172,8 @@ def main() -> int:
         mlx_local=mlx_model_id is not None,
         workspace_dir=workspace_dir,
         python_bin=python_bin,
-        repo_root=str(repo_root.resolve()),
+        repo_root=str(CODE_ROOT),
+        project_root=str(PROJECT_ROOT),
         rules_dir=str(adapter.rules_paths()[0])
         if engine == "openspiel" and adapter.rules_paths()[0].is_dir()
         else None,
@@ -2197,7 +2198,7 @@ def main() -> int:
         rendered_task += templates.loader.load(templates, "wasm.md").render(
             game=args.game,
             wasm_dir=str(wasm_dir),
-            sdk_dir=str(repo_root.parent / "submissions" / "wasm_sdk"),
+            sdk_dir=str(CODE_ROOT.parent / "submissions" / "wasm_sdk"),
             workspace_dir=workspace_dir,
             python_bin=python_bin,
             move_time_s=move_time_s,
@@ -2212,7 +2213,7 @@ def main() -> int:
         shutil.copyfile(starter_path, workspace / "bot.py")
         if native_code:
             shutil.copytree(
-                repo_root / "devrun" / "starters" / "rust_native",
+                CODE_ROOT / "devrun" / "starters" / "rust_native",
                 workspace / "native_template",
                 ignore=shutil.ignore_patterns(
                     "target", ".native_target", "__pycache__", "*.so", "*.dylib"
@@ -2221,7 +2222,7 @@ def main() -> int:
             manifest = workspace / "native_template" / "Cargo.toml"
             # Local path dependencies must follow this checkout, including spaces.
             manifest.write_text(
-                manifest.read_text().replace("__BENCH_ROOT__", str(repo_root.resolve()))
+                manifest.read_text().replace("__BENCH_ROOT__", str(CODE_ROOT))
             )
     elif not (workspace / "bot.py").is_file():
         shutil.copyfile(starter_path, workspace / "bot.py")
@@ -2262,7 +2263,7 @@ def main() -> int:
         return 0
 
     # Read once, before the agent starts: the harness version that builds this run.
-    harness = harness_provenance(repo_root)
+    harness = harness_provenance(CODE_ROOT)
 
     if args.no_sandbox:
         print(
@@ -2313,7 +2314,7 @@ def main() -> int:
         sp = subprocess.Popen(
             [
                 python_bin,
-                str(repo_root / "harness" / "eval_server.py"),
+                str(CODE_ROOT / "harness" / "eval_server.py"),
                 "--socket",
                 str(sock_path),
                 "--workspace",
@@ -2402,7 +2403,7 @@ def main() -> int:
                     "--port",
                     str(port),
                 ],
-                cwd=str(repo_root),
+                cwd=str(PROJECT_ROOT),
                 stdout=litert_log_f,
                 stderr=subprocess.STDOUT,
                 stdin=subprocess.DEVNULL,
@@ -2476,7 +2477,7 @@ def main() -> int:
                 server_env = {**os.environ, "HF_HUB_OFFLINE": "1"}
             mlx_proc = subprocess.Popen(
                 cmd,
-                cwd=str(repo_root),
+                cwd=str(PROJECT_ROOT),
                 env=server_env,
                 stdout=mlx_log_f,
                 stderr=subprocess.STDOUT,
@@ -2640,13 +2641,13 @@ def main() -> int:
         if sandboxed:
             readable_paths = [
                 workspace,
-                repo_root / ".venv",
-                repo_root / "gameapi",
-                repo_root / "devrun" / "meter.py",
-                repo_root / "devrun" / "spar.py",
+                PROJECT_ROOT / ".venv",
+                CODE_ROOT / "gameapi",
+                CODE_ROOT / "devrun" / "meter.py",
+                CODE_ROOT / "devrun" / "spar.py",
             ] + adapter.rules_paths()
             if args.wasm:
-                readable_paths += wasm_target.read_paths(repo_root, args.game)
+                readable_paths += wasm_target.read_paths(CODE_ROOT, args.game)
             writable_paths = [workspace]
             if codex_home is not None:
                 readable_paths.append(codex_home)
@@ -2660,8 +2661,8 @@ def main() -> int:
                 # it), the helpers crate beside the rules crate, and the shared toolchain (cargo registry, rustup),
                 # which it may not write.
                 readable_paths += [
-                    repo_root / "rust_games" / "Cargo.toml",
-                    repo_root
+                    CODE_ROOT / "rust_games" / "Cargo.toml",
+                    CODE_ROOT
                     / "rust_games"
                     / "reference"
                     / f"{game_info.get('crate', family)}_tools",
@@ -2671,13 +2672,13 @@ def main() -> int:
                 backend=isolation_backend,
                 tool=args.tool,
                 cmd=exec_cmd,
-                repo_root=repo_root,
+                repo_root=PROJECT_ROOT,
                 workspace=workspace,
                 readable_paths=readable_paths,
                 writable_paths=writable_paths,
-                listable_dirs=[repo_root, repo_root / "tag_games"]
+                listable_dirs=[PROJECT_ROOT, CODE_ROOT, CODE_ROOT / "tag_games"]
                 if engine == "tag"
-                else [repo_root, *([repo_root.parent] if args.wasm else [])],
+                else [PROJECT_ROOT, CODE_ROOT, *([CODE_ROOT.parent] if args.wasm else [])],
                 write_protected_paths=write_protected,
                 allow_gpu=allow_gpu,
             )

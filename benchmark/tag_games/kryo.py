@@ -26,9 +26,8 @@ Requirements found by the H7 spike (results/v7_prep_20261130/reports/h7_spike.md
 from __future__ import annotations
 
 import time
-from pathlib import Path
 
-KRYO_JARS = sorted((Path(__file__).resolve().parent / "jars").glob("*.jar"))
+from tag_games.core import KRYO_JARS
 
 
 def kryo_on_classpath() -> bool:

@@ -67,6 +67,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+from harness import PROJECT_ROOT
 from harness.provenance import build_sha256
 from harness.run_budget import (
     check_local_model_guard,
@@ -81,7 +82,7 @@ from harness.stats import wilson_score_interval
 Z95 = 1.959963984540054
 RATING_KEY = "bradley_terry"
 TIE_TOL = 1e-9
-DEFAULT_RESULTS_DIR = REPO_ROOT / "results"
+DEFAULT_RESULTS_DIR = PROJECT_ROOT / "results"
 DEFAULT_REPLICATES = 2000
 DEFAULT_SEED = 20261201
 INTERVAL_CHOICES = ("builds", "games")
@@ -1668,7 +1669,7 @@ def main() -> None:
     ap.add_argument(
         "--runs-dir",
         type=Path,
-        default=REPO_ROOT / "runs",
+        default=PROJECT_ROOT / "runs",
         help="Corresponding archived workspaces for score files predating budget snapshots",
     )
     args = ap.parse_args()

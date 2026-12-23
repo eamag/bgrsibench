@@ -23,6 +23,8 @@ import psutil
 
 # devrun/ sits directly under the repository root.
 REPO_ROOT = Path(__file__).resolve().parents[1]
+# Where .venv lives (harness.PROJECT_ROOT, read here because meter runs where harness/ cannot be imported).
+PROJECT_ROOT = Path(os.environ.get("BENCH_PROJECT_ROOT") or REPO_ROOT)
 
 
 def get_budget_seconds(
@@ -261,8 +263,8 @@ def run_command(
         if not (workspace / cand).exists():
             if cand.exists():
                 proc_cmd[0] = str(cand.resolve())
-            elif (REPO_ROOT / cand).exists():
-                proc_cmd[0] = str((REPO_ROOT / cand).resolve())
+            elif (PROJECT_ROOT / cand).exists():
+                proc_cmd[0] = str((PROJECT_ROOT / cand).resolve())
 
     usage_before = resource.getrusage(resource.RUSAGE_CHILDREN)
     proc = subprocess.Popen(

@@ -27,7 +27,8 @@ from collections.abc import Iterable, Mapping
 from pathlib import Path
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+from harness import PROJECT_ROOT
+
 
 # run.json fields that identify the run a build came from. `contract` and `protocol` are both kept
 # when present (older cohorts wrote one, newer ones the other); `isolation` is absent in older
@@ -91,7 +92,7 @@ def submission_relpath(workspace: Path | str) -> str:
     """
     p = Path(os.path.abspath(os.fspath(workspace)))
     try:
-        rel = os.path.relpath(p, REPO_ROOT)
+        rel = os.path.relpath(p, PROJECT_ROOT)
     except (
         ValueError
     ):  # different drive (Windows); keep an absolute path rather than fail

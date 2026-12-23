@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from common import isolation
+from harness import CODE_ROOT, PROJECT_ROOT
 from harness.isolation_record import without_operator_vars
 
 WORKER_SCRIPT = Path(__file__).resolve().parent / "worker.py"
@@ -69,7 +70,7 @@ class BotProcessClient:
         env["OPENBLAS_NUM_THREADS"] = "1"
 
         # Prepend repo root to PYTHONPATH
-        repo_root = Path(__file__).resolve().parents[1]
+        repo_root = CODE_ROOT
         existing_pythonpath = env.get("PYTHONPATH", "")
         env["PYTHONPATH"] = (
             f"{repo_root}:{existing_pythonpath}"
@@ -84,9 +85,9 @@ class BotProcessClient:
             backend = isolation.select_bot_backend()
             readable_paths = [
                 Path(self.data_dir).resolve(),
-                (repo_root / ".venv").resolve(),
-                (repo_root / "open_spiel").resolve(),
-                (repo_root / "novel_games").resolve(),
+                (PROJECT_ROOT / ".venv").resolve(),
+                (PROJECT_ROOT / "open_spiel").resolve(),
+                (PROJECT_ROOT / "novel_games").resolve(),
                 WORKER_SCRIPT.resolve(),
             ]
             cmd = backend.wrap_agent_command(
@@ -94,7 +95,7 @@ class BotProcessClient:
                 workspace=None,
                 readable_paths=readable_paths,
                 writable_paths=[],
-                repo_root=repo_root,
+                repo_root=PROJECT_ROOT,
                 gpu=os.environ.get("BENCH_BOT_GPU", "1") != "0",
             )
 

@@ -1,12 +1,17 @@
 """tag_games: Tabletop Games (TAG) adapter for benchmark game-playing bots."""
 
+import os
 from typing import Any
 
-from tag_games.core import TAGGame, TAGState, ensure_jvm
+from tag_games.core import CODE_ROOT, PROJECT_ROOT, TAGGame, TAGState, ensure_jvm
 from tag_games.observations import (  # noqa: F401 (registry for bots/tests)
     action_key,
     extract,
 )
+
+# A private checkout may add modules in PROJECT_ROOT/tag_games/ (see harness.add_local_modules).
+if PROJECT_ROOT != CODE_ROOT and os.path.isdir(PROJECT_ROOT / "tag_games"):
+    __path__.append(str(PROJECT_ROOT / "tag_games"))
 
 # Fast 2-player TAG games retained in the canonical benchmark catalog.
 GAMES: dict[str, dict[str, Any]] = {

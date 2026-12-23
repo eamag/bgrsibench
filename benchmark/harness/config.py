@@ -4,9 +4,11 @@ import tomllib
 from pathlib import Path
 from typing import Any
 
+from harness import CODE_ROOT, PROJECT_ROOT
+
 # Default config path is config.toml at the repository root
-CONFIG_PATH = Path(__file__).resolve().parents[1] / "config.toml"
-REPO_ROOT = Path(__file__).resolve().parents[1]
+CONFIG_PATH = CODE_ROOT / "config.toml"
+REPO_ROOT = PROJECT_ROOT  # where runs/, results/ and games/ live
 OPEN_METHOD_CONDITION = (
     "training"  # On-disk key used by the scorer and historical runs.
 )

@@ -7,10 +7,11 @@ import random
 from pathlib import Path
 from typing import Any
 
-from harness.games.base import REPO_ROOT, GameAdapter, RefereeState
+from harness import CODE_ROOT, PROJECT_ROOT
+from harness.games.base import GameAdapter, RefereeState
 
 TAG_BOT_API_FILES = [
-    REPO_ROOT / "tag_games" / name
+    CODE_ROOT / "tag_games" / name
     for name in (
         "__init__.py",
         "core.py",
@@ -21,7 +22,7 @@ TAG_BOT_API_FILES = [
     )
 ]
 TAG_BOT_API_FILES.append(
-    REPO_ROOT / "tag_games" / "jars"
+    PROJECT_ROOT / "tag_games" / "jars"
 )  # the Kryo jars  sit inside the package
 
 # the TAG games whose seat views round-trip across JVMs. The H7 spike
@@ -156,14 +157,14 @@ class TAGAdapter(GameAdapter):
 
     def worker_readable_paths(self) -> list[Path]:
         return [
-            REPO_ROOT / "PyTAG" / "pytag" / "jars" / "TAG.jar",
-            REPO_ROOT / "TabletopGames" / "src" / "main" / "java" / "games",
+            PROJECT_ROOT / "PyTAG" / "pytag" / "jars" / "TAG.jar",
+            PROJECT_ROOT / "TabletopGames" / "src" / "main" / "java" / "games",
         ]
 
     def rules_paths(self) -> list[Path]:
         pkg = self.info.get("java_pkg", self.info.get("family", ""))
         return [
             *TAG_BOT_API_FILES,
-            REPO_ROOT / "PyTAG" / "pytag" / "jars" / "TAG.jar",
-            REPO_ROOT / "TabletopGames" / "src" / "main" / "java" / "games" / pkg,
+            PROJECT_ROOT / "PyTAG" / "pytag" / "jars" / "TAG.jar",
+            PROJECT_ROOT / "TabletopGames" / "src" / "main" / "java" / "games" / pkg,
         ]

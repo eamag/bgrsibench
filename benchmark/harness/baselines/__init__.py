@@ -2,6 +2,7 @@
 
 from typing import Any
 
+from harness import add_local_modules
 from harness.baselines.breakthrough_ab import BreakthroughABLowBot
 from harness.baselines.mcts_high import MCTSHighBot
 from harness.baselines.mcts_low import MCTSLowBot
@@ -80,6 +81,18 @@ if stronger_public_baselines_enabled():
     for _gid in RUST_GAME_IDS:
         PUBLIC_BASELINES[_gid].append("mcts_high")
 
+add_local_modules(__name__, __path__)
+# Held-out opponents: a private checkout that includes this repository may supply them as harness/local_baselines.py
+# (HELDOUT, {game: [names]}, and create(game, name, player_id, seed)). None ship here.
+try:
+    import harness.local_baselines as local_baselines
+except ModuleNotFoundError as error:
+    if error.name != "harness.local_baselines":
+        raise
+    local_baselines = None
+else:
+    HELDOUT_BASELINES.update(local_baselines.HELDOUT)
+
 
 def _create_rust_baseline(
     game_name: str, bname: str, player_id: int, seed: int, allow_heldout: bool
@@ -110,6 +123,11 @@ def create_baseline_bot(
 ) -> Any:
     """Instantiate a baseline bot by canonical game id and baseline name."""
     bname = baseline_name.lower()
+
+    if local_baselines and bname in local_baselines.HELDOUT.get(game_name, []):
+        if not allow_heldout:
+            raise PermissionError(f"{bname} is a held-out baseline")
+        return local_baselines.create(game_name, bname, player_id, seed)
 
     if game_name == "cantstop" and bname == "cs_policy":
         from harness.baselines.cantstop import CantStopPolicy

@@ -15,10 +15,10 @@ import pyspiel
 
 from common import sandbox
 from harness import isolation_record
+from harness import CODE_ROOT, local_baseline_paths
 from harness.engine import (
     LEGACY_SEED_KEY_FILE,
     REFEREE_BIN,
-    REPO_ROOT,
     SEED_KEY_ENV,
     MatchResult,
     seed_key_fingerprint,
@@ -39,7 +39,7 @@ def _file_hash(path: Path) -> str:
 
 
 def _runtime_key(game: str, limits: dict, workers: int, has_anchors: bool) -> str:
-    harness = REPO_ROOT / "harness"
+    harness = CODE_ROOT / "harness"
     adapter = get_adapter(game)
     paths = [
         Path(sys.executable),
@@ -50,7 +50,7 @@ def _runtime_key(game: str, limits: dict, workers: int, has_anchors: bool) -> st
             for name in ("engine.py", "match_worker.py", "bot_host.py", "config.py")
         ),
         harness / "games",
-        REPO_ROOT / "gameapi",
+        CODE_ROOT / "gameapi",
         *TAG_BOT_API_FILES,
         *adapter.worker_readable_paths(),
     ]
@@ -70,8 +70,8 @@ def _runtime_key(game: str, limits: dict, workers: int, has_anchors: bool) -> st
         paths.extend(
             (
                 harness / "baselines",
-                harness / "_heldout",
-                REPO_ROOT / "tag_games" / "baselines.py",
+                *local_baseline_paths()[0],
+                CODE_ROOT / "tag_games" / "baselines.py",
             )
         )
     files = {}

@@ -11,9 +11,14 @@ from typing import Any
 import jpype
 import jpype.imports
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-JAR_PATH = REPO_ROOT / "PyTAG" / "pytag" / "jars" / "TAG.jar"
-KRYO_JARS = sorted((Path(__file__).resolve().parent / "jars").glob("*.jar"))
+CODE_ROOT = Path(__file__).resolve().parents[1]
+# Holds PyTAG and the optional jars. As in harness/__init__.py, which is not imported here because builder agents
+# can read this package but not harness/.
+PROJECT_ROOT = Path(os.environ.get("BENCH_PROJECT_ROOT") or CODE_ROOT).resolve()
+REPO_ROOT = PROJECT_ROOT
+JAR_PATH = PROJECT_ROOT / "PyTAG" / "pytag" / "jars" / "TAG.jar"
+JARS_DIR = PROJECT_ROOT / "tag_games" / "jars"
+KRYO_JARS = sorted(JARS_DIR.glob("*.jar")) if os.path.isdir(JARS_DIR) else []
 
 # JDK 21 packages Kryo/objenesis need opened to the unnamed module for reflection (H7): every JVM
 # this module starts gets them, so the referee and a bot process share one JVM configuration.

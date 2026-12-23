@@ -7,7 +7,9 @@ from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+from harness import PROJECT_ROOT
+
+REPO_ROOT = PROJECT_ROOT  # where local data lives; code paths use CODE_ROOT
 
 
 class RefereeState(ABC):

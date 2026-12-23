@@ -71,12 +71,13 @@ import time
 from pathlib import Path
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
-if str(REPO_ROOT) not in sys.path:
-    sys.path.insert(0, str(REPO_ROOT))
+CODE_ROOT = Path(__file__).resolve().parents[1]
+if str(CODE_ROOT) not in sys.path:
+    sys.path.insert(0, str(CODE_ROOT))
 
 # common.sandbox is imported where BotProcess launches a bot (the referee side): Rust-referee bot hosts import this
 # module inside a sandbox that cannot read common/, and a top-level import killed them at start.
+from harness import PROJECT_ROOT, local_baseline_paths  # noqa: E402
 from harness.games import get_adapter  # noqa: E402
 
 BOT_HOST_SCRIPT = Path(__file__).resolve().parent / "bot_host.py"
@@ -585,34 +586,37 @@ def _bot_host_command(
     if fork_server:
         cmd.append("--fork-server")
     cmd += ["--spec", spec, "--role", role, "--limits", json.dumps(limits)]
-    harness = REPO_ROOT / "harness"
+    harness = CODE_ROOT / "harness"
+    listable = [PROJECT_ROOT, CODE_ROOT, harness, CODE_ROOT / "tag_games"]
     readable = [
         Path(sys.executable).parent.parent,
-        REPO_ROOT / "gameapi",
-        REPO_ROOT / "novel_games",
-        REPO_ROOT / "common",
-        REPO_ROOT / "config.toml",
+        CODE_ROOT / "gameapi",
+        PROJECT_ROOT / "novel_games",
+        CODE_ROOT / "common",
+        CODE_ROOT / "config.toml",
         harness / "__init__.py",
         harness / "match_worker.py",
         harness / "config.py",
         harness / "games",
         BOT_HOST_SCRIPT,
-        REPO_ROOT / "tag_games" / "__init__.py",
+        CODE_ROOT / "tag_games" / "__init__.py",
     ]
     from arena import wasm_path
 
     if wasm_path(spec) is not None:
-        cmd[2] = str(REPO_ROOT / "arena" / "bot_host.py")
-        readable.append(REPO_ROOT / "arena")
+        cmd[2] = str(CODE_ROOT / "arena" / "bot_host.py")
+        readable.append(CODE_ROOT / "arena")
     if adapter.engine == "tag":
         # The whole package: core, kryo, observations, baselines and the Kryo jars under jars/.
-        readable += [REPO_ROOT / "tag_games"]
+        readable += [CODE_ROOT / "tag_games", PROJECT_ROOT / "tag_games" / "jars"]
     readable += adapter.worker_readable_paths()
     denied: list[Path] = []
     if is_baseline(spec):
-        readable += [harness / "baselines", REPO_ROOT / "tag_games" / "baselines.py"]
+        readable += [harness / "baselines", CODE_ROOT / "tag_games" / "baselines.py"]
         if spec.split(":", 1)[1] not in _public_baselines(adapter.game_id):
-            readable += [harness / "_heldout"]
+            local_read, local_list = local_baseline_paths()
+            readable += local_read
+            listable += local_list
     else:
         p = Path(spec).resolve()
         readable.append(p if p.is_dir() else p.parent)
@@ -638,7 +642,7 @@ def _bot_host_command(
             [
                 Path.home() / ".config" / "bench" / "seed.key",
                 Path.home() / ".config" / "tracka" / "seed.key",
-                REPO_ROOT / "secrets" / "native_seed.key",
+                PROJECT_ROOT / "secrets" / "native_seed.key",
             ]
         )
     from common import isolation
@@ -647,9 +651,9 @@ def _bot_host_command(
     if backend.name != "none":
         cmd = backend.wrap_isolated_bot_command(
             cmd,
-            repo_root=REPO_ROOT,
+            repo_root=PROJECT_ROOT,
             readable_paths=readable,
-            listable_dirs=[REPO_ROOT, harness, REPO_ROOT / "tag_games"],
+            listable_dirs=listable,
             tmp_dir=tmp_dir,
             denied_read_paths=denied,
             allow_gpu=os.environ.get(BOT_GPU_ENV, "1") != "0",
@@ -665,7 +669,7 @@ def _bot_host_command(
         "NUMEXPR_NUM_THREADS",
     ):
         env[var] = "1"
-    env.update(PYTHONPATH=str(REPO_ROOT), PYTHONUNBUFFERED="1", TMPDIR=str(tmp_dir))
+    env.update(PYTHONPATH=str(CODE_ROOT), PYTHONUNBUFFERED="1", TMPDIR=str(tmp_dir))
     return cmd, env
 
 
@@ -804,7 +808,7 @@ class BotProcess(_BotProtocol):
             stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             env=env,
-            cwd=str(REPO_ROOT),
+            cwd=str(CODE_ROOT),
             bufsize=0,
             start_new_session=True,
         )
@@ -917,7 +921,7 @@ class BotForkServer:
                 stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE,
                 env=env,
-                cwd=str(REPO_ROOT),
+                cwd=str(CODE_ROOT),
                 bufsize=0,
                 start_new_session=True,
             )
@@ -1149,7 +1153,7 @@ class TAGBotHost:
                 stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE,
                 env=env,
-                cwd=str(REPO_ROOT),
+                cwd=str(CODE_ROOT),
                 bufsize=0,
                 start_new_session=True,
             )

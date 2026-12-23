@@ -16,9 +16,10 @@ from harness.run_budget import (
 
 class StarterConfigTests(unittest.TestCase):
     def test_practice_games_use_the_scored_engine_settings(self):
-        from harness.config import REPO_ROOT, get_game_info, get_game_limits
+        from harness import CODE_ROOT
+        from harness.config import get_game_info, get_game_limits
 
-        manifest = REPO_ROOT.parent / "submissions" / "games.toml"
+        manifest = CODE_ROOT.parent / "submissions" / "games.toml"
         for key, entry in tomllib.loads(manifest.read_text()).items():
             with self.subTest(game=key):
                 config = get_game_info(key)

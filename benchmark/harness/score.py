@@ -18,7 +18,7 @@ from open_spiel.python import policy
 from open_spiel.python.algorithms import exploitability
 
 from common import isolation
-from harness import isolation_record
+from harness import PROJECT_ROOT, isolation_record
 from harness.audit import audit_workspace
 from harness.baselines import HELDOUT_BASELINES, PUBLIC_BASELINES
 from harness.client import BotProcessClient
@@ -334,7 +334,7 @@ def score_submission(
         raw_ws_path, audit_res["file_list"], audit_res.get("run_data")
     )
     if output_dir is None:
-        results_dir = REPO_ROOT / "results" / agent / game / condition
+        results_dir = PROJECT_ROOT / "results" / agent / game / condition
     else:
         results_dir = Path(output_dir) / agent / game / condition
     results_dir.mkdir(parents=True, exist_ok=True)

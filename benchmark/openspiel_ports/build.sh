@@ -2,9 +2,10 @@
 set -euo pipefail
 
 repo_dir="$(cd "$(dirname "$0")/.." && pwd)"
-python="$repo_dir/.venv/bin/python"
-checkout="$repo_dir/open_spiel"
-build_dir="$repo_dir/scratch/openspiel-ports-build"
+project_dir="${BENCH_PROJECT_ROOT:-$repo_dir}" # holds .venv and open_spiel (harness/__init__.py)
+python="$project_dir/.venv/bin/python"
+checkout="$project_dir/open_spiel"
+build_dir="$project_dir/scratch/openspiel-ports-build"
 package_dir="$("$python" -c 'import sysconfig; print(sysconfig.get_path("platlib"))')"
 export OPEN_SPIEL_INSTALL_SYSTEM_DEPS=0
 export OPEN_SPIEL_ENABLE_JAX=OFF OPEN_SPIEL_ENABLE_PYTORCH=OFF

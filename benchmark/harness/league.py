@@ -26,7 +26,7 @@ except ImportError:
     pass
 
 from arena import wasm_path
-from harness import isolation_record
+from harness import PROJECT_ROOT, isolation_record
 from harness.audit import audit_workspace
 from harness.baselines import HELDOUT_BASELINES, PUBLIC_BASELINES
 from harness.config import (
@@ -897,7 +897,7 @@ def run_league(
         n_games = int(games_per_pair)
 
     if runs_dir is None:
-        runs_path = REPO_ROOT / "runs"
+        runs_path = PROJECT_ROOT / "runs"
     else:
         # Keep the path the caller used (symlinks included) so provenance says which workspace was
         # scanned, not where a link happened to resolve.
@@ -1707,7 +1707,7 @@ def run_league(
 
     # Write output files
     if output_dir is None:
-        results_dir = REPO_ROOT / "results"
+        results_dir = PROJECT_ROOT / "results"
     else:
         results_dir = Path(output_dir).resolve()
     results_dir.mkdir(parents=True, exist_ok=True)

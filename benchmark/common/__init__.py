@@ -26,6 +26,7 @@ from common.sandbox import (
     wrap_isolated_bot_command,
     wrap_sandboxed_command,
 )
+from harness import add_local_modules
 
 __all__ = [
     "DEFAULT_POLICY",
@@ -51,3 +52,5 @@ __all__ = [
     "wrap_isolated_bot_command",
     "wrap_sandboxed_command",
 ]
+
+add_local_modules(__name__, __path__)

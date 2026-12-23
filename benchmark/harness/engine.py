@@ -75,6 +75,7 @@ from common.sandbox import (
     build_sandbox_profile,
     metal_cache_dirs,
 )
+from harness import CODE_ROOT, PROJECT_ROOT, local_baseline_paths
 from harness.config import (
     GAME_INFO,
     get_game_info,
@@ -87,11 +88,10 @@ from harness.games.tag_adapter import TAG_BOT_API_FILES, use_tag_bot_process
 from harness.isolation_record import without_operator_vars
 from harness.stats import mean_confidence_interval, wilson_score_interval
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
 WORKER_SCRIPT = Path(__file__).resolve().parent / "match_worker.py"
 BOT_HOST_SCRIPT = Path(__file__).resolve().parent / "bot_host.py"
 REFEREE_BIN = (
-    REPO_ROOT / "rust_games" / "referee" / "bin" / "referee"
+    CODE_ROOT / "rust_games" / "referee" / "bin" / "referee"
 )  # built by rust_games/referee/build.sh
 RUST_REFEREE_ENV = "BENCH_RUST_REFEREE"  # "0": Rust games use match_worker (the in-process Python referee)
 BOT_GPU_ENV = "BENCH_BOT_GPU"  # "0": deny Metal/IOKit GPU access in bot sandboxes
@@ -103,7 +103,7 @@ LEGACY_HOME_SEED_KEY_FILE = (
     Path.home() / ".config" / "tracka" / "seed.key"
 )  # deny reads of keys from older installations
 LEGACY_SEED_KEY_FILE = (
-    REPO_ROOT / "secrets" / "native_seed.key"
+    PROJECT_ROOT / "secrets" / "native_seed.key"
 )  # deny reads of earlier checkout-local keys
 # Native-code games: the referee's clock may exceed the move limit by this much (the pipe and obs rebuild). Measured
 # 23 Nov 2026, 14k decisions, 4 shards, load ~9 on 15 cores: <= 0.25 ms for 98.7%, <= 5 ms for 99.88%, max 17 ms
@@ -310,7 +310,7 @@ def _worker_env() -> dict[str, str]:
         "NUMEXPR_NUM_THREADS",
     ):
         env[var] = "1"
-    env["PYTHONPATH"] = str(REPO_ROOT)
+    env["PYTHONPATH"] = str(CODE_ROOT)
     env["PYTHONUNBUFFERED"] = "1"
     return env
 
@@ -363,11 +363,13 @@ def _worker_command(
     if backend.name == "none":
         # BENCH_BOT_NO_SANDBOX=1: unsafe passthrough, recorded as "isolation" in the results.
         return cmd, env
-    harness = REPO_ROOT / "harness"
+    harness = CODE_ROOT / "harness"
     readable = _readable_paths(
         game_name, spec_a, spec_b, practice_workspace=limits.get("practice_workspace")
     )
-    listable = [REPO_ROOT, harness, REPO_ROOT / "tag_games"]
+    # PROJECT_ROOT is listable (names only): runs start there, and Java cannot start in an unlistable directory.
+    listable = [PROJECT_ROOT, CODE_ROOT, harness, CODE_ROOT / "tag_games"]
+    listable += _heldout_access(game_name, spec_a, spec_b)[1]
     allow_gpu = os.environ.get(BOT_GPU_ENV, "1") != "0"
     return backend.wrap_agent_command(
         cmd,
@@ -376,7 +378,7 @@ def _worker_command(
         writable_paths=[],
         listable_dirs=listable,
         deny_read_paths=_denied_reads(),
-        repo_root=REPO_ROOT,
+        repo_root=PROJECT_ROOT,
         gpu=allow_gpu,
     ), env
 
@@ -408,7 +410,7 @@ def _referee_command(
     host = [
         sys.executable,
         "-B",
-        str(REPO_ROOT / "arena" / "bot_host.py" if wasm else BOT_HOST_SCRIPT),
+        str(CODE_ROOT / "arena" / "bot_host.py" if wasm else BOT_HOST_SCRIPT),
     ]
     cmd = [
         str(REFEREE_BIN),
@@ -443,14 +445,15 @@ def _referee_command(
     backend = isolation.select_bot_backend()
     if backend.name == "none":
         return cmd, env
-    harness = REPO_ROOT / "harness"
+    harness = CODE_ROOT / "harness"
     readable = _readable_paths(
         game_name, spec_a, spec_b, practice_workspace=limits.get("practice_workspace")
     )
     readable += [BOT_HOST_SCRIPT, REFEREE_BIN]
     if wasm:
-        readable.append(REPO_ROOT / "arena")
-    listable = [REPO_ROOT, harness, REPO_ROOT / "tag_games"]
+        readable.append(CODE_ROOT / "arena")
+    listable = [PROJECT_ROOT, CODE_ROOT, harness, CODE_ROOT / "tag_games"]
+    listable += _heldout_access(game_name, spec_a, spec_b)[1]
     from harness.games import engine_of
 
     if engine_of(game_name) == "dune":
@@ -458,7 +461,7 @@ def _referee_command(
         listable += get_adapter(game_name).worker_listable_dirs()
     allow_gpu = os.environ.get(BOT_GPU_ENV, "1") != "0"
     profile = build_sandbox_profile(
-        repo_root=REPO_ROOT,
+        repo_root=PROJECT_ROOT,
         readable_paths=readable,
         writable_paths=[],
         listable_dirs=listable,
@@ -589,17 +592,17 @@ def _bot_host_command(
     files."""
     cmd = [sys.executable, "-B", str(BOT_HOST_SCRIPT)]
     if wasm_path(spec) is not None:
-        cmd[2] = str(REPO_ROOT / "arena" / "bot_host.py")
+        cmd[2] = str(CODE_ROOT / "arena" / "bot_host.py")
     backend = isolation.select_bot_backend()
     if backend.name == "none":
         return cmd
-    harness = REPO_ROOT / "harness"
+    harness = CODE_ROOT / "harness"
     readable = [
-        REPO_ROOT / ".venv",
-        REPO_ROOT / "gameapi",
-        REPO_ROOT / "novel_games",
+        PROJECT_ROOT / ".venv",
+        CODE_ROOT / "gameapi",
+        PROJECT_ROOT / "novel_games",
         *TAG_BOT_API_FILES,
-        REPO_ROOT / "config.toml",
+        CODE_ROOT / "config.toml",
         harness / "__init__.py",
         harness / "match_worker.py",
         harness / "config.py",
@@ -607,17 +610,16 @@ def _bot_host_command(
         BOT_HOST_SCRIPT,
     ]
     readable += get_adapter(game_name).worker_readable_paths()
+    local_read, local_list = _heldout_access(game_name, spec)
     if _is_baseline(spec):
-        readable.append(harness / "baselines")
-        if spec.split(":", 1)[1] not in _public_baselines(game_name):
-            readable.append(harness / "_heldout")
+        readable += [harness / "baselines", *local_read]
     elif practice_workspace:
         readable.append(Path(practice_workspace))
     else:
         p = Path(spec).resolve()
         readable.append(p if p.is_dir() else p.parent)
     if wasm_path(spec) is not None:
-        readable.append(REPO_ROOT / "arena")
+        readable.append(CODE_ROOT / "arena")
     denied = _denied_reads() + ([opp_tmp_dir] if opp_tmp_dir is not None else [])
     allow_gpu = os.environ.get(BOT_GPU_ENV, "1") != "0"
     return backend.wrap_bot_command(
@@ -625,11 +627,13 @@ def _bot_host_command(
         submission_dir=None,
         tmp_dir=tmp_dir,
         readable_paths=readable,
-        repo_root=REPO_ROOT,
+        repo_root=PROJECT_ROOT,
         listable_dirs=[
-            REPO_ROOT,
+            PROJECT_ROOT,
+            CODE_ROOT,
             harness,
-            REPO_ROOT / "tag_games",
+            CODE_ROOT / "tag_games",
+            *local_list,
         ],
         deny_read_paths=denied,
         gpu=allow_gpu,
@@ -664,14 +668,14 @@ def _readable_paths(
     game_name: str, spec_a: str, spec_b: str, *, practice_workspace: str | None = None
 ) -> list[Path]:
     """What a sandboxed match worker (or the Rust referee and its bot hosts) may read."""
-    harness = REPO_ROOT / "harness"
+    harness = CODE_ROOT / "harness"
     readable = [
-        REPO_ROOT / ".venv",
-        REPO_ROOT / "gameapi",
+        PROJECT_ROOT / ".venv",
+        CODE_ROOT / "gameapi",
         *TAG_BOT_API_FILES,
-        REPO_ROOT / "novel_games",
-        REPO_ROOT / "common",
-        REPO_ROOT / "config.toml",
+        PROJECT_ROOT / "novel_games",
+        CODE_ROOT / "common",
+        CODE_ROOT / "config.toml",
         harness / "__init__.py",
         harness / "match_worker.py",
         harness / "config.py",
@@ -684,18 +688,25 @@ def _readable_paths(
     if practice_workspace:
         # Bot directories can change during a run. Bind permissions to the runner's workspace root.
         return [*readable, Path(practice_workspace)]
+    readable += _heldout_access(game_name, spec_a, spec_b)[0]
     for spec in (spec_a, spec_b):
         if _is_baseline(spec):
             readable += [
                 harness / "baselines",
-                REPO_ROOT / "tag_games" / "baselines.py",
+                CODE_ROOT / "tag_games" / "baselines.py",
             ]
-            if spec.split(":", 1)[1] not in _public_baselines(game_name):
-                readable.append(harness / "_heldout")
         else:
             p = Path(spec).resolve()
             readable.append(p if p.is_dir() else p.parent)
     return readable
+
+
+def _heldout_access(game_name: str, *specs: str) -> tuple[list[Path], list[Path]]:
+    """(readable, listable) extras for a process that plays a held-out baseline."""
+    public = _public_baselines(game_name)
+    if any(_is_baseline(s) and s.split(":", 1)[1] not in public for s in specs):
+        return local_baseline_paths()
+    return [], []
 
 
 def _public_baselines(game_name: str) -> list[str]:

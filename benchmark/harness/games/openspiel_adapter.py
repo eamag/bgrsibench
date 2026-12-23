@@ -15,7 +15,8 @@ except ImportError:
     pass
 
 from gameapi.openspiel import OSState, resample_seat_view, uniform_chance_size
-from harness.games.base import REPO_ROOT, GameAdapter, RefereeState
+from harness import CODE_ROOT, PROJECT_ROOT
+from harness.games.base import GameAdapter, RefereeState
 
 
 class OpenSpielState(RefereeState):
@@ -130,13 +131,13 @@ class OpenSpielAdapter(GameAdapter):
         return create_baseline_bot(self.game_id, name, seat, seed, allow_heldout=True)
 
     def worker_readable_paths(self) -> list[Path]:
-        return [REPO_ROOT / "novel_games"]
+        return [PROJECT_ROOT / "novel_games"]
 
     def rules_paths(self) -> list[Path]:
         family = self.info.get("family", "")
         if self.game_id == "cantstop":
-            return [REPO_ROOT / "openspiel_ports" / family]
+            return [CODE_ROOT / "openspiel_ports" / family]
         return [
-            REPO_ROOT / "open_spiel" / "open_spiel" / "games" / family,
-            REPO_ROOT / "novel_games",
+            PROJECT_ROOT / "open_spiel" / "open_spiel" / "games" / family,
+            PROJECT_ROOT / "novel_games",
         ]

@@ -34,7 +34,10 @@ from collections.abc import Sequence
 from functools import lru_cache
 from pathlib import Path
 
-DEFAULT_REPO_ROOT = Path(__file__).resolve().parents[1]
+# The checkout that holds .venv and local data (harness.PROJECT_ROOT, read here to keep this package standalone).
+DEFAULT_REPO_ROOT = Path(
+    os.environ.get("BENCH_PROJECT_ROOT") or Path(__file__).resolve().parents[1]
+).resolve()
 
 
 def get_ancestors_under_root(
