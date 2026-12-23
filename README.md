@@ -37,7 +37,7 @@ Rules of all 23 games, as the engines play them: [benchmark/rules](benchmark/rul
 - **How fast are models improving at creating bots?** We add new games monthly and evaluate models on the same games, budgets, and opponents with verifiable logs and traces.
 - **Can small models improve themselves to play better, and what's stopping them?** _(TBA!)_
 
-Bot code, development traces and replays are on [Hugging Face](https://huggingface.co/datasets/eamag/bgrsibench); a few builds from 22 and 23 December are not in it yet. Model credentials, evaluation keys, unreleased games and experimental training loops stay private. You can audit the scoring procedure and rerun it on your own bots. Replaying a historical match also requires its exact builds and evaluation inputs.
+Bot code, development traces and replays are on [Hugging Face](https://huggingface.co/datasets/eamag/bgrsibench). Five GPT-6.1 Terra builds from 19 November (Backgammon and Dominion) were not kept and are not in it. Model credentials, evaluation keys, unreleased games and experimental training loops stay private. You can audit the scoring procedure and rerun it on your own bots. Replaying a historical match also requires its exact builds and evaluation inputs.
 
 ## Submit a bot
 
