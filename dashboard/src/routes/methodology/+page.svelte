@@ -66,7 +66,7 @@
   <section id="budget">
     <h2>Budget per build</h2>
     <p>
-      Each model gets up to one hour, six CPU cores, 8 GB of memory and access to the Metal GPU. We
+      Each model gets up to one hour, six CPU cores, 16 GB of memory and access to the Metal GPU. We
       record token use without imposing a token cap. Earlier builds retain their original budgets.
     </p>
     <p>Models can use the web during development. Their bots play offline.</p>

@@ -313,32 +313,32 @@ Virus,tag_virus,GPT-6.1 Terra,Codex · High,nemotron_20261217,Peer scores,Match 
 Virus,tag_virus,Claude Sonnet 5.5,Claude Code · High,nemotron_20261217,Peer scores,Match points,52.8571,44.64286,60.95536,Joint deals,444.0,840,3,3
 Virus,tag_virus,Hy4 Flash,OpenCode · High,nemotron_20261217,Peer scores,Match points,44.4048,36.30952,53.33333,Joint deals,373.0,840,3,26
 Virus,tag_virus,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,nemotron_20261217,Peer scores,Match points,33.8889,26.11111,42.22222,Joint deals,122.0,360,1,42
-Amazons 8,amazons8,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,97.0238,93.45238,99.60317,Joint deals,489.0,504,1,6
-Amazons 8,amazons8,Gemini 4 Hydrogen,Antigravity · High,full_rr_20261223,Peer scores,Match points,89.0873,84.32044,93.65079,Joint deals,449.0,504,1,0
-Amazons 8,amazons8,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,86.1111,77.70833,93.40278,Joint deals,1240.0,1440,3,0
-Amazons 8,amazons8,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,73.9749,62.86293,83.73099,Joint deals,2237.0,3024,7,0
-Amazons 8,amazons8,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,65.0694,45.61979,80.76389,Joint deals,937.0,1440,3,0
-Amazons 8,amazons8,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,40.873,29.62963,52.58019,Joint deals,1236.0,3024,7,0
-Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,40.3153,22.9711,58.78566,Joint deals,1074.0,2664,6,0
-Amazons 8,amazons8,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,37.1795,5.12821,71.15652,Joint deals,696.0,1872,4,888
-Amazons 8,amazons8,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,36.0772,4.87805,69.10569,Joint deals,355.0,984,2,444
-Amazons 8,amazons8,GLM 5.3 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,35.1727,15.95252,55.22053,Joint deals,937.0,2664,6,444
-Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,full_rr_20261223,Peer scores,Match points,15.2778,7.93651,23.21429,Joint deals,77.0,504,1,0
-Amazons 8,amazons8,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,full_rr_20261223,Peer scores,Match points,15.2778,7.93651,23.01587,Joint deals,77.0,504,1,0
-Amazons 8,amazons8,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,full_rr_20261223,Peer scores,Match points,2.381,0.0,7.14286,Joint deals,12.0,504,1,492
-Backgammon (OpenSpiel),backgammon,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,84.6053,80.39474,88.42105,Joint deals,643.0,760,1,0
-Backgammon (OpenSpiel),backgammon,Gemini 4 Hydrogen,Antigravity · High,full_rr_20261223,Peer scores,Match points,74.6053,68.28618,80.52632,Joint deals,567.0,760,1,0
-Backgammon (OpenSpiel),backgammon,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,66.5789,59.60526,73.6875,Joint deals,506.0,760,1,0
-Backgammon (OpenSpiel),backgammon,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,59.6053,53.28947,66.31579,Joint deals,453.0,760,1,0
-Backgammon (OpenSpiel),backgammon,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,57.6316,50.13158,64.73684,Joint deals,438.0,760,1,0
-Backgammon (OpenSpiel),backgammon,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,56.5625,48.94531,64.80469,Joint deals,1448.0,2560,4,0
-Backgammon (OpenSpiel),backgammon,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,51.2255,41.46814,61.03186,Joint deals,1045.0,2040,3,0
-Backgammon (OpenSpiel),backgammon,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,50.5263,43.81579,57.89474,Joint deals,384.0,760,1,0
-Backgammon (OpenSpiel),backgammon,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,46.9608,11.47059,69.51103,Joint deals,958.0,2040,3,25
-Backgammon (OpenSpiel),backgammon,Mistral 5 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,43.5526,35.78947,51.18421,Joint deals,331.0,760,1,0
-Backgammon (OpenSpiel),backgammon,GLM 5.3 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,33.0263,26.97368,39.87171,Joint deals,251.0,760,1,0
-Backgammon (OpenSpiel),backgammon,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,full_rr_20261223,Peer scores,Match points,6.9737,3.42105,11.57895,Joint deals,53.0,760,1,0
-Backgammon (OpenSpiel),backgammon,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,full_rr_20261223,Peer scores,Match points,5.6579,3.15789,9.21053,Joint deals,43.0,760,1,0
+Amazons 8,amazons8,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,96.875,93.125,99.58854,Joint deals,465.0,480,1,6
+Amazons 8,amazons8,Gemini 4 Hydrogen,Antigravity · High,full_rr_20261223,Peer scores,Match points,88.5417,83.54167,93.125,Joint deals,425.0,480,1,0
+Amazons 8,amazons8,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,85.3801,76.60819,92.54386,Joint deals,1168.0,1368,3,0
+Amazons 8,amazons8,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,72.444,61.97479,82.94818,Joint deals,2069.0,2856,7,0
+Amazons 8,amazons8,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,69.2308,44.65812,90.81197,Joint deals,648.0,936,2,0
+Amazons 8,amazons8,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,63.231,44.29825,78.72807,Joint deals,865.0,1368,3,0
+Amazons 8,amazons8,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,37.395,25.45431,48.70536,Joint deals,1068.0,2856,7,0
+Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,36.9048,19.95238,54.52976,Joint deals,930.0,2520,6,0
+Amazons 8,amazons8,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,32.7991,2.5641,66.88034,Joint deals,307.0,936,2,444
+Amazons 8,amazons8,GLM 5.3 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,32.4206,14.04663,53.4127,Joint deals,817.0,2520,6,420
+Amazons 8,amazons8,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,full_rr_20261223,Peer scores,Match points,11.0417,5.20313,17.91667,Joint deals,53.0,480,1,0
+Amazons 8,amazons8,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,full_rr_20261223,Peer scores,Match points,11.0417,5.20833,17.29167,Joint deals,53.0,480,1,0
+Amazons 8,amazons8,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,full_rr_20261223,Peer scores,Match points,2.5,0.0,7.5,Joint deals,12.0,480,1,468
+Backgammon (OpenSpiel),backgammon,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,84.7059,80.58456,88.52941,Joint deals,576.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Gemini 4 Hydrogen,Antigravity · High,full_rr_20261223,Peer scores,Match points,74.8529,68.23529,80.58824,Joint deals,509.0,680,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,67.3529,60.14338,74.11765,Joint deals,458.0,680,1,0
+Backgammon (OpenSpiel),backgammon,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,59.5588,52.64706,66.61765,Joint deals,405.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,57.6471,49.70588,65.44118,Joint deals,392.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,57.0312,48.20312,65.625,Joint deals,730.0,1280,2,0
+Backgammon (OpenSpiel),backgammon,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,52.0588,44.70588,59.70588,Joint deals,354.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,51.8889,41.38889,62.55833,Joint deals,934.0,1800,3,0
+Backgammon (OpenSpiel),backgammon,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,47.2222,12.83333,69.33333,Joint deals,850.0,1800,3,25
+Backgammon (OpenSpiel),backgammon,Mistral 5 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,44.1176,35.87868,52.5,Joint deals,300.0,680,1,0
+Backgammon (OpenSpiel),backgammon,GLM 5.3 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,34.7059,28.08824,41.91176,Joint deals,236.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,full_rr_20261223,Peer scores,Match points,7.7941,3.67647,12.94118,Joint deals,53.0,680,1,0
+Backgammon (OpenSpiel),backgammon,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,full_rr_20261223,Peer scores,Match points,6.3235,3.38235,10.14706,Joint deals,43.0,680,1,0
 Can’t Stop (OpenSpiel),os_cantstop,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,69.5833,62.08333,76.25,Joint deals,167.0,240,1,0
 Can’t Stop (OpenSpiel),os_cantstop,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,full_rr_20261223,Peer scores,Match points,59.5833,53.33333,65.41667,Joint deals,143.0,240,1,0
 Can’t Stop (OpenSpiel),os_cantstop,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,57.9167,51.66667,64.59375,Joint deals,139.0,240,1,0
