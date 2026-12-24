@@ -644,9 +644,14 @@ test('the leaderboard adapts to narrow screens without a download control @audit
 });
 
 test('main views meet accessibility checks and fit on small screens @audit', async ({ page }) => {
-  test.setTimeout(90000);
-  for (const width of [320, 1280]) {
+  test.setTimeout(150000);
+  for (const [width, colorScheme] of [
+    [320, 'light'],
+    [1280, 'light'],
+    [1280, 'dark']
+  ] as const) {
     await page.setViewportSize({ width, height: 900 });
+    await page.emulateMedia({ colorScheme });
     for (const path of [
       '/',
       '/?view=compare',
@@ -681,11 +686,26 @@ test('main views meet accessibility checks and fit on small screens @audit', asy
       expect
         .soft(
           violations.map((v) => [v.id, v.nodes.map((n) => n.target)]),
-          width + 'px ' + path
+          width + 'px ' + colorScheme + ' ' + path
         )
         .toEqual([]);
     }
   }
+});
+
+test('the site follows the system color scheme and Harmonies stays on paper', async ({ page }) => {
+  const background = (selector: string) =>
+    page.locator(selector).evaluate((e) => getComputedStyle(e).backgroundColor);
+  await page.emulateMedia({ colorScheme: 'light' });
+  await open(page, '/');
+  expect(await background('html')).toBe('rgb(255, 255, 255)');
+  await page.emulateMedia({ colorScheme: 'dark' });
+  expect(await background('html')).toBe('rgb(18, 18, 25)');
+  await open(page, '/play/harmonies/strategy');
+  expect(await background('.harmonies-stage')).toBe('rgb(242, 228, 194)');
+  expect(
+    await page.locator('.harmonies-stage').evaluate((e) => getComputedStyle(e).colorScheme)
+  ).toBe('light');
 });
 
 test('Nard plays Backgammon without private files', async ({ page }) => {

@@ -88,7 +88,7 @@
     position: absolute;
     inset: 6px auto auto 8px;
     z-index: 30;
-    background: white;
+    background: var(--surface);
     padding: 10px;
     transform: translateY(-150%);
   }
@@ -99,7 +99,7 @@
     position: relative;
     z-index: 5;
     border-bottom: 1px solid var(--line);
-    background: #fff;
+    background: var(--surface);
   }
   .bar,
   .logo,
@@ -207,8 +207,8 @@
       inset: 100% 0 auto;
       padding: 10px var(--gutters) 16px;
       height: auto;
-      background: white;
-      box-shadow: 0 14px 24px #15102e16;
+      background: var(--surface);
+      box-shadow: 0 14px 24px light-dark(#15102e16, #0008);
       border-top: 1px solid var(--line);
     }
     nav.open {

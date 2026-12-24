@@ -8,6 +8,7 @@
   import claude from '@lobehub/icons-static-svg/icons/claude-color.svg';
   import nvidia from '@lobehub/icons-static-svg/icons/nvidia-color.svg';
   let { name, size = 24 }: { name: string; size?: number } = $props();
+  const mono = [zai, gpt];
   const brands = {
     Mistral: mistral,
     DeepSeek: deepseek,
@@ -22,7 +23,7 @@
 </script>
 
 {#if src}
-  <img {src} alt="" width={size} height={size} />
+  <img class:mono={mono.includes(src)} {src} alt="" width={size} height={size} />
 {:else}
   <span style:width={size + 'px'} aria-hidden="true">{name[0]}</span>
 {/if}
@@ -31,6 +32,11 @@
   img,
   span {
     flex: none;
+  }
+  @media (prefers-color-scheme: dark) {
+    .mono {
+      filter: invert(1);
+    }
   }
   span {
     text-align: center;

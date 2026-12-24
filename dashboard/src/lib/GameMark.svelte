@@ -87,7 +87,7 @@
   let [Icon, color, background] = $derived(games[id as keyof typeof games] ?? games.clobber88);
 </script>
 
-<span class:small style:color style:background={small ? 'transparent' : background}>
+<span class:small style:--mark={color} style:--mark-tint={background}>
   {#if id === 'clobber88' || id === 'clobber'}
     <svg
       viewBox="0 0 20 20"
@@ -108,6 +108,8 @@
 
 <style>
   span {
+    color: light-dark(var(--mark), color-mix(in srgb, var(--mark) 50%, white));
+    background: light-dark(var(--mark-tint), color-mix(in srgb, var(--mark) 30%, #1a1a24));
     display: inline-grid;
     place-items: center;
     border-radius: 10px;
@@ -116,6 +118,7 @@
     flex-shrink: 0;
   }
   .small {
+    background: none;
     width: 17px;
     height: 17px;
   }

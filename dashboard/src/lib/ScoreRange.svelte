@@ -59,7 +59,7 @@
     position: relative;
     height: 4px;
     border-radius: 4px;
-    background: #efecfa;
+    background: light-dark(#efecfa, #2b2840);
   }
   .axis::before {
     content: '';
@@ -68,7 +68,7 @@
     top: -5px;
     height: 14px;
     width: 1px;
-    background: #d6cee9;
+    background: light-dark(#d6cee9, #4a4468);
   }
   .limits,
   .point {
@@ -79,7 +79,7 @@
   .limits {
     height: 5px;
     border-radius: 2px;
-    background: #ac96f4;
+    background: var(--lilac);
   }
   .point {
     width: 11px;
@@ -87,7 +87,7 @@
     margin-left: -5.5px;
     border-radius: 50%;
     background: var(--accent);
-    box-shadow: 0 0 0 1.5px white;
+    box-shadow: 0 0 0 1.5px var(--surface);
   }
   @media (max-width: 925px) {
     .range {

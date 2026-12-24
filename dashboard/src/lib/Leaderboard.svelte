@@ -260,15 +260,15 @@
     font-size: 13px;
   }
   .unranked td {
-    background: #fcfcfe;
+    background: light-dark(#fcfcfe, #1d1d28);
   }
   .unranked:hover td {
-    background: #f9f8ff;
+    background: light-dark(#f9f8ff, #252336);
   }
   .go {
     width: 4%;
     padding-right: 20px;
-    color: #9091a5;
+    color: light-dark(#9091a5, #7d8095);
   }
   th button {
     display: inline-flex;

@@ -205,9 +205,9 @@
     min-height: 39px;
     max-width: 230px;
     padding: 0 34px 0 12px;
-    border: 1px solid #dcdce7;
+    border: 1px solid var(--edge);
     border-radius: 9px;
-    background: #fff;
+    background: var(--surface);
     font-size: 14px;
   }
   .head {
@@ -232,8 +232,6 @@
     display: block;
     max-width: 100%;
   }
-  /* Browser dark mode extensions lighten every SVG stroke and fill, so nothing here is drawn in
-     the background color. */
   .grid {
     stroke: #808080;
     stroke-opacity: 0.18;
@@ -244,7 +242,7 @@
   }
   .frontier {
     fill: none;
-    stroke: #ac96f4;
+    stroke: var(--lilac);
     stroke-width: 2;
   }
   .name {
@@ -278,8 +276,8 @@
     padding: 9px 12px;
     border: 1px solid var(--line);
     border-radius: 9px;
-    background: #fff;
-    box-shadow: 0 4px 14px #1712301f;
+    background: var(--surface);
+    box-shadow: 0 4px 14px light-dark(#1712301f, #0006);
     font-size: 12.5px;
     line-height: 1.45;
     pointer-events: none;

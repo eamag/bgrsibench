@@ -49,8 +49,8 @@
       border-color 0.15s;
   }
   a:hover {
-    background: #faf9ff;
-    border-color: #c5b9ee;
+    background: var(--hover);
+    border-color: var(--accent-edge);
     color: var(--accent);
   }
   a :global(.lucide-chevron-right) {

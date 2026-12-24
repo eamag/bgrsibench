@@ -139,13 +139,13 @@
     white-space: normal;
   }
   dialog::backdrop {
-    background: rgb(20 18 42 / 35%);
+    background: light-dark(rgb(20 18 42 / 35%), rgb(0 0 0 / 60%));
   }
   header {
     justify-content: space-between;
     position: sticky;
     top: 0;
-    background: white;
+    background: var(--surface);
     padding: 16px 0;
     z-index: 2;
   }

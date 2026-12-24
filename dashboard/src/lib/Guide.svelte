@@ -75,7 +75,7 @@
   .prose :global(.callout) {
     padding: 20px 22px;
     border-radius: 12px;
-    background: #f6f4ff;
+    background: light-dark(#f6f4ff, #211e33);
     margin-top: 18px;
   }
   .prose :global(.callout p) {
