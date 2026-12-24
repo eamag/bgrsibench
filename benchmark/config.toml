@@ -191,7 +191,7 @@ meter_budget_core_seconds = 14400 # 4 CPU-core-hours (1 h wall with 6-core cap)
 # Developer-run budgets. Hard caps, enforced live by devrun/run_dev.py.
 [budget]
 # New runs are bounded by wall clock (budget_seconds = 3600 = 1 h) plus the live hardware container
-# caps in common/resource_caps.toml (max_cores = 6, mem_cap_gb = 8, Metal GPU enabled). Cumulative CPU
+# caps in common/resource_caps.toml (max_cores = 6, mem_cap_gb = 16, Metal GPU enabled). Cumulative CPU
 # and Metal GPU seconds are metered and logged in run.json, and optional hard caps remain available via
 # --cpu-seconds / --gpu-seconds (or uncommenting below).
 # cpu_core_seconds = 14400

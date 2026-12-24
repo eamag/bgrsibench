@@ -95,7 +95,7 @@ Add others with `BENCH_CONTAINER_ENV="NAME1 NAME2"`.
 | --- | --- |
 | `BENCH_CONTAINER_RUNTIME` | `docker`, else `podman` |
 | `BENCH_CONTAINER_IMAGE` | `bgrsibench-agent:latest` |
-| `BENCH_CONTAINER_MEMORY` | `mem_cap_gb` (`8g`); covers the whole run, temporary files included |
+| `BENCH_CONTAINER_MEMORY` | `mem_cap_gb` (`16g`); covers the whole run, temporary files included |
 | `BENCH_CONTAINER_CPUS` | `max_cores` (`6`), at most what the runtime has |
 | `BENCH_CONTAINER_PIDS` | `4096` |
 | `BENCH_CONTAINER_NETWORK` | `bridge` |
