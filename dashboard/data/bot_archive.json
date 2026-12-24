@@ -65,6 +65,15 @@
   {
     "id": "amazons8",
     "game": "Amazons 8",
+    "model": "Gemma 4 12B (LiteRT-LM)",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "amazons8",
+    "game": "Amazons 8",
     "model": "Hy4 Flash",
     "builds": 3,
     "traces": 3,
@@ -150,6 +159,15 @@
     "builds": 1,
     "traces": 1,
     "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "backgammon",
+    "game": "Backgammon (OpenSpiel)",
+    "model": "Gemma 4 12B (LiteRT-LM)",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
     "replays": 0
   },
   {
@@ -356,6 +374,15 @@
     "model": "Gemini 3.8 Flash",
     "builds": 3,
     "traces": 3,
+    "weights": 0,
+    "replays": 0
+  },
+  {
+    "id": "ewn",
+    "game": "EinStein würfelt nicht",
+    "model": "Gemma 4 12B (LiteRT-LM)",
+    "builds": 2,
+    "traces": 2,
     "weights": 0,
     "replays": 0
   },
@@ -870,6 +897,15 @@
     "builds": 1,
     "traces": 1,
     "weights": 1,
+    "replays": 0
+  },
+  {
+    "id": "rs_harmonies",
+    "game": "Harmonies",
+    "model": "Gemma 4 12B (LiteRT-LM)",
+    "builds": 2,
+    "traces": 2,
+    "weights": 0,
     "replays": 0
   },
   {
