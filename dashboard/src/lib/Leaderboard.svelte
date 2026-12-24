@@ -12,6 +12,7 @@
   import { combined, effortLink, hasEffort, soleOpponent } from './scores.ts';
   import type { CombinedModel } from './combined.ts';
   import { viewState } from './view.svelte.ts';
+  import CostChart from './CostChart.svelte';
   import ModelMark from './ModelMark.svelte';
   import ScoreRange from './ScoreRange.svelte';
 
@@ -21,6 +22,7 @@
   const by = $derived(columns.find((key) => key === view.params.get('sort')) ?? 'score');
   const ascending = $derived(view.params.get('order') === 'asc');
   const entries = combined.models;
+  const pareto = $derived(view.params.get('view') === 'pareto');
   const title = 'Model leaderboard';
 
   function sortValue(m: CombinedModel) {
@@ -63,108 +65,124 @@
 <section aria-labelledby="ranking-title" id="leaderboard">
   <div class="section-title">
     <h2 id="ranking-title">{title}</h2>
-  </div>
-  <div class="panel overview">
-    <table aria-label={title}>
-      <thead>
-        <tr>
-          <th class="rank" scope="col">
-            <span aria-hidden="true">#</span><span class="screen-reader">Rank</span>
-          </th>
-          <th class="name" aria-sort={direction('name')} scope="col">
-            {@render column('name', 'Model')}
-          </th>
-          <th class="rating" aria-sort={direction('score')} scope="col">
-            <div class="rating-title">
-              <div class="row">
-                {@render column('score', 'Combined score')}
-                <a
-                  href="/methodology#rating"
-                  class="help"
-                  aria-label="How the combined score is calculated"
-                >
-                  <CircleHelp size={15} />
-                </a>
-              </div>
-              <a href="/methodology#uncertainty" title="95% confidence interval across games">
-                95% CI
-              </a>
-            </div>
-          </th>
-          <th class="games" aria-sort={direction('games')} scope="col">
-            {@render column('games', 'Number of games')}
-          </th>
-
-          <th scope="col" class="go"><span class="screen-reader">Model details</span></th>
-        </tr>
-      </thead>
-      <tbody>
-        {#each rows as m (m.slug)}
-          <tr class:unranked={m.place === null}>
-            <td
-              class="rank"
-              aria-label={m.place
-                ? (m.tied ? 'Tied for ' : '') + 'Rank ' + m.place
-                : m.games.length
-                  ? 'Unranked, one game'
-                  : 'Unranked, no peer games'}
-            >
-              {m.place ? (m.tied ? '=' : '') + m.place : '—'}
-            </td>
-            <td class="name">
-              <div class="identity">
-                <ModelMark name={m.name} size={24} />
-                <div>
-                  <a class="model" href={'/models/' + m.slug}>
-                    {m.name}
-                  </a>
-                  <RunLinks model={m.name} />
-                  {#if soleOpponent(m)}<small class="hint">vs {soleOpponent(m)} only</small>{/if}
-                  {#if hasEffort && m.name === 'Claude Sonnet 5.5'}
-                    <a class="effort" href={effortLink}>
-                      5 thinking levels <ArrowUpRight size={13} />
-                    </a>
-                  {/if}
-                </div>
-              </div>
-            </td>
-            <td class="rating">
-              {#if m.score !== null}
-                <ScoreRange score={m.score} interval={m.interval} />
-              {:else}
-                <span class="unscored">No peer games</span>
-              {/if}
-            </td>
-            <td class="games">
-              {#if m.games.length}
-                <a
-                  href={'/models/' + m.slug + '#games'}
-                  aria-label={m.games.length +
-                    (m.games.length === 1 ? ' game' : ' games') +
-                    ' for ' +
-                    m.name +
-                    (m.configuration ? ' ' + m.configuration : '')}
-                >
-                  {m.games.length}
-                </a>
-              {:else}—{/if}
-            </td>
-            <td class="go"><ChevronRight size={17} /></td>
-          </tr>
-        {/each}
-      </tbody>
-    </table>
-    <div class="explain between">
-      <p>
-        Each game counts equally. The 95% confidence interval reflects variation across games.
-        Rankings require at least two games. Opponents and budgets vary. Historical variants stay
-        labeled by cohort; open a model for its exact comparisons.
-      </p>
-      <a href="/methodology#uncertainty" class="text-link">
-        How to read the intervals <ArrowRight size={14} />
-      </a>
+    <div class="segmented" role="group" aria-label="View">
+      <button
+        aria-pressed={!pareto}
+        onclick={() => view.update({ view: null, cost: null }, 'leaderboard')}
+      >
+        Table
+      </button>
+      <button
+        aria-pressed={pareto}
+        onclick={() => view.update({ view: 'pareto', sort: null, order: null }, 'leaderboard')}
+      >
+        Pareto
+      </button>
     </div>
   </div>
+  {#if pareto}<CostChart />{:else}
+    <div class="panel overview">
+      <table aria-label={title}>
+        <thead>
+          <tr>
+            <th class="rank" scope="col">
+              <span aria-hidden="true">#</span><span class="screen-reader">Rank</span>
+            </th>
+            <th class="name" aria-sort={direction('name')} scope="col">
+              {@render column('name', 'Model')}
+            </th>
+            <th class="rating" aria-sort={direction('score')} scope="col">
+              <div class="rating-title">
+                <div class="row">
+                  {@render column('score', 'Combined score')}
+                  <a
+                    href="/methodology#rating"
+                    class="help"
+                    aria-label="How the combined score is calculated"
+                  >
+                    <CircleHelp size={15} />
+                  </a>
+                </div>
+                <a href="/methodology#uncertainty" title="95% confidence interval across games">
+                  95% CI
+                </a>
+              </div>
+            </th>
+            <th class="games" aria-sort={direction('games')} scope="col">
+              {@render column('games', 'Number of games')}
+            </th>
+
+            <th scope="col" class="go"><span class="screen-reader">Model details</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          {#each rows as m (m.slug)}
+            <tr class:unranked={m.place === null}>
+              <td
+                class="rank"
+                aria-label={m.place
+                  ? (m.tied ? 'Tied for ' : '') + 'Rank ' + m.place
+                  : m.games.length
+                    ? 'Unranked, one game'
+                    : 'Unranked, no peer games'}
+              >
+                {m.place ? (m.tied ? '=' : '') + m.place : '—'}
+              </td>
+              <td class="name">
+                <div class="identity">
+                  <ModelMark name={m.name} size={24} />
+                  <div>
+                    <a class="model" href={'/models/' + m.slug}>
+                      {m.name}
+                    </a>
+                    <RunLinks model={m.name} />
+                    {#if soleOpponent(m)}<small class="hint">vs {soleOpponent(m)} only</small>{/if}
+                    {#if hasEffort && m.name === 'Claude Sonnet 5.5'}
+                      <a class="effort" href={effortLink}>
+                        5 thinking levels <ArrowUpRight size={13} />
+                      </a>
+                    {/if}
+                  </div>
+                </div>
+              </td>
+              <td class="rating">
+                {#if m.score !== null}
+                  <ScoreRange score={m.score} interval={m.interval} />
+                {:else}
+                  <span class="unscored">No peer games</span>
+                {/if}
+              </td>
+              <td class="games">
+                {#if m.games.length}
+                  <a
+                    href={'/models/' + m.slug + '#games'}
+                    aria-label={m.games.length +
+                      (m.games.length === 1 ? ' game' : ' games') +
+                      ' for ' +
+                      m.name +
+                      (m.configuration ? ' ' + m.configuration : '')}
+                  >
+                    {m.games.length}
+                  </a>
+                {:else}—{/if}
+              </td>
+              <td class="go"><ChevronRight size={17} /></td>
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+      <div class="explain between">
+        <p>
+          Each game counts equally. The 95% confidence interval reflects variation across games.
+          Rankings require at least two games. Opponents and budgets vary. Historical variants stay
+          labeled by cohort; open a model for its exact comparisons.
+        </p>
+        <a href="/methodology#uncertainty" class="text-link">
+          How to read the intervals <ArrowRight size={14} />
+        </a>
+      </div>
+    </div>
+  {/if}
 </section>
 
 <style>

@@ -93,20 +93,19 @@
 
   let activeKey = $state<string | null>(null);
   const active = $derived(points.find((p) => p.key === activeKey) ?? null);
-  const count = (n: number, noun: string) => n + ' ' + noun + (n === 1 ? '' : 's');
 </script>
 
-<section aria-labelledby="cost-title" id="cost" class="section">
-  <div class="section-title">
-    <div>
-      <h2 id="cost-title">Price and strength</h2>
-      <p>What each setup's model usage costs per bot, against how well its bots score.</p>
+<div class="panel">
+  <div class="between head">
+    <div class="key">
+      <span><i class="best"></i>Pareto frontier</span>
+      <span><i></i>Other</span>
     </div>
     <label>
       <span class="screen-reader">Game</span>
       <select
         value={game ?? ''}
-        onchange={(e) => view.update({ cost: e.currentTarget.value || null }, 'cost')}
+        onchange={(e) => view.update({ cost: e.currentTarget.value || null }, 'leaderboard')}
       >
         <option value="">All games</option>
         {#each games as [id, name] (id)}<option value={id}>{name}</option>{/each}
@@ -114,123 +113,74 @@
       <ChevronDown size={16} />
     </label>
   </div>
-  <div class="panel">
-    <div class="key">
-      <span><i class="best"></i>Pareto frontier: no other setup is both cheaper and stronger</span>
-      <span><i></i>Other setups</span>
-    </div>
-    <!-- svelte-ignore a11y_no_static_element_interactions -->
-    <div class="plot" bind:clientWidth={width} onpointerleave={() => (activeKey = null)}>
-      <svg
-        {width}
-        {height}
-        viewBox="0 0 {width} {height}"
-        role="group"
-        aria-labelledby="cost-title"
-      >
-        {#each [0, 25, 50, 75, 100] as tick (tick)}
-          <line class="grid" x1={pad.left} x2={width - pad.right} y1={y(tick)} y2={y(tick)} />
-          <text class="tick" x={pad.left - 8} y={y(tick) + 4} text-anchor="end">{tick}</text>
-        {/each}
-        {#each ticks as tick (tick)}
-          <line class="grid" x1={x(tick)} x2={x(tick)} y1={pad.top} y2={y(0)} />
-          <text class="tick" x={x(tick)} y={y(0) + 18} text-anchor="middle">
-            {tick < 1 ? dollars(tick) : '$' + tick}
-          </text>
-        {/each}
-        <text class="tick" x={pad.left - 30} y="12">Peer score, %</text>
-        <text
-          class="tick"
-          x={(pad.left + width - pad.right) / 2}
-          y={height - 6}
-          text-anchor="middle"
-        >
-          API list price per bot (log scale)
+  <!-- svelte-ignore a11y_no_static_element_interactions -->
+  <div class="plot" bind:clientWidth={width} onpointerleave={() => (activeKey = null)}>
+    <svg
+      {width}
+      {height}
+      viewBox="0 0 {width} {height}"
+      role="group"
+      aria-label="Price and strength of each setup"
+    >
+      {#each [0, 25, 50, 75, 100] as tick (tick)}
+        <line class="grid" x1={pad.left} x2={width - pad.right} y1={y(tick)} y2={y(tick)} />
+        <text class="tick" x={pad.left - 8} y={y(tick) + 4} text-anchor="end">{tick}</text>
+      {/each}
+      {#each ticks as tick (tick)}
+        <line class="grid" x1={x(tick)} x2={x(tick)} y1={pad.top} y2={y(0)} />
+        <text class="tick" x={x(tick)} y={y(0) + 18} text-anchor="middle">
+          {tick < 1 ? dollars(tick) : '$' + tick}
         </text>
-        <path class="frontier" d={line} />
-        {#each labels as l (l.point.key)}
-          <text class="name" class:best={l.point.best} x={l.left + l.width / 2} y={l.top + 12}>
-            {l.text}
-          </text>
-        {/each}
-        {#each points as p (p.key)}
-          <a
-            href={p.href}
-            aria-label="{p.model}, {p.configuration}: {dollars(p.cost)} per bot, {p.score.toFixed(
-              1
-            )}% peer score{p.best ? ', on the frontier' : ''}"
-            onpointerenter={() => (activeKey = p.key)}
-            onfocus={() => (activeKey = p.key)}
-            onblur={() => (activeKey = null)}
-          >
-            <circle class="hit" cx={x(p.cost)} cy={y(p.score)} r="14" />
-            <circle
-              class="dot"
-              class:best={p.best}
-              cx={x(p.cost)}
-              cy={y(p.score)}
-              r={p.key === activeKey ? 7.5 : 6}
-            />
-          </a>
-        {/each}
-      </svg>
-      {#if active}
-        <div
-          class="tip"
-          aria-hidden="true"
-          style:left={Math.max(8, Math.min(x(active.cost) - 110, width - 228)) + 'px'}
-          style:top={(active.score > 60 ? y(active.score) + 16 : y(active.score) - 98) + 'px'}
+      {/each}
+      <text class="tick" x={pad.left - 30} y="12">Peer score, %</text>
+      <text class="tick" x={(pad.left + width - pad.right) / 2} y={height - 6} text-anchor="middle">
+        API list price per bot (log scale)
+      </text>
+      <path class="frontier" d={line} />
+      {#each labels as l (l.point.key)}
+        <text class="name" class:best={l.point.best} x={l.left + l.width / 2} y={l.top + 12}>
+          {l.text}
+        </text>
+      {/each}
+      {#each points as p (p.key)}
+        <a
+          href={p.href}
+          aria-label="{p.model}, {p.configuration}: {dollars(p.cost)} per bot, {p.score.toFixed(
+            1
+          )}% peer score{p.best ? ', on the frontier' : ''}"
+          onpointerenter={() => (activeKey = p.key)}
+          onfocus={() => (activeKey = p.key)}
+          onblur={() => (activeKey = null)}
         >
-          <b>{active.model}</b>
-          <span>{active.configuration}</span>
-          <span><b>{dollars(active.cost)}</b> per bot · <b>{active.score.toFixed(1)}%</b></span>
-          <span>
-            {count(active.builds, 'bot')}{game ? '' : ' in ' + count(active.games, 'game')}
-          </span>
-        </div>
-      {/if}
-    </div>
-    <details>
-      <summary>Show as a table</summary>
-      <div class="scroll">
-        <table aria-label="Price and strength">
-          <thead>
-            <tr>
-              <th scope="col">Setup</th>
-              <th scope="col">Price per bot</th>
-              <th scope="col">Peer score</th>
-              <th scope="col">Bots</th>
-              {#if !game}<th scope="col">Games</th>{/if}
-              <th scope="col">Frontier</th>
-            </tr>
-          </thead>
-          <tbody>
-            {#each points as p (p.key)}
-              <tr>
-                <td>{p.model} <small class="muted">{p.configuration}</small></td>
-                <td>{dollars(p.cost)}</td>
-                <td>{p.score.toFixed(1)}%</td>
-                <td>{p.builds}</td>
-                {#if !game}<td>{p.games}</td>{/if}
-                <td>{p.best ? 'Yes' : 'No'}</td>
-              </tr>
-            {/each}
-          </tbody>
-        </table>
+          <circle class="hit" cx={x(p.cost)} cy={y(p.score)} r="14" />
+          <circle
+            class="dot"
+            class:best={p.best}
+            cx={x(p.cost)}
+            cy={y(p.score)}
+            r={p.key === activeKey ? 7.5 : 6}
+          />
+        </a>
+      {/each}
+    </svg>
+    {#if active}
+      <div
+        class="tip"
+        aria-hidden="true"
+        style:left={Math.max(8, Math.min(x(active.cost) - 110, width - 228)) + 'px'}
+        style:top={(active.score > 60 ? y(active.score) + 16 : y(active.score) - 80) + 'px'}
+      >
+        <b>{active.model}</b>
+        <span>{active.configuration}</span>
+        <span><b>{dollars(active.cost)}</b> per bot · <b>{active.score.toFixed(1)}%</b></span>
       </div>
-    </details>
-    <p class="explain">
-      {#if game}
-        Many setups have only one to three bots here, so close points could swap places.
-      {:else}
-        Setups with priced bots in at least {minGames} of {games.length} games. They did not all play
-        the same games, so pick one game for a closer comparison.
-      {/if}
-      Time and price limits also differed between setups.
-      <a class="text-link" href="/methodology#cost">How prices are worked out</a>
-    </p>
+    {/if}
   </div>
-</section>
+  <p class="explain">
+    {#if !game}Average of {minGames} or more games.{/if}
+    <a class="text-link" href="/methodology#cost">How prices work</a>
+  </p>
+</div>
 
 <style>
   label {
@@ -252,11 +202,13 @@
     background: #fff;
     font-size: 14px;
   }
+  .head {
+    padding: 14px 20px 10px;
+  }
   .key {
     display: flex;
     flex-wrap: wrap;
     gap: 6px 22px;
-    padding: 16px 20px 8px;
     font-size: 13px;
   }
   .key span {
@@ -333,30 +285,6 @@
     line-height: 1.45;
     pointer-events: none;
   }
-  details {
-    border-top: 1px solid var(--line);
-    padding: 12px 20px;
-    font-size: 13px;
-  }
-  summary {
-    cursor: pointer;
-    color: var(--accent);
-    font-weight: 570;
-  }
-  .scroll {
-    overflow-x: auto;
-    margin-top: 8px;
-  }
-  th,
-  td {
-    padding: 7px 10px;
-    text-align: right;
-    white-space: nowrap;
-  }
-  th:first-child,
-  td:first-child {
-    text-align: left;
-  }
   .explain {
     border-top: 1px solid var(--line);
     padding: 14px 20px;
@@ -366,16 +294,18 @@
     font-size: 13px;
   }
   @media (max-width: 620px) {
-    .section-title {
-      flex-wrap: wrap;
-    }
     .plot {
       margin: 0 4px 12px;
     }
-    .key,
-    details,
+    .head,
     .explain {
       padding-inline: 14px;
+    }
+    .key {
+      gap: 2px 14px;
+    }
+    select {
+      max-width: 170px;
     }
   }
 </style>

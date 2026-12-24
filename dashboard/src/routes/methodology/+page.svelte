@@ -108,18 +108,13 @@
   <section id="cost">
     <h2>Price per bot</h2>
     <p>
-      The price of a bot is every token its model used while building it, at the provider's API list
-      price. Cached input counts at its lower rate and thinking counts as output. Subscriptions and
-      free routes are priced the same way, so this is a comparison, not a bill. A free model takes
-      the price of its paid version. Playing the finished bots uses no model, and local computing
-      time is not included.
+      The tokens a model used to build the bot, at API list price. Cached input counts at its lower
+      rate and thinking counts as output. Free routes and subscriptions are priced the same way.
     </p>
     <p class="following">
-      The <a href="/#cost">price and strength chart</a> covers the round robin of 23 December 2026 and
-      averages the peer scores of the priced bots only, so its scores differ from the leaderboard. Bots
-      without a usage record or an API price are left out, as are invalid builds. A setup is on the Pareto
-      frontier when no other setup is both cheaper and stronger. Prices were read between November and
-      24 December 2026.
+      The <a href="/?view=pareto#leaderboard">Pareto chart</a> covers priced bots from the 23 December
+      2026 round robin, so its scores differ from the table. Setups played different games with different
+      time and price limits, and many have only one to three bots per game.
     </p>
   </section>
   <section id="uncertainty">
