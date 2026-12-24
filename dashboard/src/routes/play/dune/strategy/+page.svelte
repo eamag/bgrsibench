@@ -761,9 +761,9 @@
   .hero {
     padding: clamp(22px, 3vw, 36px);
     background:
-      radial-gradient(#96690c29 1px, transparent 1px) center/16px 16px,
-      linear-gradient(160deg, #fffdf5, #f8f1da);
-    border-color: #ece0bd;
+      radial-gradient(light-dark(#96690c29, #d6a74824) 1px, transparent 1px) center/16px 16px,
+      linear-gradient(160deg, var(--gold-top), var(--gold-end));
+    border-color: var(--gold-edge);
   }
   .hero-top {
     gap: 14px;
@@ -774,7 +774,7 @@
     font-weight: 650;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: #7c5a10;
+    color: var(--gold-ink);
   }
   .hero h1 {
     font-size: clamp(26px, 3.4vw, 40px);
@@ -798,9 +798,9 @@
     margin: 20px 0 0;
   }
   .quick-stats div {
-    border: 1px solid #ece0bd;
+    border: 1px solid var(--gold-edge);
     border-radius: 10px;
-    background: #fffdf5cc;
+    background: light-dark(#fffdf5cc, #2c271dcc);
     padding: 10px 14px;
     min-width: 0;
   }
@@ -837,7 +837,7 @@
     font-weight: 600;
     color: var(--text);
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--surface);
     border-radius: 999px;
     padding: 7px 13px;
     box-shadow: var(--shadow);
@@ -845,7 +845,7 @@
   }
   .toc a:hover {
     color: var(--accent);
-    border-color: #beb0ee;
+    border-color: var(--accent-edge);
   }
   .guide {
     display: grid;
@@ -878,9 +878,9 @@
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: #7c5a10;
-    background: #f6ecd2;
-    border: 1px solid #eadfbc;
+    color: var(--gold-ink);
+    background: light-dark(#f6ecd2, #342b18);
+    border: 1px solid var(--gold-edge);
     border-radius: 6px;
     padding: 3px 9px;
     margin-bottom: 10px;
@@ -904,7 +904,7 @@
     max-width: 78ch;
   }
   .tips li::marker {
-    color: #96690c;
+    color: var(--gold);
   }
   .table-scroll {
     margin-top: 12px;
@@ -913,8 +913,8 @@
   }
   .takeaway {
     margin-top: 16px;
-    border-left: 3px solid #96690c;
-    background: #faf4e2;
+    border-left: 3px solid var(--gold);
+    background: light-dark(#faf4e2, #28231a);
     border-radius: 0 10px 10px 0;
     padding: 12px 16px;
   }
@@ -949,9 +949,9 @@
     margin-top: 16px;
   }
   .leader-card {
-    border: 1px solid #ece0bd;
+    border: 1px solid var(--gold-edge);
     border-radius: var(--radius);
-    background: linear-gradient(170deg, #fffdf5, #faf3dd);
+    background: linear-gradient(170deg, var(--gold-top), var(--gold-end));
     box-shadow: var(--shadow);
     padding: 16px 18px;
     min-width: 0;
@@ -959,14 +959,14 @@
   .leader-card h3 {
     font-size: 16px;
     margin-bottom: 8px;
-    color: #6b4d0b;
+    color: light-dark(#6b4d0b, #e8c67c);
   }
   .leader-card p {
     font-size: 13.5px;
     margin-top: 6px;
   }
   .leader-card .opener {
-    border-top: 1px dashed #e2d3a8;
+    border-top: 1px dashed light-dark(#e2d3a8, #50432a);
     padding-top: 8px;
   }
   .guide-foot {

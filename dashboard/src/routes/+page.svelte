@@ -75,8 +75,8 @@
 
 <style>
   .hero {
-    background: linear-gradient(105deg, #faf9ff, #efebff);
-    border-bottom: 1px solid #e6e1f7;
+    background: linear-gradient(105deg, light-dark(#faf9ff, #1b1928), light-dark(#efebff, #251f40));
+    border-bottom: 1px solid light-dark(#e6e1f7, #322c4d);
   }
   .hero .wrap {
     padding-block: 32px;

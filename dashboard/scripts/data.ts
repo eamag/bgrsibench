@@ -222,6 +222,35 @@ export function projectPairs(csv: string, records: RecordRow[]) {
   return { columns: pairColumns, rows };
 }
 
+// Mean list-price cost per bot and the peer score of those same bots, per setup and game.
+const costRow = z
+  .object({
+    game_id: z.string(),
+    model: archiveLabel,
+    configuration: archiveLabel,
+    builds: z.coerce.number().int().positive(),
+    cost_usd: z.coerce.number().positive(),
+    score_pct: z.coerce.number().min(0).max(100)
+  })
+  .strict();
+
+export function parseCosts(csv: string, records: RecordRow[]) {
+  const setup = (r: { game_id: string; model: string; configuration: string }) =>
+    JSON.stringify([r.game_id, r.model, r.configuration]);
+  const scored = new Set(records.map(setup));
+  const seen = new Set<string>();
+  return z
+    .array(costRow)
+    .min(1)
+    .parse(parse(csv, { columns: true, skip_empty_lines: true }))
+    .map(({ cost_usd, score_pct, ...row }) => {
+      const key = setup(row);
+      assert(scored.has(key) && !seen.has(key), 'Unknown or repeated setup in costs: ' + key);
+      seen.add(key);
+      return { ...row, cost: cost_usd, score: score_pct };
+    });
+}
+
 export async function aggregateCSV(records: RecordRow[]) {
   const { combinedScores } = await import('../src/lib/combined.ts');
   const { models } = combinedScores(records);
@@ -290,6 +319,9 @@ if (import.meta.main) {
   const combined = await aggregateCSV(records);
   save('static/data/combined.csv', combined);
   save('static/data/results.csv', resultsCSV(rows));
+  const costs = read('costs.csv');
+  save('src/lib/generated/costs.json', JSON.stringify(parseCosts(costs, records)));
+  save('static/data/costs.csv', costs);
   const botArchive = loadBotArchive();
   if (botArchive) {
     save('static/data/bot_archive.json', JSON.stringify(botArchive, null, 2) + '\n');

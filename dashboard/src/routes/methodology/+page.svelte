@@ -10,6 +10,7 @@
     ['budget', 'Budget per build'],
     ['games', 'Game ratings'],
     ['rating', 'Combined score'],
+    ['cost', 'Price per bot'],
     ['uncertainty', 'Uncertainty'],
     ['faq', 'Common questions'],
     ['cite', 'Cite']
@@ -102,6 +103,18 @@
       Opponent pools and budgets differ between eras, so a score built on three games is weaker
       evidence than one built on twenty. The leaderboard shows the games behind every score. Equal
       scores share the same place, marked with an equals sign.
+    </p>
+  </section>
+  <section id="cost">
+    <h2>Price per bot</h2>
+    <p>
+      The tokens a model used to build the bot, at API list price. Cached input counts at its lower
+      rate and thinking counts as output. Free routes and subscriptions are priced the same way.
+    </p>
+    <p class="following">
+      The <a href="/?view=pareto#leaderboard">Pareto chart</a> covers priced bots from the 23 December
+      2026 round robin, so its scores differ from the table. Setups played different games with different
+      time and price limits, and many have only one to three bots per game.
     </p>
   </section>
   <section id="uncertainty">

@@ -185,7 +185,7 @@
   }
   nav a[aria-current] {
     background: var(--tint);
-    border-color: #b7a3ff;
+    border-color: light-dark(#b7a3ff, #6a58ac);
     color: var(--accent);
   }
   .columns {
@@ -214,8 +214,8 @@
     text-underline-offset: 3px;
   }
   .handoff {
-    background: #f7f5ff;
-    border-color: #ded6fc;
+    background: light-dark(#f7f5ff, #211e33);
+    border-color: light-dark(#ded6fc, #40386a);
   }
   .handoff h2 {
     font-size: 15px;

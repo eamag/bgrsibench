@@ -174,9 +174,9 @@
   .unavailable {
     padding: clamp(22px, 3vw, 36px);
     background:
-      radial-gradient(#96690c29 1px, transparent 1px) center/16px 16px,
-      linear-gradient(160deg, #fffdf5, #f8f1da);
-    border-color: #ece0bd;
+      radial-gradient(light-dark(#96690c29, #d6a74824) 1px, transparent 1px) center/16px 16px,
+      linear-gradient(160deg, var(--gold-top), var(--gold-end));
+    border-color: var(--gold-edge);
   }
   .unavailable h2 {
     font-size: 21px;
@@ -212,9 +212,9 @@
     display: flex;
     gap: 12px;
     align-items: flex-start;
-    border: 1px solid #ece0bd;
+    border: 1px solid var(--gold-edge);
     border-radius: var(--radius);
-    background: linear-gradient(165deg, #fffdf5, #faf3dd);
+    background: linear-gradient(165deg, var(--gold-top), var(--gold-end));
     box-shadow: var(--shadow);
     padding: 16px;
     min-width: 0;

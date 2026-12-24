@@ -277,7 +277,7 @@
     text-align: left;
     border-radius: 14px;
     padding-left: clamp(14px, 2vw, 24px);
-    border: 1px solid #18183316;
+    border: 1px solid light-dark(#18183316, #ffffff14);
     transition:
       border-color 0.15s,
       box-shadow 0.15s;
@@ -307,17 +307,17 @@
     height: auto;
   }
   .harmonies {
-    background: #e4f4ee;
+    background: light-dark(#e4f4ee, #18332b);
   }
   .backgammon {
-    background: #f0ebff;
+    background: light-dark(#f0ebff, #29223f);
   }
   .dune {
-    background: #fff0d7;
+    background: light-dark(#fff0d7, #3a2c17);
   }
   .games button:hover,
   .choice:hover {
-    border-color: #a192ed;
+    border-color: light-dark(#a192ed, #7564bd);
   }
   .games button[aria-pressed='true'] {
     border-color: var(--purple);
@@ -354,7 +354,7 @@
   }
   .choice[aria-pressed='true'] {
     border-color: var(--purple);
-    background: #f8f7ff;
+    background: light-dark(#f8f7ff, #232035);
   }
   .mark,
   .check {
@@ -370,12 +370,12 @@
     background: var(--light);
   }
   .choice[aria-pressed='true'] .mark {
-    background: white;
+    background: var(--surface);
   }
   .check {
     width: 20px;
     height: 20px;
-    border: 1px solid #c6c7d1;
+    border: 1px solid light-dark(#c6c7d1, #55566a);
     border-radius: 50%;
   }
   .choice[aria-pressed='true'] .check {

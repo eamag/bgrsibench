@@ -532,7 +532,7 @@
     align-items: baseline;
   }
   .failure {
-    border-color: #a32525;
+    border-color: light-dark(#a32525, #e07070);
     display: grid;
     gap: 8px;
     justify-items: start;

@@ -14,6 +14,8 @@
    ============================================================ */
 
 .harmonies-stage {
+  /* The printed game is on paper, so the table stays light in dark mode. */
+  color-scheme: light;
   --paper: #f2e4c2;
   --paper-deep: #e6d1a3;
   --paper-shade: #d9c08c;
