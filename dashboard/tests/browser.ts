@@ -225,7 +225,7 @@ test('the leaderboard toggles between the table and the Pareto chart', async ({ 
   await expect(board.getByRole('link', { name: /^Gemini Helium.*on the frontier$/ })).toBeVisible();
   await board.getByRole('combobox', { name: 'Game' }).selectOption('rs_harmonies');
   await expect(page).toHaveURL(/cost=rs_harmonies/);
-  await expect(board.getByRole('link', { name: /on the frontier$/ })).toHaveCount(1);
+  await expect(board.getByRole('link', { name: /on the frontier$/ })).toHaveCount(2);
   await board.getByRole('button', { name: 'Table' }).click();
   await expect(board.getByRole('table', { name: 'Model leaderboard' })).toBeVisible();
   await expect(page).not.toHaveURL(/view=|cost=/);
