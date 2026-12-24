@@ -536,5 +536,6 @@ describe('Price and strength', () => {
     const own = rows.filter((r) => r.model === 'Gemini Helium');
     expect(helium.score).toBeCloseTo(own.reduce((sum, r) => sum + r.score, 0) / own.length);
     expect(helium.best).toBe(true);
+    expect(all.filter((p) => p.estimated).map((p) => p.model)).toEqual(['Gemini 4 Hydrogen']);
   });
 });

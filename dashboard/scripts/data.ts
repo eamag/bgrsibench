@@ -230,7 +230,8 @@ const costRow = z
     configuration: archiveLabel,
     builds: z.coerce.number().int().positive(),
     cost_usd: z.coerce.number().positive(),
-    score_pct: z.coerce.number().min(0).max(100)
+    score_pct: z.coerce.number().min(0).max(100),
+    estimated: z.enum(['yes', 'no'])
   })
   .strict();
 
@@ -243,11 +244,11 @@ export function parseCosts(csv: string, records: RecordRow[]) {
     .array(costRow)
     .min(1)
     .parse(parse(csv, { columns: true, skip_empty_lines: true }))
-    .map(({ cost_usd, score_pct, ...row }) => {
+    .map(({ cost_usd, score_pct, estimated, ...row }) => {
       const key = setup(row);
       assert(scored.has(key) && !seen.has(key), 'Unknown or repeated setup in costs: ' + key);
       seen.add(key);
-      return { ...row, cost: cost_usd, score: score_pct };
+      return { ...row, cost: cost_usd, score: score_pct, estimated: estimated === 'yes' };
     });
 }
 

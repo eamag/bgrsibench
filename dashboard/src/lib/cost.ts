@@ -7,6 +7,8 @@ export type CostRow = {
   builds: number;
   cost: number;
   score: number;
+  // The builds have no token record, so the price comes from their duration.
+  estimated: boolean;
 };
 export type CostPoint = {
   key: string;
@@ -17,6 +19,7 @@ export type CostPoint = {
   games: number;
   cost: number;
   score: number;
+  estimated: boolean;
   best: boolean;
 };
 
@@ -51,7 +54,8 @@ export function costPoints(rows: readonly CostRow[], game: string | null): CostP
       builds: group.reduce((sum, r) => sum + r.builds, 0),
       games: group.length,
       cost: mean(group.map((r) => r.cost)),
-      score: mean(group.map((r) => r.score))
+      score: mean(group.map((r) => r.score)),
+      estimated: group.some((r) => r.estimated)
     }));
   const best = new Set(frontier(points).map((p) => p.key));
   return points

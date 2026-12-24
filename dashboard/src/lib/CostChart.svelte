@@ -33,11 +33,12 @@
   // Tell setups of one model apart by effort, or by tool when the effort is the same.
   function title(point: CostPoint) {
     const twins = points.filter((p) => p !== point && p.model === point.model);
-    if (!twins.length) return point.model;
+    const name = point.model.replace(/ \(.+\)$/, '');
+    if (!twins.length) return name;
     const parts = point.configuration.split(' · ');
     const effort = parts.at(-1);
     const shared = twins.some((p) => p.configuration.split(' · ').at(-1) === effort);
-    return point.model + ' (' + (shared ? parts[0] : effort) + ')';
+    return name + ' (' + (shared ? parts[0] : effort) + ')';
   }
 
   // Name frontier setups first, then others where a name still fits. Labels keep clear of the
@@ -108,6 +109,14 @@
           <circle class="dot" cx="6" cy="6" r="5" />
         </svg>Other
       </span>
+      {#if points.some((p) => p.estimated)}
+        <span>
+          <svg width="12" height="12" aria-hidden="true">
+            <circle class="dot estimated" cx="6" cy="6" r="4.5" />
+          </svg>
+          Estimated price
+        </span>
+      {/if}
     </div>
     <label>
       <span class="screen-reader">Game</span>
@@ -153,9 +162,9 @@
       {#each points as p (p.key)}
         <a
           href={p.href}
-          aria-label="{p.model}, {p.configuration}: {dollars(p.cost)} per bot, {p.score.toFixed(
-            1
-          )}% peer score{p.best ? ', on the frontier' : ''}"
+          aria-label="{p.model}, {p.configuration}: {p.estimated ? 'about ' : ''}{dollars(
+            p.cost
+          )} per bot, {p.score.toFixed(1)}% peer score{p.best ? ', on the frontier' : ''}"
           onpointerenter={() => (activeKey = p.key)}
           onfocus={() => (activeKey = p.key)}
           onblur={() => (activeKey = null)}
@@ -164,6 +173,7 @@
           <circle
             class="dot"
             class:best={p.best}
+            class:estimated={p.estimated}
             cx={x(p.cost)}
             cy={y(p.score)}
             r={p.key === activeKey ? 7.5 : 6}
@@ -180,7 +190,10 @@
       >
         <b>{active.model}</b>
         <span>{active.configuration}</span>
-        <span><b>{dollars(active.cost)}</b> per bot · <b>{active.score.toFixed(1)}%</b></span>
+        <span>
+          <b>{active.estimated ? 'about ' : ''}{dollars(active.cost)}</b> per bot ·
+          <b>{active.score.toFixed(1)}%</b>
+        </span>
       </div>
     {/if}
   </div>
@@ -264,6 +277,15 @@
   .dot.best {
     fill: var(--purple);
     fill-opacity: 1;
+  }
+  .dot.estimated {
+    fill: var(--surface);
+    fill-opacity: 1;
+    stroke: var(--subtle);
+    stroke-width: 2;
+  }
+  .dot.estimated.best {
+    stroke: var(--purple);
   }
   a:focus-visible .dot {
     stroke: var(--ink);

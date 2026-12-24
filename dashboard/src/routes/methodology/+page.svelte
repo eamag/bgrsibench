@@ -110,6 +110,12 @@
     <p>
       The tokens a model used to build the bot, at API list price. Cached input counts at its lower
       rate and thinking counts as output. Free routes and subscriptions are priced the same way.
+      Gemma ran locally, so its tokens are priced at a hosted rate.
+    </p>
+    <p class="following">
+      Gemini 4 Hydrogen's builds recorded no tokens. Its price is estimated from build time and the
+      median spend per minute of other Antigravity builds: about $1.23 a bot, or $0.42 to $1.96 at
+      the lowest and highest rates we measured.
     </p>
     <p class="following">
       The <a href="/?view=pareto#leaderboard">Pareto chart</a> covers priced bots from the 23 December
