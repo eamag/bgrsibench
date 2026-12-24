@@ -1,0 +1,56 @@
+game_id,model,configuration,builds,cost_usd,score_pct
+amazons8,Hy4 Flash,OpenCode · High,1,0.011831,5.13
+amazons8,Muse Ember 1.1,Muse · Max,3,0.030254,63.23
+amazons8,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,5,0.151084,35.618
+amazons8,GLM 5.3 Flash,Mistral Vibe · Max,5,0.215052,28.858
+amazons8,Claude Sonnet 5.5,Claude Code · High,3,0.3545,85.38
+amazons8,Mistral Large 4,Mistral Vibe · High,6,0.40856,38.6833
+amazons8,GLM 5.3,Mistral Vibe · Max,6,1.151683,71.2017
+amazons8,Gemini Helium,Antigravity · XHigh,1,5.616324,96.88
+backgammon,Muse Ember 1.1,Muse · Max,3,0.025023,47.22
+backgammon,Claude Sonnet 5.5,Claude Code · High,3,0.274767,51.8867
+backgammon,Mistral 5 Flash,Mistral Vibe · Max,1,0.347721,44.12
+backgammon,Gemini Helium,Antigravity · XHigh,1,5.926625,84.71
+os_cantstop,Hy4 Flash,OpenCode · High,1,0.048015,47.92
+os_cantstop,GPT-6.1 Terra,Codex · High,1,0.065834,47.5
+os_cantstop,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,1,0.074399,59.58
+os_cantstop,Gemini 3.8 Flash,Antigravity · High,1,0.427754,57.92
+os_cantstop,Gemini Helium,Antigravity · XHigh,1,7.120891,69.58
+clobber88,Hy4 Flash,OpenCode · High,5,0.033435,53.56
+clobber88,Muse Ember 1.1,Muse · Max,3,0.039815,81.28
+clobber88,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,3,0.073849,36.9567
+clobber88,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,2,0.07498,39.63
+clobber88,GPT-6.1 Terra,Codex · High,3,0.117551,72.1033
+clobber88,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,6,0.170096,51.1317
+clobber88,Nemotron 3.5 Super VL,OpenCode · XHigh,1,0.191354,24.65
+clobber88,GLM 5.3 Flash,Mistral Vibe · Max,6,0.230355,18.185
+clobber88,Mistral Large 4,Mistral Vibe · High,6,0.386919,58.4333
+clobber88,Gemini 3.8 Flash,Antigravity · High,3,0.470443,57.73
+clobber88,Claude Sonnet 5.5,Claude Code · High,6,0.497546,52.3917
+clobber88,GLM 5.3,Mistral Vibe · Max,4,0.944883,36.25
+clobber88,Gemini Helium,Antigravity · XHigh,1,2.996924,99.48
+rs_dune_native,Muse Ember 1.1,Muse · Max,1,0.047866,52.81
+rs_dune_native,Mistral 5 Flash,Mistral Vibe · Max,3,0.486682,17.2933
+rs_dune_native,Gemini Helium,Antigravity · XHigh,1,7.81079,96.25
+ewn,Muse Ember 1.1,Muse · Max,3,0.028688,60.8767
+ewn,Hy4 Flash,OpenCode · High,3,0.041419,56.11
+ewn,GPT-6.1 Terra,Codex · High,3,0.078744,58.4733
+ewn,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,1,0.083091,63.25
+ewn,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,1,0.106479,30.5
+ewn,Nemotron 3.5 Super VL,OpenCode · XHigh,1,0.176554,45.25
+ewn,Gemini 3.8 Flash,Antigravity · High,1,0.437833,50.0
+ewn,Claude Sonnet 5.5,Claude Code · High,6,0.450653,58.2783
+rs_harmonies,Muse Ember 1.1,Muse · Max,3,0.028183,84.2233
+rs_harmonies,Hy4 Flash,OpenCode · High,9,0.058792,36.3856
+rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,3,0.088834,44.8033
+rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,3,0.158519,62.9133
+rs_harmonies,GPT-6.1 Terra,Codex · High,1,0.233208,43.19
+rs_harmonies,Mistral 5 Flash,Mistral Vibe · Max,1,0.25847,38.46
+rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,3,0.403934,60.9167
+rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,1,0.419505,72.6
+rs_harmonies,Claude Sonnet 5.5,Claude Code · High,17,0.806379,58.4082
+rs_harmonies,Gemini 3.8 Flash,Antigravity · High,9,0.960544,39.72
+rs_harmonies,Gemini Helium,Antigravity · XHigh,1,6.656176,67.95
+havannah6,Muse Ember 1.1,Muse · Max,3,0.042951,34.65
+havannah6,Claude Sonnet 5.5,Claude Code · High,3,0.2348,72.15
+havannah6,Gemini Helium,Antigravity · XHigh,1,4.829032,99.82

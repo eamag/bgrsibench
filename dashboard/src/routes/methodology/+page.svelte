@@ -10,6 +10,7 @@
     ['budget', 'Budget per build'],
     ['games', 'Game ratings'],
     ['rating', 'Combined score'],
+    ['cost', 'Price per bot'],
     ['uncertainty', 'Uncertainty'],
     ['faq', 'Common questions'],
     ['cite', 'Cite']
@@ -102,6 +103,23 @@
       Opponent pools and budgets differ between eras, so a score built on three games is weaker
       evidence than one built on twenty. The leaderboard shows the games behind every score. Equal
       scores share the same place, marked with an equals sign.
+    </p>
+  </section>
+  <section id="cost">
+    <h2>Price per bot</h2>
+    <p>
+      The price of a bot is every token its model used while building it, at the provider's API list
+      price. Cached input counts at its lower rate and thinking counts as output. Subscriptions and
+      free routes are priced the same way, so this is a comparison, not a bill. A free model takes
+      the price of its paid version. Playing the finished bots uses no model, and local computing
+      time is not included.
+    </p>
+    <p class="following">
+      The <a href="/#cost">price and strength chart</a> covers the round robin of 23 December 2026 and
+      averages the peer scores of the priced bots only, so its scores differ from the leaderboard. Bots
+      without a usage record or an API price are left out, as are invalid builds. A setup is on the Pareto
+      frontier when no other setup is both cheaper and stronger. Prices were read between November and
+      24 December 2026.
     </p>
   </section>
   <section id="uncertainty">

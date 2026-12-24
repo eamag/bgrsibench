@@ -19,6 +19,7 @@
       }))
     }
   ];
+  import CostChart from '#lib/CostChart.svelte';
   import Leaderboard from '#lib/Leaderboard.svelte';
   import PlayArt from '#lib/PlayArt.svelte';
 </script>
@@ -48,6 +49,7 @@
 </div>
 <div class="wrap content">
   <Leaderboard />
+  <CostChart />
   <section class="overview-grid" aria-label="About BoardGameRSIBench">
     <div class="panel info">
       <h2>Core features</h2>

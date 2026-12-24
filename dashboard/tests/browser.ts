@@ -212,8 +212,20 @@ test('old view links open the model table', async ({ page }) => {
   for (const query of ['?view=chart', '?view=compare', '?group=setup']) {
     await open(page, '/' + query);
     await expect(page.getByRole('table', { name: 'Model leaderboard' })).toBeVisible();
-    await expect(page.locator('main table')).toHaveCount(1);
+    await expect(page.locator('#leaderboard table')).toHaveCount(1);
   }
+});
+
+test('the price chart switches games and offers its numbers as a table', async ({ page }) => {
+  await open(page, '/');
+  const chart = page.locator('#cost');
+  await expect(chart.getByRole('link', { name: /^Gemini Helium.*on the frontier$/ })).toBeVisible();
+  await chart.getByRole('combobox', { name: 'Game' }).selectOption('rs_harmonies');
+  await expect(page).toHaveURL(/cost=rs_harmonies/);
+  await expect(chart.getByRole('link', { name: /on the frontier$/ })).toHaveCount(1);
+  await chart.getByText('Show as a table').click();
+  const table = chart.getByRole('table', { name: 'Price and strength' });
+  await expect(table.locator('tbody tr')).toHaveCount(await chart.locator('svg a').count());
 });
 
 test('one combined leaderboard lists every tested model without summary metadata', async ({

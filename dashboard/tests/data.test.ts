@@ -4,6 +4,7 @@ import { parse } from 'csv-parse/sync';
 import {
   resultsCSV,
   loadCohorts,
+  parseCosts,
   parseBotArchive,
   parsePending,
   parseCohorts,
@@ -13,6 +14,7 @@ import {
 import { cohortName, records, resultLabel } from '../src/lib/data.ts';
 import { bggLinks, bggVariants, variantFor } from '../src/lib/bgg.ts';
 import { cohortOrder, cohortPreference, combinedScores } from '../src/lib/combined.ts';
+import { costPoints, frontier, minGames } from '../src/lib/cost.ts';
 import { cohortDate, latestPeerCohort, latestPeerDate, practiceFor } from '../src/lib/scores.ts';
 import { cohortLabels } from '../src/lib/generated/cohorts.ts';
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
@@ -506,5 +508,33 @@ describe('BoardGameGeek links', () => {
     for (const game of challenges) {
       if (game.id && bggLinks[game.id]) expect(bggLinks[game.id]).toBe(game.bgg);
     }
+  });
+});
+
+describe('Price and strength', () => {
+  const csv = read('../data/costs.csv');
+  const rows = parseCosts(csv, records);
+
+  test('costs reject private columns, repeated setups and setups without a score', () => {
+    const lines = csv.trim().split('\n');
+    expect(() => parseCosts(csv.replace('builds', 'path'), records)).toThrow();
+    expect(() => parseCosts([...lines, lines[1]].join('\n'), records)).toThrow();
+    expect(() => parseCosts(csv.replace(rows[0].model, 'Unknown'), records)).toThrow();
+  });
+
+  test('the frontier keeps only setups that nothing cheaper matches', () => {
+    const point = (cost: number, score: number) => ({ cost, score });
+    const points = [point(3, 50), point(1, 40), point(2, 40), point(1, 30), point(4, 45)];
+    expect(frontier(points)).toEqual([point(1, 40), point(3, 50)]);
+  });
+
+  test('games count equally and thin averages stay out of the overview', () => {
+    const all = costPoints(rows, null);
+    expect(all.length).toBeGreaterThan(3);
+    expect(all.every((p) => p.games >= minGames)).toBe(true);
+    const helium = all.find((p) => p.model === 'Gemini Helium')!;
+    const own = rows.filter((r) => r.model === 'Gemini Helium');
+    expect(helium.score).toBeCloseTo(own.reduce((sum, r) => sum + r.score, 0) / own.length);
+    expect(helium.best).toBe(true);
   });
 });
