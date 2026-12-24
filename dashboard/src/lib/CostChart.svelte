@@ -98,8 +98,16 @@
 <div class="panel">
   <div class="between head">
     <div class="key">
-      <span><i class="best"></i>Pareto frontier</span>
-      <span><i></i>Other</span>
+      <span>
+        <svg width="12" height="12" aria-hidden="true">
+          <circle class="dot best" cx="6" cy="6" r="5" />
+        </svg>Pareto frontier
+      </span>
+      <span>
+        <svg width="12" height="12" aria-hidden="true">
+          <circle class="dot" cx="6" cy="6" r="5" />
+        </svg>Other
+      </span>
     </div>
     <label>
       <span class="screen-reader">Game</span>
@@ -216,16 +224,6 @@
     align-items: center;
     gap: 8px;
   }
-  .key i {
-    flex: none;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: #8f92a3;
-  }
-  .key i.best {
-    background: var(--purple);
-  }
   .plot {
     position: relative;
     margin: 0 12px 12px;
@@ -234,8 +232,11 @@
     display: block;
     max-width: 100%;
   }
+  /* Browser dark mode extensions lighten every SVG stroke and fill, so nothing here is drawn in
+     the background color. */
   .grid {
-    stroke: var(--row);
+    stroke: #808080;
+    stroke-opacity: 0.18;
   }
   .tick {
     fill: var(--subtle);
@@ -250,9 +251,6 @@
     fill: var(--subtle);
     font-size: 12.5px;
     text-anchor: middle;
-    paint-order: stroke;
-    stroke: #fff;
-    stroke-width: 4px;
   }
   .name.best {
     fill: var(--ink);
@@ -262,15 +260,16 @@
     fill: transparent;
   }
   .dot {
-    fill: #8f92a3;
-    stroke: #fff;
-    stroke-width: 2;
+    fill: var(--subtle);
+    fill-opacity: 0.75;
   }
   .dot.best {
     fill: var(--purple);
+    fill-opacity: 1;
   }
   a:focus-visible .dot {
     stroke: var(--ink);
+    stroke-width: 2;
   }
   .tip {
     position: absolute;
