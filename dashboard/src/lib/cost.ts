@@ -20,8 +20,8 @@ export type CostPoint = {
   best: boolean;
 };
 
-// Averages over one or two games say little about a setup.
-export const minGames = 3;
+// The leaderboard ranks models from two games up, so the chart does too.
+export const minGames = 2;
 
 const mean = (values: number[]) => values.reduce((sum, v) => sum + v, 0) / values.length;
 
