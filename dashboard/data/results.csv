@@ -365,6 +365,16 @@ Dune: Imperium (Rust),rs_dune_native,Mistral 5 Flash,Mistral Vibe · Max,dune_bu
 Dune: Imperium (Rust),rs_dune_native,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Submitted-seat VP points,96.25,92.1875,99.375,Joint deals,154.0,160,1,0
 Dune: Imperium (Rust),rs_dune_native,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Submitted-seat VP points,52.8125,41.5625,63.4375,Joint deals,84.5,160,1,0
 Dune: Imperium (Rust),rs_dune_native,Mistral 5 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Submitted-seat VP points,17.2917,10.0,24.58854,Joint deals,41.5,240,3,0
+EinStein würfelt nicht,ewn,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,full_rr_20261223,Peer scores,Match points,63.25,56.5,70.25,Joint deals,506.0,800,1,0
+EinStein würfelt nicht,ewn,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,60.8796,45.27431,73.70486,Joint deals,1315.0,2160,3,0
+EinStein würfelt nicht,ewn,GPT-6.1 Terra,Codex · High,full_rr_20261223,Peer scores,Match points,58.4722,53.14699,64.12153,Joint deals,1263.0,2160,3,0
+EinStein würfelt nicht,ewn,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,58.2778,50.80556,66.22431,Joint deals,2098.0,3600,6,0
+EinStein würfelt nicht,ewn,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,56.1111,47.45255,65.0,Joint deals,1212.0,2160,3,0
+EinStein würfelt nicht,ewn,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,50.0,41.875,58.75,Joint deals,400.0,800,1,0
+EinStein würfelt nicht,ewn,Nemotron 3.5 Super VL,OpenCode · XHigh,full_rr_20261223,Peer scores,Match points,45.25,37.25,53.625,Joint deals,362.0,800,1,0
+EinStein würfelt nicht,ewn,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,full_rr_20261223,Peer scores,Match points,30.5,21.75,39.5,Joint deals,244.0,800,1,0
+EinStein würfelt nicht,ewn,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,full_rr_20261223,Peer scores,Match points,2.5,1.75,3.25,Joint deals,20.0,800,1,780
+EinStein würfelt nicht,ewn,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,full_rr_20261223,Peer scores,Match points,2.5,1.75,3.25,Joint deals,20.0,800,1,780
 Harmonies,rs_harmonies,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,84.2222,75.88264,90.6125,Joint deals,1516.0,1800,3,0
 Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,full_rr_20261223,Peer scores,Match points,72.5962,64.42308,79.88982,Joint deals,453.0,624,1,0
 Harmonies,rs_harmonies,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,67.9487,60.09615,75.0,Joint deals,424.0,624,1,178
@@ -389,13 +399,13 @@ Harmonies,rs_harmonies,GPT-6.1 Terra,Codex · High,mistral5_harmonies_20261223,P
 Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,mistral5_harmonies_20261223,Peer scores,Match points,54.1667,33.33333,73.61806,Joint deals,195.0,360,9,0
 Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High,mistral5_harmonies_20261223,Peer scores,Match points,43.6111,29.85764,57.77778,Joint deals,157.0,360,9,0
 Harmonies,rs_harmonies,Mistral 5 Flash,Mistral Vibe · Max,mistral5_harmonies_20261223,Peer scores,Match points,35.125,28.02438,42.37625,Joint deals,702.5,2000,1,0
-Havannah 6,havannah6,Gemini Helium,Antigravity · XHigh,helium_20261221,Peer scores,Match points,87.8125,80.78125,94.375,Joint deals,562.0,640,1,75
-Havannah 6,havannah6,GLM 5.3,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,32.5,17.5,47.5,Joint deals,13.0,40,1,3
-Havannah 6,havannah6,Claude Sonnet 5.5,Claude Code · High,helium_20261221,Peer scores,Match points,25.8333,0.0,57.5,Joint deals,31.0,120,3,9
-Havannah 6,havannah6,Muse Ember 1.1,Muse · Max,helium_20261221,Peer scores,Match points,24.1667,0.0,45.0,Joint deals,29.0,120,3,8
-Havannah 6,havannah6,Gemini 4 Hydrogen,Antigravity · High,helium_20261221,Peer scores,Match points,5.0,0.0,12.5,Joint deals,2.0,40,1,0
-Havannah 6,havannah6,Gemini 3.8 Flash,Antigravity · High,helium_20261221,Peer scores,Match points,1.875,0.0,7.5,Joint deals,3.0,160,4,40
-Havannah 6,havannah6,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0
-Havannah 6,havannah6,GLM 5.3 Flash,Mistral Vibe · Max,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0
-Havannah 6,havannah6,Hy4 Flash,OpenCode · High,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0
-Havannah 6,havannah6,Mistral Large 4,Mistral Vibe · High,helium_20261221,Peer scores,Match points,0.0,0.0,8.76216,Wilson,0.0,40,1,0
+Havannah 6,havannah6,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,99.8214,99.46429,100.0,Joint deals,559.0,560,1,0
+Havannah 6,havannah6,Gemini 4 Hydrogen,Antigravity · High,full_rr_20261223,Peer scores,Match points,81.9643,77.67411,86.25,Joint deals,459.0,560,1,0
+Havannah 6,havannah6,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,72.1528,66.59549,77.43056,Joint deals,1039.0,1440,3,0
+Havannah 6,havannah6,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,70.9615,64.23077,76.34615,Joint deals,738.0,1040,2,6
+Havannah 6,havannah6,GLM 5.3 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,42.1429,34.45982,48.39286,Joint deals,236.0,560,1,0
+Havannah 6,havannah6,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,34.6528,25.0,45.97396,Joint deals,499.0,1440,3,0
+Havannah 6,havannah6,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,26.25,18.57143,34.29018,Joint deals,147.0,560,1,0
+Havannah 6,havannah6,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,21.7857,17.85268,26.60714,Joint deals,122.0,560,1,0
+Havannah 6,havannah6,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,21.4286,16.25,27.32143,Joint deals,120.0,560,1,0
+Havannah 6,havannah6,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,0.1786,0.0,0.53571,Joint deals,1.0,560,1,0

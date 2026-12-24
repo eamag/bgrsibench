@@ -1,18 +1,1 @@
-[
-  {
-    "id": "ewn",
-    "game": "EinStein würfelt nicht",
-    "model": "Gemma 4 12B (LiteRT-LM)",
-    "cohort": "gemma12b_1h_20261223",
-    "builds": 1,
-    "status": "Archived · awaiting peer evaluation"
-  },
-  {
-    "id": "ewn",
-    "game": "EinStein würfelt nicht",
-    "model": "Gemma 4 12B (LiteRT-LM)",
-    "cohort": "gemma12b_think_20261223",
-    "builds": 1,
-    "status": "Archived · awaiting peer evaluation"
-  }
-]
+[]

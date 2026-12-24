@@ -284,7 +284,6 @@ describe('Cohort registry', () => {
       pente_four_systems_20261121: 'Pentegrammai 4-model run · 21 Nov 2026',
       muse_20261217: 'Muse Ember and peers · 17 Dec 2026',
       archive_peer_league_20261218: 'Breakthrough follow-up · 18 Dec 2026',
-      helium_20261221: 'Gemini Helium vs all available bots',
       dune_build_20261222: 'Dune · Helium, Mistral 5 Flash and Muse Ember · 22 Dec 2026',
       mistral5_harmonies_20261223: 'Harmonies · Mistral 5 Flash vs every build · 23 Dec 2026'
     });
