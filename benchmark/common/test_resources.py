@@ -116,7 +116,7 @@ class ResolveCapsTests(unittest.TestCase):
         max_cores, mem_cap_gb, source = resolve_caps(
             str(self.base / "runs"), 1, None, None
         )
-        self.assertEqual((max_cores, mem_cap_gb), (6.0, 8.0))
+        self.assertEqual((max_cores, mem_cap_gb), (6.0, 16.0))
         self.assertIn("resource_caps.toml", source)
 
 

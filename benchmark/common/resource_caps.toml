@@ -5,7 +5,8 @@
 
 [defaults]
 max_cores = 6
-mem_cap_gb = 8
+# GiB. Raised from 8 on 2026-12-23: leaves 8 of 24 GiB for macOS and apps, so run one build at a time.
+mem_cap_gb = 16
 
 # High-concurrency small-budget iterations (2-3 runs in parallel on one workstation).
 [[rule]]
