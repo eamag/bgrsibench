@@ -17,6 +17,8 @@ uv pip install -r requirements.txt
 
 Harmonies, Dune and Duel for Middle-earth also compile the Rust bindings with `sh rust_games/build.sh`. Runs executed through `devrun.run_dev` enforce the sandbox, live resource caps and wall-clock stop, and write `dev.log` and `run.json` automatically.
 
+Each game has a page at `/games/<id>`, with the same content for agents at `/games/<id>.md`. [guides.ts](scripts/guides.ts) writes the steps to adapt, test and submit a bot. After adding a game, run `bun run build` and then `bun scripts/og-games.ts` to draw its link preview.
+
 To release a challenge brief, register the game in [games.toml](../submissions/games.toml). Move clocks and build limits come from [config.toml](../benchmark/config.toml) and [resource_caps.toml](../benchmark/common/resource_caps.toml).
 
 ## Results and play

@@ -19,6 +19,7 @@ macro_rules! each_rust_game {
             "harmonies" => HarmoniesState: harmonies::Harmonies => harmonies_state_class,
             "lotr_duel" => LotrDuelState: lotr_duel::LotrDuel,
             "dune_native" => DuneNativeState: dune_native::DuneNative,
+            "poker" => PokerState: poker::Poker,
         }
     };
 }

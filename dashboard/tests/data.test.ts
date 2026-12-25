@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { parse } from 'csv-parse/sync';
 import {
   resultsCSV,
@@ -15,7 +15,14 @@ import { cohortName, records, resultLabel } from '../src/lib/data.ts';
 import { bggLinks, bggVariants, variantFor } from '../src/lib/bgg.ts';
 import { cohortOrder, cohortPreference, combinedScores } from '../src/lib/combined.ts';
 import { costPoints, frontier, minGames } from '../src/lib/cost.ts';
-import { cohortDate, latestPeerCohort, latestPeerDate, practiceFor } from '../src/lib/scores.ts';
+import {
+  catalog,
+  cohortDate,
+  currentGames,
+  latestPeerCohort,
+  latestPeerDate,
+  practiceFor
+} from '../src/lib/scores.ts';
 import { cohortLabels } from '../src/lib/generated/cohorts.ts';
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
@@ -455,8 +462,10 @@ describe('Agent briefs', () => {
       if (manifest[key].engine === 'rust') {
         expect(brief).toContain('benchmark/rust_games/');
         expect(brief).toContain('RULES.md');
-      } else {
+      } else if (existsSync(new URL(`../../benchmark/rules/${key}.md`, import.meta.url))) {
         expect(brief).toContain(`benchmark/rules/${key}.md`);
+      } else {
+        expect(brief).not.toContain('benchmark/rules/');
       }
       // Old Hugging Face packaging steps must be gone
       expect(brief).not.toContain('hf upload');
@@ -468,6 +477,48 @@ describe('Agent briefs', () => {
       expect(brief).not.toMatch(/hf_dataset|huggingface\.co|\/Users\/|seed_key|submission_path/);
     });
   }
+});
+
+describe('Game pages', () => {
+  const guides = JSON.parse(read('../src/lib/generated/guides.json')) as Record<string, string>;
+
+  test('every current game has a page, a preview image and instructions', () => {
+    expect(currentGames.map((g) => g.id)).toEqual(expect.arrayContaining(['chess', 'poker']));
+    for (const game of currentGames) {
+      expect(catalog.filter((g) => g.id === game.id)).toHaveLength(1);
+      expect(existsSync(new URL(`../static/og/${game.id}.jpg`, import.meta.url)), game.id).toBe(
+        true
+      );
+      const guide = guides[game.id];
+      expect(guide).toContain('https://github.com/eamag/bgrsibench');
+      expect(guide).toContain(`${game.moveMs} ms per move`);
+      expect(guide).toContain('harness.play --game ' + game.key);
+      expect(guide).not.toMatch(/huggingface\.co|\/Users\/|seed_key|undefined/);
+      if (game.rules)
+        expect(existsSync(new URL('../../' + game.rules, import.meta.url))).toBe(true);
+    }
+  });
+
+  test('submission steps appear only where the arena supports the game', () => {
+    for (const game of currentGames) {
+      const guide = guides[game.id];
+      if (game.open) {
+        for (const step of ['new', 'check', 'spar', 'package'])
+          expect(guide).toContain('.venv/bin/python -m arena ' + step);
+        expect(guide).toContain('only when the user asks');
+      } else {
+        expect(guide).not.toContain('-m arena');
+        expect(guide).toContain('does not accept outside bots yet');
+      }
+    }
+  });
+
+  test('standings from the 5×5 board stay off the current Breakthrough page', () => {
+    expect(catalog.find((g) => g.id === 'breakthrough')!.canonical.field).toEqual([]);
+    expect(catalog.find((g) => g.id === 'breakthrough5')!.canonical.field.length).toBeGreaterThan(
+      0
+    );
+  });
 });
 
 describe('BoardGameGeek links', () => {
@@ -495,7 +546,7 @@ describe('BoardGameGeek links', () => {
     }
     for (const [id, url] of Object.entries(bggLinks)) {
       expect(url).toMatch(pattern);
-      expect(ids).toContain(id);
+      expect([...ids, ...challenges.map((g) => g.id)]).toContain(id);
     }
     for (const variant of Object.values(bggVariants)) {
       expect(variant.url).toMatch(pattern);

@@ -12,3 +12,4 @@ serde_json = "1.0"
 harmonies = { path = "../harmonies" }
 lotr_duel = { path = "../lotr_duel" }
 dune_native = { path = "../dune_native" }
+poker = { path = "../poker" }

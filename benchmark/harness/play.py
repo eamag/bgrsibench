@@ -41,6 +41,12 @@ def parse_args():
         default=0,
         help="Number of parallel workers (0 = use config)",
     )
+    parser.add_argument(
+        "--move-time",
+        type=float,
+        default=None,
+        help="Override move_time_s limit in seconds (default: config.toml)",
+    )
     return parser.parse_args()
 
 
@@ -48,6 +54,10 @@ def main():
     args = parse_args()
     cfg = load_config()
     limits = get_game_limits(args.game, cfg)
+    if args.move_time is not None:
+        if args.move_time <= 0:
+            raise SystemExit("--move-time must be positive")
+        limits["move_time_s"] = float(args.move_time)
     harness_cfg = get_harness_config(cfg)
     workers = args.workers if args.workers > 0 else harness_cfg.get("workers", 6)
 

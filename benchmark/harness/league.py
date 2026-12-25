@@ -865,6 +865,7 @@ def run_league(
     report_prefix: str = "league",
     focus_agent: str | None = None,
     submission_dirs: list[Path | str] | None = None,
+    move_time_s: float | None = None,
 ) -> dict[str, Any]:
     """Execute round-robin league and produce JSON and Markdown outputs.
 
@@ -876,6 +877,10 @@ def run_league(
 
     cfg = load_config()
     limits = dict(get_game_limits(game_name, cfg))
+    if move_time_s is not None:
+        if move_time_s <= 0:
+            raise ValueError("--move-time must be positive")
+        limits["move_time_s"] = float(move_time_s)
     limits["reuse_bots"] = bool(reuse_bots)
     engine = engine_of(game_name)
     seat_view = bool(get_adapter(game_name).seat_view_supported)
@@ -1833,6 +1838,12 @@ def main(report_prefix="league"):
     parser.add_argument(
         "--focus-agent", help="Score this agent against every other agent only"
     )
+    parser.add_argument(
+        "--move-time",
+        type=float,
+        default=None,
+        help="Override move_time_s limit in seconds (default: config.toml)",
+    )
     args = parser.parse_args()
 
     try:
@@ -1856,6 +1867,7 @@ def main(report_prefix="league"):
             extra_bot_dirs=args.extra_bots,
             reuse_leagues=args.reuse_league,
             submission_dirs=args.submission,
+            move_time_s=args.move_time,
         )
     except ProvenanceConflict as exc:
         raise SystemExit(f"Scoring did not start: {exc}")

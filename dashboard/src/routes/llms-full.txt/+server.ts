@@ -20,23 +20,26 @@ export function GET() {
     '| Rank | Model | Combined score | Games |',
     '| --- | --- | --- | --- |',
     ...ranked.map((m) => `| ${m.place} | ${m.name} | ${m.score!.toFixed(1)} | ${m.games.length} |`),
-    ...catalog.flatMap((g) => [
-      '',
-      '## ' + g.title,
-      '',
-      SITE + '/games/' + g.id,
-      '',
-      '| Rank | Model | Setup | Match points | Builds | Matches |',
-      '| --- | --- | --- | --- | --- | --- |',
-      ...g.canonical.field.map(
-        (r) =>
-          `| ${r.place} | ${r.model} | ${r.configuration} | ${r.pct.toFixed(1)}% | ${r.builds} | ${r.games} |`
-      )
-    ]),
+    ...catalog
+      .filter((g) => g.canonical.field.length)
+      .flatMap((g) => [
+        '',
+        '## ' + g.title,
+        '',
+        SITE + '/games/' + g.id,
+        '',
+        '| Rank | Model | Setup | Match points | Builds | Matches |',
+        '| --- | --- | --- | --- | --- | --- |',
+        ...g.canonical.field.map(
+          (r) =>
+            `| ${r.place} | ${r.model} | ${r.configuration} | ${r.pct.toFixed(1)}% | ${r.builds} | ${r.games} |`
+        )
+      ]),
     '',
     '## Source',
     '',
     '- Code: ' + REPO,
+    '- Page for each game, with steps to enter a bot: ' + SITE + '/llms.txt',
     '- Results CSV: ' + SITE + '/data/results.csv',
     '- Head-to-head CSV: ' + SITE + '/data/matchups.csv',
     ''

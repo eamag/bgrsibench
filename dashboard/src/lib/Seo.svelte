@@ -6,13 +6,20 @@
     title,
     description,
     path,
+    card,
     jsonLd = []
-  }: { title: string; description: string; path?: string; jsonLd?: object[] } = $props();
+  }: {
+    title: string;
+    description: string;
+    path?: string;
+    card?: { image: string; alt: string };
+    jsonLd?: object[];
+  } = $props();
 
   // `path` names the canonical page when two addresses show the same one.
   const url = $derived(SITE + (path ?? (page.url.pathname.replace(/\/$/, '') || '/')));
-  const image = SITE + '/og.png';
-  const imageAlt = SITE_NAME + ': can AI models build better game bots?';
+  const image = $derived(SITE + (card?.image ?? '/og.png'));
+  const imageAlt = $derived(card?.alt ?? SITE_NAME + ': can AI models build better game bots?');
   // "<" is escaped so no value can close the script element early.
   const ld = $derived(
     jsonLd.length

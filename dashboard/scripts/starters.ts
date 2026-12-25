@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
-import { readFileSync, realpathSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { z } from 'zod';
-
-export const REPO_URL = 'https://github.com/eamag/bgrsibench';
+import { REPO as REPO_URL } from '../src/lib/site.ts';
+import { localGames, localGuide, openGuide, type GameInfo } from './guides.ts';
 
 // Positive list only. A workspace, a new submission or a future game must never
 // be exposed just because it exists next to a released challenge.
@@ -27,14 +27,16 @@ const game = z
     information: z.enum(['perfect', 'imperfect']),
     native_code: z.boolean().default(false),
     id: slug.optional(),
-    play: z.boolean().default(false)
+    play: z.boolean().default(false),
+    setup: z.string().min(1).optional(),
+    adapt: z.string().default('')
   })
   .and(
     z.discriminatedUnion('engine', [
       z.object({ engine: z.literal('openspiel'), game_string: z.string().min(1) }),
       z.object({
         engine: z.literal('rust'),
-        rust_name: z.enum(['harmonies', 'dune_native', 'lotr_duel']),
+        rust_name: z.enum(['harmonies', 'dune_native', 'lotr_duel', 'poker']),
         rust_config: z.string(),
         rules: z.string().min(1)
       })
@@ -44,7 +46,8 @@ const game = z
 const rustRules = {
   harmonies: 'RULES.md',
   dune_native: 'RULES.md',
-  lotr_duel: 'RULES.md'
+  lotr_duel: 'RULES.md',
+  poker: 'RULES.md'
 } as const;
 
 const publicBaseline: Record<string, string> = {
@@ -60,7 +63,9 @@ const publicBaseline: Record<string, string> = {
   havannah: 'mcts_high',
   pentago: 'mcts_high',
   oware: 'mcts_high',
-  ewn: 'mcts_high'
+  ewn: 'mcts_high',
+  chess: 'mcts_high',
+  poker: 'tight_aggressive'
 };
 
 export function buildStarters(save: (path: string, data: string | Uint8Array) => void) {
@@ -87,7 +92,11 @@ export function buildStarters(save: (path: string, data: string | Uint8Array) =>
       Bun.TOML.parse(readFileSync(resolve(root, 'benchmark/common/resource_caps.toml'), 'utf8'))
     );
   const seconds = z.number().positive();
-  const clock = z.object({ init_time_s: seconds, move_time_s: seconds });
+  const clock = z.object({
+    init_time_s: seconds,
+    move_time_s: seconds,
+    games_final: z.number().int().positive()
+  });
   const wallMinutes = Math.round(config.conditions.training.budget_seconds / 60);
   const maxSubmissionMiB = Math.round(
     config.conditions.training.max_submission_bytes / (1024 * 1024)
@@ -95,10 +104,13 @@ export function buildStarters(save: (path: string, data: string | Uint8Array) =>
   const { max_cores: maxCores, mem_cap_gb: memCapGb } = caps.defaults;
   const registry = read('benchmark/rust_games/benchgame/src/registry.rs');
   const challenges = [];
+  const pages: GameInfo[] = [];
+  const guides: Record<string, string> = {};
+  const budget = { wallMinutes, maxCores, memCapGb };
 
   for (const [
     key,
-    { title, id, about, bgg, native_code: nativeCode, play, ...engine }
+    { title, id = key, about, bgg, native_code: nativeCode, play, setup, adapt, ...engine }
   ] of Object.entries(games)) {
     const limit = clock.parse(config.limits[key]);
     const initSeconds = limit.init_time_s;
@@ -117,10 +129,14 @@ export function buildStarters(save: (path: string, data: string | Uint8Array) =>
       'uv pip install -r requirements.txt',
       ...(rust ? ['sh rust_games/build.sh'] : [])
     ].join('\n');
-    const rulesFile = rust ? `benchmark/rust_games/${engine.rules}` : `benchmark/rules/${key}.md`;
+    const rulesFile =
+      engine.engine === 'rust'
+        ? `benchmark/rust_games/${engine.rules}`
+        : `benchmark/rules/${key}.md`;
+    const hasRules = existsSync(resolve(root, rulesFile));
     const rulesHint = rust
       ? `Read \`${rulesFile}\` for the rules and \`rust_games/benchpy/src/\` for the Python binding.`
-      : `Read \`${rulesFile}\` for the rules. The game is OpenSpiel's "${engine.game_string}". obs["state"].raw is a pyspiel.State.`;
+      : `${hasRules ? `Read \`${rulesFile}\` for the rules.` : (setup ?? about)} The game is OpenSpiel's "${engine.game_string}". obs["state"].raw is a pyspiel.State.`;
     const methodHint = nativeCode
       ? 'You may use any algorithm or ML stack (search, heuristics, MCTS, self-play, reinforcement learning, NumPy, PyTorch/MPS) as well as a native Rust extension via PyO3 (keep Cargo.toml, Cargo.lock, and src/**.rs alongside the compiled .so), as long as the final bot runs offline in a single CPU thread.'
       : 'You may use any algorithm or ML stack (search, heuristics, MCTS, self-play, reinforcement learning, NumPy, PyTorch/MPS), as long as the final bot runs offline in a single CPU thread.';
@@ -227,25 +243,24 @@ rebuilds and runs the bot before it appears on the leaderboard.
 Requires Rust with \`rustup target add wasm32-unknown-unknown\`.
 
 \`\`\`sh
-cd benchmark
-python -m arena new --game ${key} --handle YOUR_HANDLE --name mybot
+.venv/bin/python -m arena new --game ${key} --handle YOUR_HANDLE --name mybot
 \`\`\`
 
-Edit \`../submissions/community/YOUR_HANDLE/${key}/mybot/src/lib.rs\` and
+Run these commands from \`benchmark/\`. Edit \`../submissions/community/YOUR_HANDLE/${key}/mybot/src/lib.rs\` and
 \`manifest.toml\`. The \`choose(obs, seed)\` function returns an index into
 \`obs.legal\`.
 
 ### 2. Check and spar
 
 \`\`\`sh
-python -m arena check ../submissions/community/YOUR_HANDLE/${key}/mybot
-python -m arena spar ../submissions/community/YOUR_HANDLE/${key}/mybot random --games 20 --game ${key}
+.venv/bin/python -m arena check ../submissions/community/YOUR_HANDLE/${key}/mybot
+.venv/bin/python -m arena spar ../submissions/community/YOUR_HANDLE/${key}/mybot random --games 20 --game ${key}
 \`\`\`
 
 ### 3. Package
 
 \`\`\`sh
-python -m arena package ../submissions/community/YOUR_HANDLE/${key}/mybot
+.venv/bin/python -m arena package ../submissions/community/YOUR_HANDLE/${key}/mybot
 \`\`\`
 
 ### 4. Open a source-only PR
@@ -257,10 +272,31 @@ Open a pull request adding only
 optional evidence. Maintainers build and run submissions by hand; there is no CI.
 `;
     save('static' + brief, instructions);
+    const info: GameInfo = {
+      key,
+      id,
+      title,
+      about,
+      bgg,
+      setup:
+        setup ??
+        (engine.engine === 'rust'
+          ? `Benchmark Rust engine${engine.rust_config ? `, \`${engine.rust_config}\`` : ', default settings'}.`
+          : `OpenSpiel \`${engine.game_string}\`.`),
+      hidden: engine.information === 'imperfect',
+      moveMs,
+      initSeconds,
+      matches: limit.games_final,
+      ...budget,
+      rules: hasRules ? rulesFile : null,
+      open: true
+    };
+    pages.push(info);
+    guides[id] = openGuide({ ...info, rust, adapt, baseline });
     challenges.push({
       key,
       title,
-      id: id ?? null,
+      id,
       about,
       bgg,
       play,
@@ -279,8 +315,32 @@ optional evidence. Maintainers build and run submissions by hand; there is no CI
       test
     });
   }
+  for (const { key, engine, information, ...g } of localGames) {
+    const limit = clock.parse(config.limits[key]);
+    const rules = `benchmark/rules/${key}.md`;
+    const info: GameInfo = {
+      ...g,
+      key,
+      setup:
+        engine === 'tag'
+          ? 'TabletopGames v4.0 with the benchmark patch, 2 players.'
+          : 'OpenSpiel with the benchmark’s Can’t Stop port, 2 players.',
+      hidden: information === 'imperfect',
+      moveMs: limit.move_time_s * 1000,
+      initSeconds: limit.init_time_s,
+      matches: limit.games_final,
+      ...budget,
+      rules: existsSync(resolve(root, rules)) ? rules : null,
+      open: false
+    };
+    pages.push(info);
+    guides[info.id] = localGuide(info);
+  }
   assert(challenges.length, 'At least one released game is required');
+  assert(new Set(pages.map((g) => g.id)).size === pages.length, 'Two games share a page');
   save('src/lib/generated/challenge.json', JSON.stringify(challenges));
+  save('src/lib/generated/games.json', JSON.stringify(pages));
+  save('src/lib/generated/guides.json', JSON.stringify(guides));
   save(
     'static/llms.txt',
     [
@@ -297,6 +357,11 @@ optional evidence. Maintainers build and run submissions by hand; there is no CI
       'Use the requested game, or default to ' + challenges[0].title + '.',
       'Follow the corresponding plain-text brief on this origin.',
       ...challenges.map((g) => '- [' + g.title + '](' + g.brief + ')'),
+      '',
+      '## Bring your own bot',
+      '',
+      'Each page below has the exact settings, the standings and steps to adapt, test and submit a bot.',
+      ...pages.map((g) => '- [' + g.title + '](/games/' + g.id + '.md)'),
       '',
       '## Results',
       '',

@@ -18,6 +18,7 @@ OPEN_SPIEL_PERFECT = [
     "oware",
     "ewn",
     "backgammon",
+    "chess",
 ]
 
 OPEN_SPIEL_IMPERFECT = ["gin_rummy"]
@@ -57,7 +58,10 @@ except ImportError:
     RUST_GAME_IDS = {"harmonies", "dune", "lotr_duel"}
 
 for _gid in RUST_GAME_IDS:
-    PUBLIC_BASELINES[_gid] = ["random", "greedy", "mcts_low"]
+    if _gid == "poker":
+        PUBLIC_BASELINES[_gid] = ["random", "call_station", "tight_aggressive"]
+    else:
+        PUBLIC_BASELINES[_gid] = ["random", "greedy", "mcts_low"]
     HELDOUT_BASELINES[_gid] = []
 
 
@@ -79,7 +83,8 @@ if stronger_public_baselines_enabled():
         if _gid in PUBLIC_BASELINES:
             PUBLIC_BASELINES[_gid].append("mcts_high")
     for _gid in RUST_GAME_IDS:
-        PUBLIC_BASELINES[_gid].append("mcts_high")
+        if _gid != "poker":
+            PUBLIC_BASELINES[_gid].append("mcts_high")
 
 add_local_modules(__name__, __path__)
 # Held-out opponents: a private checkout that includes this repository may supply them as harness/local_baselines.py
@@ -97,6 +102,11 @@ else:
 def _create_rust_baseline(
     game_name: str, bname: str, player_id: int, seed: int, allow_heldout: bool
 ) -> Any:
+    if game_name == "poker":
+        from harness.baselines.poker import POKER_BASELINES
+
+        if bname in POKER_BASELINES:
+            return POKER_BASELINES[bname](game_name, player_id, seed)
     from harness.baselines.generic import GENERIC_BASELINES
 
     if bname in GENERIC_BASELINES:

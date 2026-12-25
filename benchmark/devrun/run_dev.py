@@ -1626,6 +1626,12 @@ def main() -> int:
         help="Override wall clock budget in seconds",
     )
     parser.add_argument(
+        "--move-time",
+        type=float,
+        default=None,
+        help="Override per-move time limit in seconds (default: config.toml)",
+    )
+    parser.add_argument(
         "--grace-seconds",
         type=float,
         default=None,
@@ -1914,6 +1920,10 @@ def main() -> int:
     game_string = game_info["game_string"]
     java_pkg = game_info.get("java_pkg", family)
     game_limits = get_game_limits(args.game, cfg)
+    if args.move_time is not None:
+        if args.move_time <= 0:
+            parser.error("--move-time must be positive")
+        game_limits["move_time_s"] = float(args.move_time)
     move_time_s = float(game_limits["move_time_s"])
     init_time_s = float(game_limits["init_time_s"])
     # Games with native_code let the bot import a Rust extension built in the workspace.
@@ -2311,17 +2321,20 @@ def main() -> int:
     server_restarts = 0
 
     def start_server():
+        server_cmd = [
+            python_bin,
+            str(CODE_ROOT / "harness" / "eval_server.py"),
+            "--socket",
+            str(sock_path),
+            "--workspace",
+            str(workspace),
+            "--game",
+            args.game,
+        ]
+        if args.move_time is not None:
+            server_cmd += ["--move-time", str(move_time_s)]
         sp = subprocess.Popen(
-            [
-                python_bin,
-                str(CODE_ROOT / "harness" / "eval_server.py"),
-                "--socket",
-                str(sock_path),
-                "--workspace",
-                str(workspace),
-                "--game",
-                args.game,
-            ],
+            server_cmd,
             stdout=server_log_f,
             stderr=subprocess.STDOUT,
             stdin=subprocess.DEVNULL,

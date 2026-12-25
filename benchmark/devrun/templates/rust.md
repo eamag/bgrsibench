@@ -6,7 +6,7 @@ Win = 1, draw = 0.5, loss = 0. Any crash, timeout, illegal move, or failed `__in
 
 ## Game Rules & Engine
 
-- Read-only rules & source: `{{ repo_root }}/rust_games/reference/{{ family }}/` ({% if family == 'dune_native' %}`src/rules.rs`, `src/phases.rs`{% elif family == 'lotr_duel' %}`RULES.md`, `src/rules.rs`{% else %}`RULES.md`, `src/engine/`{% endif %}, `src/bench.rs`).
+- Read-only rules & source: `{{ repo_root }}/rust_games/reference/{{ family }}/` ({% if family == 'dune_native' %}`src/rules.rs`, `src/phases.rs`{% elif family == 'lotr_duel' %}`RULES.md`, `src/rules.rs`, `src/bench.rs`{% elif family == 'poker' %}`RULES.md`, `src/rules.rs`{% else %}`RULES.md`, `src/engine/`, `src/bench.rs`{% endif %}).
 - Python binding: `benchpy.new_game("{{ family }}", seed, "{{ game_string.split('(')[1].rstrip(')') if '(' in game_string else '' }}")` (API: `{{ repo_root }}/rust_games/reference/benchpy/src/lib.rs`).
 
 ## Bot API (`{{ repo_root }}/gameapi/BOT_API.md`)

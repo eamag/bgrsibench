@@ -2,6 +2,8 @@ import { records, gameNames } from './data.ts';
 import { combinedScores, cohortOrder, slug, type Bounds } from './combined.ts';
 import type { PendingRow, RecordRow } from '../../scripts/data.ts';
 import pendingRows from './generated/pending.json';
+import games from './generated/games.json';
+import type { GameInfo } from '../../scripts/guides.ts';
 
 export const pending = pendingRows as PendingRow[];
 
@@ -90,9 +92,13 @@ if (hasEffort) {
   set.add(effort);
 }
 
-// A game can have a verified entrant while the first peer matches are pending.
+// Games in the current catalog. Other ids in the results are retired rulesets.
+export const currentGames = games as GameInfo[];
+
+// A current game keeps its page before its first results.
 const titles = new Map(gameNames(peer));
 for (const p of pending) if (!titles.has(p.id)) titles.set(p.id, p.game);
+for (const g of currentGames) if (!titles.has(g.id)) titles.set(g.id, g.title);
 export const catalog = [...titles]
   .sort((a, b) => a[1].localeCompare(b[1], 'en'))
   .map(([id, title]) => {

@@ -354,8 +354,8 @@ class RunShTests(unittest.TestCase):
         for flag, value in (
             ("--cap-drop", "ALL"),
             ("--security-opt", "no-new-privileges"),
-            ("--memory", "8g"),
-            ("--memory-swap", "8g"),
+            ("--memory", "16g"),
+            ("--memory-swap", "16g"),
             ("--cpus", "4"),  # clamped to what the daemon has
             ("--user", f"{os.getuid()}:{os.getgid()}"),
             ("-w", str(REPO_ROOT)),

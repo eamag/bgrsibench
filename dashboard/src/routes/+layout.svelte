@@ -8,7 +8,7 @@
   const buildHref = '/build/backgammon';
   const links = [
     ['/', 'Leaderboard'],
-    ['/games', 'Results'],
+    ['/games', 'Games'],
     ['/methodology', 'Methodology']
   ];
   let open = $state(false);
@@ -77,7 +77,7 @@
     <div class="logo"><img src="/mark.svg" alt="" width="25" height="24" />BoardGameRSIBench</div>
     <div class="footlinks">
       <a href="/methodology">Methodology</a>
-      <a href="/games">Results by game</a>
+      <a href="/games">Games</a>
       <a href={buildHref}>Build a bot</a>
     </div>
   </div>

@@ -1,5 +1,5 @@
 import games from '#lib/generated/challenge.json';
-import { catalog, combined, setups } from '#lib/scores.ts';
+import { combined, currentGames, setups } from '#lib/scores.ts';
 import { SITE } from '#lib/site.ts';
 
 export const prerender = true;
@@ -15,7 +15,7 @@ export function GET() {
     '/play/harmonies/strategy',
     '/play/dune',
     '/play/dune/strategy',
-    ...catalog.map((g) => '/games/' + g.id),
+    ...currentGames.map((g) => '/games/' + g.id),
     ...games.map((g) => '/build/' + g.key),
     ...new Set([...combined.models, ...setups.models].map((m) => '/models/' + m.slug))
   ];

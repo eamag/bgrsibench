@@ -33,12 +33,14 @@
   let { id, small = false }: { id: string; small?: boolean } = $props();
   const games = {
     // --- Canonical 23 fast-only catalog ---
-    // Rust (3)
+    // Rust (4)
     harmonies: [Mountain, '#2e7d52', '#e6f5ec'],
     dune: [Crown, '#96690c', '#f8f1da'],
     lotr_duel: [Swords, '#8c1f28', '#f9e9e9'],
-    // OpenSpiel (11)
+    poker: [Spade, '#15803d', '#e6f7ec'],
+    // OpenSpiel (12)
     cantstop: [Dice5, '#bd531c', '#fff0e6'],
+    chess: [ChessQueen, '#1e293b', '#e2e8f0'],
     backgammon: [Dices, '#3d3b8f', '#e9eaf8'],
     amazons: [ChessQueen, '#6844e8', '#f0ebff'],
     clobber: [Grid2x2, '#117d77', '#dff7f0'],
@@ -64,6 +66,7 @@
     clobber88: [Grid2x2, '#117d77', '#dff7f0'],
     rs_harmonies: [Mountain, '#2e7d52', '#e6f5ec'],
     rs_harmonies2: [Trees, '#397636', '#e8f6df'],
+    os_cantstop: [Dice5, '#bd531c', '#fff0e6'],
     tag_cantstop: [Dice5, '#bd531c', '#fff0e6'],
     tag_coltexpress: [TrainFront, '#865538', '#f6eee7'],
     tag_seasaltpaper: [Shell, '#1569b2', '#e6f3fd'],

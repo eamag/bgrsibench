@@ -1,25 +1,15 @@
 <script lang="ts">
   import Seo from '#lib/Seo.svelte';
   import { onMount } from 'svelte';
-  import {
-    ArrowRight,
-    Check,
-    Copy,
-    ExternalLink,
-    FileText,
-    Gamepad2,
-    Terminal
-  } from '@lucide/svelte';
+  import { ArrowRight, ExternalLink, FileText, Gamepad2 } from '@lucide/svelte';
   import games from '#lib/generated/challenge.json';
   import GameMark from '#lib/GameMark.svelte';
   import PlayArt from '#lib/PlayArt.svelte';
+  import Prompt from '#lib/Prompt.svelte';
 
   let { game }: { game: (typeof games)[number] } = $props();
   const hasArt = $derived(['harmonies', 'backgammon', 'dune'].includes(game.key));
   let origin = $state('');
-  let promptText: HTMLElement;
-  let copied = $state('');
-  let manual = $state('');
   onMount(() => {
     origin = location.origin;
   });
@@ -28,18 +18,6 @@
   const prompt = $derived(
     `Build the strongest ${game.title} bot you can using any legal approach. Follow ${brief} — stay within the benchmark budget, use the provided checkout or the repository on GitHub, and leave full logs, traces, and evaluation results so the run can be verified.`
   );
-
-  async function copy(element: HTMLElement) {
-    const text = element.textContent!.trim();
-    copied = manual = '';
-    try {
-      await navigator.clipboard.writeText(text);
-      copied = text;
-    } catch {
-      window.getSelection()?.selectAllChildren(element);
-      manual = text;
-    }
-  }
 </script>
 
 <svelte:head>
@@ -73,22 +51,12 @@
 
   <div class="columns">
     <div class="task">
-      <section class="panel handoff">
-        <h2><Terminal size={20} />Agent prompt</h2>
-        <p class="prompt" bind:this={promptText}>{prompt}</p>
-        <div class="row">
-          <button class="button primary" onclick={() => copy(promptText)}>
-            {#if copied === prompt}<Check size={16} />Copied{:else}<Copy size={16} />Copy prompt{/if}
-          </button>
-          <a class="text-link" href={game.brief}><FileText size={16} />Agent instructions</a>
-          <a class="text-link" href={game.repoUrl} target="_blank" rel="noreferrer">
-            <ExternalLink size={16} />GitHub repo
-          </a>
-        </div>
-        {#if manual === prompt}<p role="status">
-            Prompt selected. Use your device’s copy command.
-          </p>{/if}
-      </section>
+      <Prompt {prompt}>
+        <a class="text-link" href={game.brief}><FileText size={16} />Agent instructions</a>
+        <a class="text-link" href={game.repoUrl} target="_blank" rel="noreferrer">
+          <ExternalLink size={16} />GitHub repo
+        </a>
+      </Prompt>
       <section class="goal">
         <h2>Same budget, verifiable run</h2>
         <p>
@@ -156,20 +124,16 @@
           <dd>{game.maxSubmissionMiB} MiB</dd>
         </div>
       </dl>
-      {#if game.play || game.id}
-        <div class="row links">
-          {#if game.play}
-            <a class="text-link" href={'/play?game=' + game.key}>
-              <Gamepad2 size={17} />Play {game.title}
-            </a>
-          {/if}
-          {#if game.id}
-            <a class="text-link" href={'/games/' + game.id}>
-              See results <ArrowRight size={15} />
-            </a>
-          {/if}
-        </div>
-      {/if}
+      <div class="row links">
+        {#if game.play}
+          <a class="text-link" href={'/play?game=' + game.key}>
+            <Gamepad2 size={17} />Play {game.title}
+          </a>
+        {/if}
+        <a class="text-link" href={'/games/' + game.id}>
+          Results and your own bot <ArrowRight size={15} />
+        </a>
+      </div>
     </aside>
   </div>
 </div>
@@ -179,8 +143,7 @@
     max-width: 1032px;
   }
   nav,
-  .links,
-  .handoff .row {
+  .links {
     flex-wrap: wrap;
   }
   nav a[aria-current] {
@@ -213,24 +176,6 @@
     text-decoration: underline;
     text-underline-offset: 3px;
   }
-  .handoff {
-    background: light-dark(#f7f5ff, #211e33);
-    border-color: light-dark(#ded6fc, #40386a);
-  }
-  .handoff h2 {
-    font-size: 15px;
-    color: var(--accent);
-    letter-spacing: -0.02em;
-  }
-  .prompt {
-    font-size: clamp(17px, 1.55vw, 20px);
-    line-height: 1.55;
-    color: var(--ink);
-    letter-spacing: -0.019em;
-    overflow-wrap: anywhere;
-    margin: 14px 0 22px;
-  }
-  .handoff .row,
   .links {
     gap: 15px 22px;
   }
@@ -283,9 +228,6 @@
       padding-inline: 8px;
       gap: 5px;
       font-size: 13px;
-    }
-    .handoff .row {
-      gap: 14px;
     }
     aside h2 {
       font-size: 20px;
