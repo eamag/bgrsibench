@@ -23,6 +23,8 @@ import {
   latestPeerDate,
   practiceFor
 } from '../src/lib/scores.ts';
+import * as directions from '../src/lib/directions.ts';
+import { cohortDate, latestPeerCohort, latestPeerDate, practiceFor } from '../src/lib/scores.ts';
 import { cohortLabels } from '../src/lib/generated/cohorts.ts';
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
@@ -589,5 +591,22 @@ describe('Price and strength', () => {
     expect(helium.score).toBeCloseTo(own.reduce((sum, r) => sum + r.score, 0) / own.length);
     expect(helium.best).toBe(true);
     expect(all.filter((p) => p.estimated).map((p) => p.model)).toEqual(['Gemini 4 Hydrogen']);
+  });
+});
+
+describe('Bots built with directions', () => {
+  test('scores stay outside the ranking and match their totals', () => {
+    expect(records.some((r) => r.model === directions.name)).toBe(false);
+    expect(records.some((r) => r.model === directions.base)).toBe(true);
+    const ids = new Set(records.map((r) => r.game_id));
+    for (const r of directions.results) {
+      expect(ids).toContain(r.id);
+      for (const [points, matches] of [r.with, ...r.without]) {
+        expect(points).toBeLessThanOrEqual(matches);
+        expect(matches % r.opponents).toBe(0);
+      }
+    }
+    expect(directions.score).toBeCloseTo(61.96, 1);
+    expect(directions.gain).toBeCloseTo(12.9, 1);
   });
 });

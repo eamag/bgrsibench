@@ -11,6 +11,7 @@
   } from '@lucide/svelte';
   import { combined, effortLink, hasEffort, soleOpponent } from './scores.ts';
   import type { CombinedModel } from './combined.ts';
+  import * as directions from './directions.ts';
   import { viewState } from './view.svelte.ts';
   import CostChart from './CostChart.svelte';
   import ModelMark from './ModelMark.svelte';
@@ -168,6 +169,29 @@
               </td>
               <td class="go"><ChevronRight size={17} /></td>
             </tr>
+            {#if m.name === directions.base}
+              <tr class="unranked companion">
+                <td class="rank" aria-label="Not ranked, built with extra help">—</td>
+                <td class="name">
+                  <div class="identity">
+                    <ModelMark name={directions.base} size={24} />
+                    <div>
+                      <a class="model" href={directions.href}>{directions.name}</a>
+                      <small class="hint">What are directions?</small>
+                    </div>
+                  </div>
+                </td>
+                <td class="rating">
+                  <ScoreRange
+                    score={directions.score}
+                    interval={null}
+                    fallback="One build per game"
+                  />
+                </td>
+                <td class="games">{directions.results.length}</td>
+                <td class="go"><ChevronRight size={17} /></td>
+              </tr>
+            {/if}
           {/each}
         </tbody>
       </table>

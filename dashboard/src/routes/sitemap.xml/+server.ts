@@ -9,6 +9,7 @@ export function GET() {
     '/',
     '/games',
     '/methodology',
+    '/directions',
     '/play',
     '/play/backgammon',
     '/play/harmonies',

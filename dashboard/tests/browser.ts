@@ -81,7 +81,8 @@ type LeaderboardRow = {
 
 async function leaderboardRows(page: Page, title: string): Promise<LeaderboardRow[]> {
   const table = page.getByRole('table', { name: title });
-  const rows = table.locator('tbody tr');
+  // The row with directions sits below its model, outside the ranking.
+  const rows = table.locator('tbody tr:not(.companion)');
   const data: LeaderboardRow[] = [];
   for (let i = 0; i < (await rows.count()); i++) {
     const row = rows.nth(i);
@@ -172,6 +173,22 @@ test('combined table sorts by score and has no alternate views', async ({ page }
   expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b, 'en')));
   await expect(page.getByRole('button', { name: 'Chart', exact: true })).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Setups', exact: true })).toHaveCount(0);
+});
+
+test('the row with directions sits below its model and links to the explanation', async ({
+  page
+}) => {
+  await open(page, '/');
+  const table = page.getByRole('table', { name: 'Model leaderboard' });
+  const row = table.locator('tr.companion');
+  await expect(row).toHaveCount(1);
+  await expect(table.locator('tr:has(+ tr.companion) .model')).toHaveText('Muse Ember 1.1');
+  await expect(row.locator('.rank')).toHaveText('—');
+  await row.locator('.model').click();
+  await expect(page).toHaveURL(/\/directions$/);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+    'Muse Ember 1.1 (with directions)'
+  );
 });
 
 test('a model row opens its per-game results with peer points and intervals', async ({ page }) => {
@@ -725,6 +742,7 @@ test('main views meet accessibility checks and fit on small screens @audit', asy
       '/?view=chart',
       '/?view=pareto',
       '/games',
+      '/directions',
       '/games/amazons8',
       '/games/clobber88',
       '/games/tag_virus',
