@@ -1,7 +1,8 @@
 # Released practice games. Every challenge starts from the shared bot template (bot.py).
 # `id` links to a results page, `play` to a browser opponent, `bgg` to the game's BoardGameGeek
 # page, and `native_code` marks games that allow a compiled Rust extension. Clocks and budgets
-# come from benchmark/config.toml.
+# come from benchmark/config.toml. Optional website text: `setup` is the exact ruleset and `adapt`
+# (one hint per line) helps someone connect a bot they already have.
 
 [backgammon]
 title = "Backgammon"
@@ -56,7 +57,6 @@ bgg = "https://boardgamegeek.com/boardgame/3825/breakthrough"
 engine = "openspiel"
 game_string = "breakthrough"
 information = "perfect"
-id = "breakthrough5"
 
 [amazons]
 title = "Amazons"
@@ -126,3 +126,38 @@ engine = "openspiel"
 game_string = "gin_rummy"
 information = "imperfect"
 id = "gin_rummy"
+
+[chess]
+title = "Chess"
+about = "Standard chess. Checkmate wins; stalemate, repetition, the 50-move rule and insufficient material are draws."
+bgg = "https://boardgamegeek.com/boardgame/171/chess"
+engine = "openspiel"
+game_string = "chess"
+information = "perfect"
+id = "chess"
+setup = "Standard starting position, no opening book. Threefold repetition, 50 moves without progress and insufficient material end the game as a draw."
+adapt = """
+The position is a FEN string: `obs.state` in Rust, `obs["observation"]` in Python.
+`action_names` gives each legal move in SAN, such as `Nf3`, `O-O` or `a8=Q+`. Match your engine's move to that list and return its id (its index in Rust). There is no UCI interface.
+The FEN does not show repetitions. `obs.history` lists every action id played so far if your engine tracks them.
+"""
+
+[poker]
+title = "Poker"
+about = "Heads-up no-limit Texas Hold'em. Whoever has won more chips after 50 hands takes the match."
+bgg = "https://boardgamegeek.com/boardgame/1115/poker"
+engine = "rust"
+rust_name = "poker"
+rust_config = ""
+rules = "poker/RULES.md"
+information = "imperfect"
+id = "poker"
+setup = "50 hands per match, 200-chip stacks (100 big blinds) reset every hand, blinds 1/2, no ante, unlimited raises. The button alternates."
+adapt = """
+In Rust, `obs.state` is the engine state as JSON: `hole[seat]` and `gs_board` hold card ids, `gs_stacks`, `gs_total_pot`, `rd_bet` and `rd_min_raise` the betting, `hand_history` the actions of this hand and `cum_chips` the match score.
+The opponent's `hole` cards, `deck` and `rng_state` in that JSON are random guesses, not the real ones. Do not read them as information.
+In Python, `obs["state"].observation(seat)` returns simpler JSON with `hole_cards`, `board`, `pot`, `to_call`, `min_raise_to` and `action_history`.
+A card id is `4 * rank + suit`, with rank 0 for a two up to 12 for an ace, and suits in the order clubs, diamonds, hearts, spades.
+Action 0 folds, 1 checks or calls, and `n + 1` bets or raises to `n` chips on this street. Round your bot's bet size to a legal action.
+A match is won or lost on total chips after 50 hands, so the size of the win does not matter.
+"""

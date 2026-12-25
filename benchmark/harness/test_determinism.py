@@ -61,8 +61,10 @@ WALL_CLOCK = {
 # game, bot for seat A, bot for seat B. Both engines' and TAG's committed baselines.
 CASES: tuple[tuple[str, str, str], ...] = (
     ("pentago", "baseline:random", "baseline:mcts_low"),
+    ("chess", "baseline:random", "baseline:mcts_low"),
     ("gin_rummy", "baseline:random", "baseline:random"),
     ("harmonies", "baseline:random", "baseline:greedy"),
+    ("poker", "baseline:call_station", "baseline:tight_aggressive"),
     ("sushigo", "baseline:random", "baseline:osla"),
     ("seasaltpaper", "baseline:random", "baseline:osla"),
     ("cantstop", "baseline:random", "baseline:cs_policy"),

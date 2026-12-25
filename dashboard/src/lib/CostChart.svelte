@@ -5,11 +5,15 @@
   import { gameNames, records } from './data.ts';
   import { viewState } from './view.svelte.ts';
 
+  // `only` fixes the chart to one game, for that game's page.
+  let { only }: { only?: string } = $props();
   const rows = costs as CostRow[];
   const priced = new Set(rows.map((r) => r.game_id));
   const games = gameNames(records).filter(([id]) => priced.has(id));
   const view = viewState();
-  const game = $derived(games.find(([id]) => id === view.params.get('cost'))?.[0] ?? null);
+  const game = $derived(
+    games.find(([id]) => id === (only ?? view.params.get('cost')))?.[0] ?? null
+  );
   const points = $derived(costPoints(rows, game));
   const best = $derived(points.filter((p) => p.best));
 
@@ -118,17 +122,17 @@
         </span>
       {/if}
     </div>
-    <label>
-      <span class="screen-reader">Game</span>
-      <select
-        value={game ?? ''}
-        onchange={(e) => view.update({ cost: e.currentTarget.value || null }, 'leaderboard')}
-      >
-        <option value="">All games</option>
-        {#each games as [id, name] (id)}<option value={id}>{name}</option>{/each}
-      </select>
-      <ChevronDown size={16} />
-    </label>
+    {#if !only}<label>
+        <span class="screen-reader">Game</span>
+        <select
+          value={game ?? ''}
+          onchange={(e) => view.update({ cost: e.currentTarget.value || null }, 'leaderboard')}
+        >
+          <option value="">All games</option>
+          {#each games as [id, name] (id)}<option value={id}>{name}</option>{/each}
+        </select>
+        <ChevronDown size={16} />
+      </label>{/if}
   </div>
   <!-- svelte-ignore a11y_no_static_element_interactions -->
   <div class="plot" bind:clientWidth={width} onpointerleave={() => (activeKey = null)}>

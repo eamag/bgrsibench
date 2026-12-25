@@ -26,6 +26,7 @@ CRATES = [
     "benchpy",
     "lotr_duel",
     "dune_native",
+    "poker",
 ]
 # Native Dune embeds these static rules files. The oracle game traces stay outside reference/.
 DATA = {

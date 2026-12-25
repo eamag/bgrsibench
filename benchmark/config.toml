@@ -75,6 +75,14 @@ init_time_s = 5.0
 games_final = 400
 games_local = 60
 
+# Chess (OpenSpiel C++, 2 players; move_time_s is configurable via config.toml, --move-time, or BENCH_CHESS_MOVE_TIME_S).
+[limits.chess]
+move_time_s = 0.2
+init_time_s = 5.0
+games_final = 200
+games_local = 40
+mcts_simulations = 20
+
 # --- Fast Tabletop Games (TAG) games (9) ---
 # init_time_s = 10.0 (5.0s bot budget + 5.0s JVM startup and classpath buffer).
 
@@ -157,6 +165,14 @@ init_time_s = 10.0
 games_final = 200
 games_local = 40
 mcts_simulations = 100
+
+# Heads-Up No-Limit Texas Hold'em (Rust rs_poker engine, 50-hand 100 BB cash match by default).
+[limits.poker]
+move_time_s = 0.1
+init_time_s = 10.0
+games_final = 200
+games_local = 40
+mcts_simulations = 50
 
 [harness]
 workers = 4

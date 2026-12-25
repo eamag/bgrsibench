@@ -52,7 +52,9 @@ def workspace_bot(workspace: Path, name: object) -> str:
     return str(directory)
 
 
-def practice_match(req: dict, workspace: Path, game: str) -> dict:
+def practice_match(
+    req: dict, workspace: Path, game: str, move_time_s: float | None = None
+) -> dict:
     if req.get("command") != "spar" or set(req) - {
         "command",
         "a",
@@ -71,6 +73,8 @@ def practice_match(req: dict, workspace: Path, game: str) -> dict:
         spec_b = workspace_bot(workspace, req.get("b"))
         cfg = load_config()
         limits = {**get_game_limits(game, cfg), "practice_workspace": str(workspace)}
+        if move_time_s is not None:
+            limits["move_time_s"] = float(move_time_s)
         max_games = int(limits["games_local"])
         games = req.get("games", 2)
         seed = req.get("seed", 1)
@@ -166,7 +170,9 @@ def _budget_allows_more(bound_workspace: Path) -> tuple[bool, dict | None]:
     return True, budget
 
 
-def league_match(req: dict, workspace: Path, game: str) -> dict:
+def league_match(
+    req: dict, workspace: Path, game: str, move_time_s: float | None = None
+) -> dict:
     """Round robin over workspace bot directories, using the same limits as a practice match.
 
     One request holds the eval lock for the whole league; every pair uses run_match with
@@ -199,6 +205,8 @@ def league_match(req: dict, workspace: Path, game: str) -> dict:
         specs = [workspace_bot(workspace, n) for n in names]
         cfg = load_config()
         limits = {**get_game_limits(game, cfg), "practice_workspace": str(workspace)}
+        if move_time_s is not None:
+            limits["move_time_s"] = float(move_time_s)
         max_games = int(limits["games_local"])
         games, seed, workers = (
             req.get("games", 2),
@@ -309,11 +317,21 @@ def parse_args():
         action="store_true",
         help="Serve the historical baseline protocol",
     )
+    parser.add_argument(
+        "--move-time",
+        type=float,
+        default=None,
+        help="Override move_time_s limit in seconds (default: config.toml)",
+    )
     return parser.parse_args()
 
 
 def handle_client(
-    conn: socket.socket, bound_workspace: Path, bound_game: str, legacy_ladder: bool
+    conn: socket.socket,
+    bound_workspace: Path,
+    bound_game: str,
+    legacy_ladder: bool,
+    move_time_s: float | None = None,
 ):
     if legacy_ladder:
         from harness.baselines import (
@@ -351,9 +369,13 @@ def handle_client(
 
             if not legacy_ladder:
                 if cmd == "spar_league":
-                    response = league_match(req, bound_workspace, bound_game)
+                    response = league_match(
+                        req, bound_workspace, bound_game, move_time_s=move_time_s
+                    )
                 else:
-                    response = practice_match(req, bound_workspace, bound_game)
+                    response = practice_match(
+                        req, bound_workspace, bound_game, move_time_s=move_time_s
+                    )
                 out_f.write(json.dumps(response) + "\n")
                 out_f.flush()
                 continue
@@ -420,6 +442,8 @@ def handle_client(
             # Configuration & limits
             cfg = load_config()
             limits = get_game_limits(bound_game, cfg)
+            if move_time_s is not None:
+                limits["move_time_s"] = float(move_time_s)
             harness_cfg = get_harness_config(cfg)
             max_games = int(limits["games_local"])
 
@@ -646,7 +670,13 @@ def main():
             # Handle sequentially or thread
             t = threading.Thread(
                 target=handle_client,
-                args=(conn, bound_workspace, bound_game, args.legacy_ladder),
+                args=(
+                    conn,
+                    bound_workspace,
+                    bound_game,
+                    args.legacy_ladder,
+                    args.move_time,
+                ),
                 daemon=True,
             )
             t.start()

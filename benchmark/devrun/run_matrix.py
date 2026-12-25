@@ -104,6 +104,7 @@ class MatrixRunner:
         gpu_seconds: float | None = None,
         max_cores: float | None = None,
         mem_cap_gb: float | None = None,
+        move_time_s: float | None = None,
     ):
         self.agents = agents
         self.games = games
@@ -125,6 +126,7 @@ class MatrixRunner:
         self.gpu_seconds = gpu_seconds
         self.max_cores = max_cores
         self.mem_cap_gb = mem_cap_gb
+        self.move_time_s = move_time_s
 
         self.stopped_agents: set[str] = set()
         self.lock = threading.Lock()
@@ -342,6 +344,8 @@ class MatrixRunner:
                 cmd.extend(["--max-cores", str(self.max_cores)])
             if self.mem_cap_gb is not None:
                 cmd.extend(["--mem-cap-gb", str(self.mem_cap_gb)])
+            if self.move_time_s is not None:
+                cmd.extend(["--move-time", str(self.move_time_s)])
 
             # Check fake command
             fake = (
@@ -624,6 +628,12 @@ def main() -> int:
         "(default: common/resource_caps.toml rules)",
     )
     parser.add_argument(
+        "--move-time",
+        type=float,
+        default=None,
+        help="Override per-move time limit in seconds (default: config.toml)",
+    )
+    parser.add_argument(
         "--fake-cmd", default=None, help="Global fake shell command for testing"
     )
     parser.add_argument(
@@ -681,6 +691,7 @@ def main() -> int:
         gpu_seconds=args.gpu_seconds,
         max_cores=args.max_cores,
         mem_cap_gb=args.mem_cap_gb,
+        move_time_s=args.move_time,
     )
 
     runner.run()

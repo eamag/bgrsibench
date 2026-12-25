@@ -1,5 +1,6 @@
 """Configuration loader for the benchmark harness."""
 
+import os
 import tomllib
 from pathlib import Path
 from typing import Any
@@ -71,6 +72,12 @@ GAME_INFO: dict[str, dict[str, Any]] = {
         "information": "perfect",
         "display_name": "Can't Stop",
     },
+    "chess": {
+        "game_string": "chess",
+        "family": "chess",
+        "information": "perfect",
+        "display_name": "Chess",
+    },
 }
 
 try:
@@ -123,6 +130,16 @@ RUST_GAMES: dict[str, dict[str, Any]] = {
         "rust_config": "",
         "crate": "lotr_duel",
         "display_name": "The Lord of the Rings: Duel for Middle-earth",
+    },
+    "poker": {
+        "game_string": "poker()",
+        "family": "poker",
+        "information": "imperfect",
+        "engine": "rust",
+        "rust_name": "poker",
+        "rust_config": "",
+        "crate": "poker",
+        "display_name": "Poker (No-Limit Hold'em)",
     },
 }
 for _gid, _ginfo in RUST_GAMES.items():
@@ -184,7 +201,17 @@ def get_game_limits(
     limits = cfg.get("limits", {}).get(game_name)
     if limits is None:
         raise ValueError(f"Unknown game name in config: {game_name}")
-    return limits
+    out = dict(limits)
+    env_key = f"BENCH_{game_name.upper()}_MOVE_TIME_S"
+    raw_override = os.environ.get(env_key) or os.environ.get("BENCH_MOVE_TIME_S")
+    if raw_override:
+        try:
+            val = float(raw_override)
+            if val > 0:
+                out["move_time_s"] = val
+        except ValueError:
+            pass
+    return out
 
 
 def get_harness_config(config: dict[str, Any] | None = None) -> dict[str, Any]:

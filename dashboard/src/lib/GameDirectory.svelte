@@ -1,101 +1,174 @@
 <script lang="ts">
   import { ChevronRight } from '@lucide/svelte';
-  import { catalog } from './scores.ts';
+  import { catalog, currentGames, practiceFor } from './scores.ts';
   import { number } from './data.ts';
   import GameMark from './GameMark.svelte';
   let { cohort }: { cohort?: string } = $props();
+  // Display order. Unlisted games follow alphabetically.
+  const order = [
+    'poker',
+    'backgammon',
+    'rs_dune_native',
+    'rs_harmonies',
+    'rs_lotr_duel',
+    'tag_monopolydeal',
+    'os_cantstop',
+    'tag_cantstop',
+    'amazons8',
+    'havannah6',
+    'clobber88',
+    'ewn',
+    'gin_rummy',
+    'tag_dominion',
+    'tag_sushigo',
+    'tag_seasaltpaper',
+    'tag_loveletter',
+    'tag_coltexpress',
+    'tag_pentegrammai',
+    'tag_virus',
+    'tag_diamant',
+    'breakthrough',
+    'pentago',
+    'oware',
+    'explodingkittens',
+    'pig'
+  ];
+  const place = (id: string) => (order.includes(id) ? order.indexOf(id) : order.length);
+  const info = new Map(currentGames.map((g) => [g.id, g]));
+  const rows = $derived(
+    [...catalog]
+      .sort((a, b) => place(a.id) - place(b.id))
+      .flatMap((game) => {
+        const scores = cohort ? game.scoreSets.find((s) => s.cohort === cohort) : game.canonical;
+        return scores ? [{ ...game, scores, leader: scores.field[0] }] : [];
+      })
+  );
+  // Rulesets that are no longer played stay reachable, folded away below the list.
+  const current = $derived(rows.filter((g) => info.has(g.id)));
+  const retired = $derived(rows.filter((g) => !info.has(g.id)));
 </script>
 
-<nav class="directory" aria-label="Game results">
-  {#each catalog as game}
-    {@const scores = cohort ? game.scoreSets.find((s) => s.cohort === cohort) : game.scoreSets[0]}
-    {#if scores || !cohort}
-      <a href={'/games/' + game.id}>
-        <GameMark id={game.id} />
-        <div>
-          <b>{game.title}</b>
-          <small>
-            {#if !scores}
-              Awaiting peer evaluation
-            {:else if cohort}
-              {scores.field.length} setups · {number(scores.matches)} matches
+{#snippet list(games: typeof rows, label: string)}
+  <ol class="panel" aria-label={label}>
+    {#each games as game (game.id)}
+      <li>
+        <a href={'/games/' + game.id}>
+          <GameMark id={game.id} />
+          <div class="name">
+            <b>{info.get(game.id)?.title ?? game.title}</b>
+          </div>
+          <div class="best">
+            {#if game.leader}
+              <span><strong>{game.leader.pct.toFixed(1)}%</strong> {game.leader.model}</span>
+              <small>
+                {game.scores.field.length} setups{cohort
+                  ? ' · ' + number(game.scores.matches) + ' matches'
+                  : ''}
+              </small>
             {:else}
-              {game.canonical.field.length} setups
+              <small>No results yet</small>
             {/if}
-          </small>
-        </div>
-        <ChevronRight size={16} />
-      </a>
-    {/if}
-  {/each}
-</nav>
+          </div>
+          <div class="tags">
+            {#if practiceFor(game.id)}<span class="badge">Play</span>{/if}
+            {#if info.get(game.id)?.open}<span class="badge">Speedrun</span>{/if}
+          </div>
+          <ChevronRight size={16} />
+        </a>
+      </li>
+    {/each}
+  </ol>
+{/snippet}
+
+<div class="directory">
+  {@render list(current, 'Games')}
+  {#if retired.length}
+    <details>
+      <summary>Retired and experimental rulesets ({retired.length})</summary>
+      {@render list(retired, 'Retired rulesets')}
+    </details>
+  {/if}
+</div>
 
 <style>
-  .directory {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px 12px;
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  li + li {
+    border-top: 1px solid var(--row);
   }
   a {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) 260px 150px auto;
     align-items: center;
-    gap: 12px;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 14px;
-    line-height: 1.35;
-    transition:
-      background 0.15s,
-      border-color 0.15s;
+    gap: 18px;
+    padding: 16px 20px;
+    line-height: 1.4;
   }
   a:hover {
     background: var(--hover);
-    border-color: var(--accent-edge);
+  }
+  a:hover b {
     color: var(--accent);
   }
   a :global(.lucide-chevron-right) {
-    margin-left: auto;
     color: var(--subtle);
   }
   b {
-    font-size: 14px;
-    letter-spacing: -0.012em;
+    font-size: 16px;
+    letter-spacing: -0.015em;
   }
   small {
-    font-size: 12px;
-    color: var(--subtle);
     display: block;
-    margin-top: 3px;
+    margin-top: 2px;
+    font-size: 13px;
+    color: var(--subtle);
   }
-  @media (max-width: 1160px) {
-    .directory {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
+  .best {
+    font-size: 14px;
+  }
+  .best strong {
+    display: inline-block;
+    min-width: 52px;
+  }
+  .tags {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+  details {
+    margin-top: 22px;
+  }
+  summary {
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--subtle);
+    margin-bottom: 12px;
   }
   @media (max-width: 880px) {
-    .directory {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-  @media (max-width: 570px) {
-    .directory {
-      gap: 8px;
-    }
     a {
-      flex-wrap: wrap;
-      align-content: start;
-      padding: 12px;
-      gap: 8px;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: 4px 14px;
+      padding: 14px;
     }
-    a div {
-      width: 100%;
-      order: 3;
+    a > :global(:first-child) {
+      grid-row: span 3;
+      align-self: start;
     }
-    b {
-      font-size: 13px;
+    .name,
+    .best,
+    .tags {
+      grid-column: 2;
     }
-    small {
-      font-size: 11.5px;
+    .tags {
+      justify-content: flex-start;
+    }
+    a :global(.lucide-chevron-right) {
+      grid-column: 3;
+      grid-row: 1;
     }
   }
 </style>

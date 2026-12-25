@@ -1,0 +1,5 @@
+This crate depends on rs_poker 5.1 (https://github.com/elliottneilclark/rs-poker), copyright Elliott Clark and
+contributors, licensed under the Apache License 2.0. A copy of that license is in LICENSE-rs_poker.
+
+`Poker::resolve_showdown` in src/rules.rs is adapted from `HoldemSimulation::showdown` in rs_poker's
+src/arena/simulation.rs. It was changed to work on this crate's state and to leave out rs_poker's event recording.

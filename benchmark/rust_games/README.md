@@ -11,3 +11,4 @@ view, which resamples hidden information before the bot receives the state.
   policies. Submitted-seat points compare victory points between the first two
   seats. The referee also records the four-seat table winners.
 - [Duel](lotr_duel/RULES.md) uses two players.
+- [Poker](poker/RULES.md) is Heads-Up No-Limit Texas Hold'em (2 players, 50-hand 100 BB cash match by default; `hands=1` supported for fast single-hand self-play).

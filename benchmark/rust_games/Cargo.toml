@@ -8,6 +8,7 @@ members = [
   "dune_native",
   "referee",
   "lotr_duel",
+  "poker",
 ]
 
 [workspace.package]

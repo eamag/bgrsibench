@@ -15,5 +15,6 @@ benchgame = { path = "../benchgame" }
 harmonies = { path = "../harmonies" }
 lotr_duel = { path = "../lotr_duel" }
 dune_native = { path = "../dune_native" }
+poker = { path = "../poker" }
 # Harmonies evaluation helpers (HarmoniesState.features, .turn_outcomes, ...)
 harmonies_tools = { path = "../harmonies_tools" }

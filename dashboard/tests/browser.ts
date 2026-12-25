@@ -8,7 +8,11 @@ import { resolve } from 'node:path';
 
 const starterGames = JSON.parse(
   readFileSync(new URL('../src/lib/generated/challenge.json', import.meta.url), 'utf8')
-) as Array<{ key: string; moveMs: number; play: boolean; id: string | null; bgg: string }>;
+) as Array<{ key: string; moveMs: number; play: boolean; id: string; bgg: string }>;
+// A current game is listed under its catalog title, a retired ruleset under the title in the results.
+const currentGames = JSON.parse(
+  readFileSync(new URL('../src/lib/generated/games.json', import.meta.url), 'utf8')
+) as Array<{ id: string; title: string }>;
 
 // Expected counts come from the published rows, so a rescore does not break these tests.
 const archive = JSON.parse(
@@ -31,7 +35,9 @@ function latestGames() {
   const [latest] = [...new Set(records.map((r) => r.cohort))].sort(
     (a, b) => date(b).localeCompare(date(a)) || preference(a) - preference(b)
   );
-  return [...new Set(records.filter((r) => r.cohort === latest).map((r) => r.game))];
+  const shown = new Map(records.filter((r) => r.cohort === latest).map((r) => [r.game_id, r.game]));
+  for (const g of currentGames) if (shown.has(g.id)) shown.set(g.id, g.title);
+  return [...shown.values()];
 }
 
 const errors = new WeakMap<Page, string[]>();
@@ -340,6 +346,38 @@ test('game results pages link to BoardGameGeek and mark original games as varian
   await fits(page);
 });
 
+test('a game page carries its settings and instructions in the HTML and as Markdown', async ({
+  page,
+  request
+}) => {
+  const html = await (await request.get('/games/chess')).text();
+  for (const text of [
+    '<title>Chess',
+    'https://bgrsibench.eamag.me/og/chess.jpg',
+    'href="/games/chess.md"',
+    '200 ms per move',
+    'python -m arena check',
+    'No bot has been scored on this game yet.'
+  ])
+    expect(html).toContain(text);
+  expect((await request.get('/og/chess.jpg')).headers()['content-type']).toContain('image/jpeg');
+  const markdown = await request.get('/games/poker.md');
+  expect(markdown.headers()['content-type']).toBe('text/markdown; charset=utf-8');
+  expect(await markdown.text()).toContain('python -m arena package');
+  await open(page, '/games/harmonies');
+  await expect(page).toHaveURL(/\/games\/rs_harmonies$/);
+  await expect(page.getByRole('link', { name: 'Play Harmonies' })).toBeVisible();
+  await expect(
+    page.locator('#price').getByRole('link', { name: /on the frontier$/ })
+  ).not.toHaveCount(0);
+  await open(page, '/games/chess');
+  await expect(page.getByRole('link', { name: /^Play Chess/ })).toHaveCount(0);
+  await fits(page);
+  await open(page, '/games/tag_sushigo');
+  await expect(page.getByRole('link', { name: 'Enter your bot' })).toHaveCount(0);
+  await fits(page);
+});
+
 test('play and build links expose every shared challenge', async ({ page, isMobile }) => {
   await open(page, '/games?latest=1');
   await expect(page.locator('.directory a')).toHaveCount(latestGames().length);
@@ -394,8 +432,7 @@ test('play and build links expose every shared challenge', async ({ page, isMobi
     if (game.play) await expect(play).toHaveAttribute('href', '/play?game=' + game.key);
     else await expect(play).toHaveCount(0);
     const results = page.locator('aside a[href^="/games/"]');
-    if (game.id) await expect(results).toHaveAttribute('href', '/games/' + game.id);
-    else await expect(results).toHaveCount(0);
+    await expect(results).toHaveAttribute('href', '/games/' + game.id);
     await expect(page.locator('aside a[href^="https://boardgamegeek.com/"]')).toHaveAttribute(
       'href',
       game.bgg
@@ -661,6 +698,7 @@ test('main views meet accessibility checks and fit on small screens @audit', asy
       '/games/amazons8',
       '/games/clobber88',
       '/games/tag_virus',
+      '/games/chess',
       '/models/deepseek-v4-1-flash-1017',
       '/models/claude-sonnet-5-5',
       '/play',
@@ -671,7 +709,8 @@ test('main views meet accessibility checks and fit on small screens @audit', asy
       '/build?game=harmonies'
     ]) {
       await page.goto(path);
-      const visibleText = await page.locator('body').innerText();
+      // "Passage League" is a faction in the Dune practice game, not the benchmark's old name for its results.
+      const visibleText = (await page.locator('body').innerText()).replaceAll('Passage League', '');
       expect(visibleText, path).not.toMatch(/league/i);
       if (path.startsWith('/?view=')) {
         await expect(
