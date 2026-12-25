@@ -375,17 +375,17 @@ EinStein würfelt nicht,ewn,Nemotron 3.5 Super VL,OpenCode · XHigh,full_rr_2026
 EinStein würfelt nicht,ewn,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,full_rr_20261223,Peer scores,Match points,30.5,21.75,39.5,Joint deals,244.0,800,1,0
 EinStein würfelt nicht,ewn,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,full_rr_20261223,Peer scores,Match points,2.5,1.75,3.25,Joint deals,20.0,800,1,780
 EinStein würfelt nicht,ewn,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,full_rr_20261223,Peer scores,Match points,2.5,1.75,3.25,Joint deals,20.0,800,1,780
-Harmonies,rs_harmonies,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,84.2222,75.88264,90.6125,Joint deals,1516.0,1800,3,0
-Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,full_rr_20261223,Peer scores,Match points,72.5962,64.42308,79.88982,Joint deals,453.0,624,1,0
-Harmonies,rs_harmonies,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,67.9487,60.09615,75.0,Joint deals,424.0,624,1,178
-Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,full_rr_20261223,Peer scores,Match points,62.9167,54.66667,71.83333,Joint deals,1132.5,1800,3,0
-Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,full_rr_20261223,Peer scores,Match points,60.9167,36.65972,79.91736,Joint deals,1096.5,1800,3,0
-Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,58.4082,47.67038,67.98118,Joint deals,4289.5,7344,17,0
-Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,full_rr_20261223,Peer scores,Match points,44.8056,36.86042,52.69583,Joint deals,806.5,1800,3,0
-Harmonies,rs_harmonies,GPT-6.1 Terra,Codex · High,full_rr_20261223,Peer scores,Match points,43.1891,35.57692,50.32452,Joint deals,269.5,624,1,0
-Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,39.7201,25.33591,53.69397,Joint deals,1887.5,4752,9,0
+Harmonies,rs_harmonies,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,95.1923,91.82692,98.07692,Joint deals,594.0,624,1,0
+Harmonies,rs_harmonies,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,83.4444,74.83264,90.08403,Joint deals,1502.0,1800,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,full_rr_20261223,Peer scores,Match points,71.3141,63.37941,78.36939,Joint deals,445.0,624,1,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,full_rr_20261223,Peer scores,Match points,61.1944,52.83264,70.16667,Joint deals,1101.5,1800,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,full_rr_20261223,Peer scores,Match points,59.6389,35.1625,78.83333,Joint deals,1073.5,1800,3,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · High,full_rr_20261223,Peer scores,Match points,58.095,47.33081,67.53251,Joint deals,4266.5,7344,17,0
+Harmonies,rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,full_rr_20261223,Peer scores,Match points,44.6944,36.72014,52.63958,Joint deals,804.5,1800,3,0
+Harmonies,rs_harmonies,GPT-6.1 Terra,Codex · High,full_rr_20261223,Peer scores,Match points,42.2276,34.53325,49.60136,Joint deals,263.5,624,1,0
+Harmonies,rs_harmonies,Gemini 3.8 Flash,Antigravity · High,full_rr_20261223,Peer scores,Match points,39.0046,24.53651,53.00163,Joint deals,1853.5,4752,9,0
 Harmonies,rs_harmonies,Mistral 5 Flash,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,38.4615,28.44551,47.99679,Joint deals,240.0,624,1,0
-Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,36.3847,26.13452,46.51726,Joint deals,1729.0,4752,9,0
+Harmonies,rs_harmonies,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Match points,35.7744,25.72338,45.71786,Joint deals,1700.0,4752,9,0
 Harmonies,rs_harmonies,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,full_rr_20261223,Peer scores,Match points,4.3269,1.4383,8.49359,Joint deals,27.0,624,1,0
 Harmonies,rs_harmonies,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,full_rr_20261223,Peer scores,Match points,4.0064,1.28205,8.01282,Joint deals,25.0,624,1,0
 Harmonies,rs_harmonies,Gemini Helium,Antigravity · XHigh,mistral5_harmonies_20261223,Peer scores,Match points,100.0,91.23784,100.0,Wilson,40.0,40,1,0

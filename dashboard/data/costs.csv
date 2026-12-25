@@ -50,17 +50,17 @@ ewn,Gemini 3.8 Flash,Antigravity · High,1,0.437833,50.0,no
 ewn,Claude Sonnet 5.5,Claude Code · High,6,0.450653,58.2783,no
 rs_harmonies,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,1,0.015724,4.33,no
 rs_harmonies,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,1,0.026915,4.01,no
-rs_harmonies,Muse Ember 1.1,Muse · Max,3,0.028183,84.2233,no
-rs_harmonies,Hy4 Flash,OpenCode · High,9,0.058792,36.3856,no
-rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,3,0.088834,44.8033,no
-rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,3,0.158519,62.9133,no
-rs_harmonies,GPT-6.1 Terra,Codex · High,1,0.233208,43.19,no
+rs_harmonies,Muse Ember 1.1,Muse · Max,3,0.028183,83.4433,no
+rs_harmonies,Hy4 Flash,OpenCode · High,9,0.058792,35.7744,no
+rs_harmonies,Claude Sonnet 5.5,Claude Code · Low,3,0.088834,44.6933,no
+rs_harmonies,Claude Sonnet 5.5,Claude Code · Medium,3,0.158519,61.1967,no
+rs_harmonies,GPT-6.1 Terra,Codex · High,1,0.233208,42.23,no
 rs_harmonies,Mistral 5 Flash,Mistral Vibe · Max,1,0.25847,38.46,no
-rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,3,0.403934,60.9167,no
-rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,1,0.419505,72.6,no
-rs_harmonies,Claude Sonnet 5.5,Claude Code · High,17,0.806379,58.4082,no
-rs_harmonies,Gemini 3.8 Flash,Antigravity · High,9,0.960544,39.72,no
-rs_harmonies,Gemini Helium,Antigravity · XHigh,1,6.656176,67.95,no
+rs_harmonies,Claude Sonnet 5.5,Claude Code · XHigh,3,0.403934,59.6367,no
+rs_harmonies,Claude Sonnet 5.5,Claude Code · Max,1,0.419505,71.31,no
+rs_harmonies,Claude Sonnet 5.5,Claude Code · High,17,0.806379,58.0947,no
+rs_harmonies,Gemini 3.8 Flash,Antigravity · High,9,0.960544,39.0044,no
+rs_harmonies,Gemini Helium,Antigravity · XHigh,1,6.656176,95.19,no
 havannah6,Muse Ember 1.1,Muse · Max,3,0.042951,34.65,no
 havannah6,Claude Sonnet 5.5,Claude Code · High,3,0.2348,72.15,no
 havannah6,Gemini 4 Hydrogen,Antigravity · High,1,1.48994,81.96,yes

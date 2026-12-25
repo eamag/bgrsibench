@@ -766,15 +766,15 @@ ewn,full_rr_20261223,Nemotron 3.5 Super VL,OpenCode · XHigh,Nemotron 3.5 Super 
 ewn,full_rr_20261223,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,20.0,40,35.0,65.0,Joint deals
 ewn,full_rr_20261223,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,0.0,40,0.0,8.76216,Wilson
 ewn,full_rr_20261223,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,Nemotron 3.5 Super VL,Pi · OpenRouter · XHigh,0.0,40,0.0,8.76216,Wilson
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,71.0,108,43.51852,85.18519,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · High,167.0,204,68.125,93.13725,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Low,32.0,36,66.66667,100.0,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Max,3.0,12,0.0,50.0,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Medium,3.0,36,0.0,27.77778,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · XHigh,12.0,36,11.11111,58.33333,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,GPT-6.1 Terra,Codex · High,5.0,12,16.66667,66.66667,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,16.0,36,25.0,66.66667,Joint deals
-rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,79.0,108,53.7037,88.88889,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Gemini 3.8 Flash,Antigravity · High,105.0,108,91.64352,100.0,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · High,190.0,204,85.29412,99.01961,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Low,34.0,36,83.33333,100.0,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Max,11.0,12,75.0,100.0,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · Medium,34.0,36,83.33333,100.0,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.5,Claude Code · XHigh,35.0,36,83.33333,100.0,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,GPT-6.1 Terra,Codex · High,11.0,12,75.0,100.0,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,30.0,36,55.55556,100.0,Joint deals
+rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Hy4 Flash,OpenCode · High,108.0,108,96.56526,100.0,Wilson
 rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local,12.0,12,75.7506,100.0,Wilson
 rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Gemma 4 12B (LiteRT-LM),Pi · LiteRT Metal · Local · thinking,12.0,12,75.7506,100.0,Wilson
 rs_harmonies,full_rr_20261223,Gemini Helium,Antigravity · XHigh,Mistral 5 Flash,Mistral Vibe · Max,12.0,12,75.7506,100.0,Wilson
