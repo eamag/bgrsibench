@@ -46,6 +46,20 @@
     })
   );
 
+  // The row with directions has no rank, but it follows the current sort order.
+  const companionAt = $derived.by(() => {
+    const at = rows.findIndex((m) => {
+      if (by === 'score' && !m.place) return true;
+      const x = sortValue(m);
+      const diff =
+        by === 'name'
+          ? String(x).localeCompare(directions.name, 'en')
+          : Number(x) - (by === 'games' ? directions.results.length : directions.score);
+      return ascending ? diff > 0 : diff < 0;
+    });
+    return at < 0 ? rows.length : at;
+  });
+
   function sort(key: Key) {
     const asc = by === key ? !ascending : key === 'name';
     view.update({ sort: key === 'score' ? null : key, order: asc ? 'asc' : null }, 'leaderboard');
@@ -62,6 +76,25 @@
       {#if ascending}<ArrowUp size={15} />{:else}<ArrowDown size={15} />{/if}
     {:else}<span class="sort"><ArrowUpDown size={13} /></span>{/if}
   </button>
+{/snippet}
+{#snippet companion()}
+  <tr class="unranked companion">
+    <td class="rank" aria-label="Not ranked, built with extra help">—</td>
+    <td class="name">
+      <div class="identity">
+        <ModelMark name={directions.base} size={24} />
+        <div>
+          <a class="model" href={directions.href}>{directions.name}</a>
+          <small class="hint">What are directions?</small>
+        </div>
+      </div>
+    </td>
+    <td class="rating">
+      <ScoreRange score={directions.score} interval={null} fallback="One build per game" />
+    </td>
+    <td class="games">{directions.results.length}</td>
+    <td class="go"><ChevronRight size={17} /></td>
+  </tr>
 {/snippet}
 <section aria-labelledby="ranking-title" id="leaderboard">
   <div class="section-title">
@@ -117,7 +150,8 @@
           </tr>
         </thead>
         <tbody>
-          {#each rows as m (m.slug)}
+          {#each rows as m, i (m.slug)}
+            {#if i === companionAt}{@render companion()}{/if}
             <tr class:unranked={m.place === null}>
               <td
                 class="rank"
@@ -169,30 +203,8 @@
               </td>
               <td class="go"><ChevronRight size={17} /></td>
             </tr>
-            {#if m.name === directions.base}
-              <tr class="unranked companion">
-                <td class="rank" aria-label="Not ranked, built with extra help">—</td>
-                <td class="name">
-                  <div class="identity">
-                    <ModelMark name={directions.base} size={24} />
-                    <div>
-                      <a class="model" href={directions.href}>{directions.name}</a>
-                      <small class="hint">What are directions?</small>
-                    </div>
-                  </div>
-                </td>
-                <td class="rating">
-                  <ScoreRange
-                    score={directions.score}
-                    interval={null}
-                    fallback="One build per game"
-                  />
-                </td>
-                <td class="games">{directions.results.length}</td>
-                <td class="go"><ChevronRight size={17} /></td>
-              </tr>
-            {/if}
           {/each}
+          {#if companionAt === rows.length}{@render companion()}{/if}
         </tbody>
       </table>
       <div class="explain between">
