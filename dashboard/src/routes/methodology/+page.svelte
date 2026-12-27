@@ -119,8 +119,9 @@
     </p>
     <p class="following">
       The <a href="/?view=pareto#leaderboard">Pareto chart</a> covers priced bots from the 23 December
-      2026 round robin, so its scores differ from the table. Setups played different games with different
-      time and price limits, and many have only one to three bots per game.
+      2026 round robin and the chess and poker runs that followed, so its scores differ from the table.
+      Setups played different games with different time and price limits, and many have only one to three
+      bots per game.
     </p>
   </section>
   <section id="uncertainty">
@@ -158,6 +159,9 @@
 </Guide>
 
 <style>
+  #faq h3 {
+    margin-top: 18px;
+  }
   .following {
     margin-top: 16px;
   }

@@ -4,8 +4,9 @@
   import { number } from './data.ts';
   import GameMark from './GameMark.svelte';
   let { cohort }: { cohort?: string } = $props();
-  // Display order. Unlisted games follow alphabetically.
+  // Display order. Unlisted games follow alphabetically, games without results come last.
   const order = [
+    'chess',
     'poker',
     'backgammon',
     'rs_dune_native',
@@ -37,7 +38,11 @@
   const info = new Map(currentGames.map((g) => [g.id, g]));
   const rows = $derived(
     [...catalog]
-      .sort((a, b) => place(a.id) - place(b.id))
+      .sort(
+        (a, b) =>
+          Number(!a.canonical.field.length) - Number(!b.canonical.field.length) ||
+          place(a.id) - place(b.id)
+      )
       .flatMap((game) => {
         const scores = cohort ? game.scoreSets.find((s) => s.cohort === cohort) : game.canonical;
         return scores ? [{ ...game, scores, leader: scores.field[0] }] : [];
