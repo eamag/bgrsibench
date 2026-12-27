@@ -146,6 +146,7 @@ The FEN does not show repetitions. `obs.history` lists every action id played so
 title = "Poker"
 about = "Heads-up no-limit Texas Hold'em. Whoever has won more chips after 50 hands takes the match."
 bgg = "https://boardgamegeek.com/boardgame/1115/poker"
+play = true
 engine = "rust"
 rust_name = "poker"
 rust_config = ""

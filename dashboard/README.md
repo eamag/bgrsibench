@@ -25,7 +25,7 @@ To release a challenge brief, register the game in [games.toml](../submissions/g
 
 `bun run data` validates the game scores and matchups, applies [cohort priority](data/cohorts.toml) and rebuilds the [combined leaderboard](src/lib/combined.ts). The CSV downloads and generated modules are build outputs. The historical results include earlier versions of games.
 
-The public site includes browser opponents for Backgammon and Harmonies and a link to the hosted Dune game. The [Nard](static/nard/LICENSE) and [WildBG](static/nard/WILDBG-LICENSE-MIT) licenses accompany the browser engine. To test optional local opponents, set `BOARDGAME_ARENA_DIR` to an arena build directory or `BOARDGAME_DUNE_DIR` to an Ashen Concord checkout before starting Vite. These integrations are loopback-only and excluded from production.
+The public site includes browser opponents for Backgammon, Harmonies, Dune and Poker. The Poker opponent is rebuilt from its published benchmark files with [build.sh](wasm/poker-bot/build.sh). The [Nard](static/nard/LICENSE) and [WildBG](static/nard/WILDBG-LICENSE-MIT) licenses accompany the browser engine. To test optional local opponents, set `BOARDGAME_ARENA_DIR` to an arena build directory or `BOARDGAME_DUNE_DIR` to an Ashen Concord checkout before starting Vite. These integrations are loopback-only and excluded from production.
 
 ## Check a release
 

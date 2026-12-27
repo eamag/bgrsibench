@@ -138,6 +138,11 @@ export function practiceFor(id: string) {
   const links: Record<string, { href: string; label: string; note?: string }> = {
     backgammon: { href: '/play/backgammon', label: 'Play Backgammon' },
     rs_harmonies: { href: '/play/harmonies', label: 'Play Harmonies' },
+    poker: {
+      href: '/play/poker',
+      label: 'Play Poker',
+      note: 'Practice is against Claude Sonnet 5.6’s bot, rebuilt to run in your browser.'
+    },
     rs_dune_native: {
       href: '/play/dune',
       label: 'Play Dune',

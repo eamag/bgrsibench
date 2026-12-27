@@ -8,7 +8,7 @@
   import Prompt from '#lib/Prompt.svelte';
 
   let { game }: { game: (typeof games)[number] } = $props();
-  const hasArt = $derived(['harmonies', 'backgammon', 'dune'].includes(game.key));
+  const hasArt = $derived(['harmonies', 'backgammon', 'dune', 'poker'].includes(game.key));
   let origin = $state('');
   onMount(() => {
     origin = location.origin;

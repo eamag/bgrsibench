@@ -27,7 +27,7 @@
     ],
     [
       'Can I play against the bots?',
-      'Yes. Backgammon, Harmonies and Dune: Imperium bots run in your browser on the Play page.'
+      'Yes. Backgammon, Harmonies, Dune: Imperium and Poker bots run in your browser on the Play page.'
     ],
     [
       'Can I submit a bot?',
