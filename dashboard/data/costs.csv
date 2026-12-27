@@ -22,6 +22,10 @@ os_cantstop,GPT-6.1 Terra,Codex · High,1,0.065834,47.5,no
 os_cantstop,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,1,0.074399,59.58,no
 os_cantstop,Gemini 3.8 Flash,Antigravity · High,1,0.427754,57.92,no
 os_cantstop,Gemini Helium,Antigravity · XHigh,1,7.120891,69.58,no
+chess,Muse Ember 1.1,Muse · Max,1,0.090888,0.08,no
+chess,GPT-6.1 Terra,Codex · High,1,0.29061,99.42,no
+chess,Claude Sonnet 5.6,Claude Code · Max,1,3.478011,55.67,no
+chess,Gemini Helium,Antigravity · XHigh,1,3.7956,44.83,no
 clobber88,Hy4 Flash,OpenCode · High,5,0.033435,53.56,no
 clobber88,Muse Ember 1.1,Muse · Max,3,0.039815,81.28,no
 clobber88,DeepSeek V4.1 Flash 1017,OpenCode · Free · Max,3,0.073849,36.9567,no
@@ -65,3 +69,7 @@ havannah6,Muse Ember 1.1,Muse · Max,3,0.042951,34.65,no
 havannah6,Claude Sonnet 5.5,Claude Code · High,3,0.2348,72.15,no
 havannah6,Gemini 4 Hydrogen,Antigravity · High,1,1.48994,81.96,yes
 havannah6,Gemini Helium,Antigravity · XHigh,1,4.829032,99.82,no
+poker,Muse Ember 1.1,Muse · Max,1,0.047725,30.75,no
+poker,GPT-6.1 Terra,Codex · High,1,0.397992,53.17,no
+poker,Claude Sonnet 5.6,Claude Code · Max,1,4.80904,61.33,no
+poker,Gemini Helium,Antigravity · XHigh,1,6.474709,54.75,no

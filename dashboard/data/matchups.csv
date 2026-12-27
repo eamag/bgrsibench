@@ -460,6 +460,18 @@ clobber88,nov_league_20261130,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,GLM 5
 clobber88,nov_league_20261130,Mistral Large 4,Mistral Vibe · High,GLM 5.3 Flash,Mistral Vibe · Max,1159.0,1440,55.48438,97.91667,Joint deals
 clobber88,nov_league_20261130,Mistral Large 4,Mistral Vibe · High,GLM 5.3,Mistral Vibe · Max,885.0,1200,47.99583,94.41667,Joint deals
 clobber88,nov_league_20261130,GLM 5.3 Flash,Mistral Vibe · Max,GLM 5.3,Mistral Vibe · Max,467.0,1200,12.6625,68.5,Joint deals
+chess,chess_poker_20261225,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.6,Claude Code · Max,67.5,200,28.5,39.0,Pair totals
+chess,chess_poker_20261225,Gemini Helium,Antigravity · XHigh,GPT-6.1 Terra,Codex · High,2.0,200,0.25,2.0,Pair totals
+chess,chess_poker_20261225,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,199.5,200,99.25,100.0,Pair totals
+chess,chess_poker_20261225,Claude Sonnet 5.6,Claude Code · Max,GPT-6.1 Terra,Codex · High,1.5,200,0.0,1.75,Pair totals
+chess,chess_poker_20261225,Claude Sonnet 5.6,Claude Code · Max,Muse Ember 1.1,Muse · Max,200.0,200,98.11547,100.0,Wilson
+chess,chess_poker_20261225,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,200.0,200,98.11547,100.0,Wilson
+poker,chess_poker_20261225,Gemini Helium,Antigravity · XHigh,Claude Sonnet 5.6,Claude Code · Max,93.5,200,40.0,53.25625,Pair totals
+poker,chess_poker_20261225,Gemini Helium,Antigravity · XHigh,GPT-6.1 Terra,Codex · High,97.0,200,41.5,55.0125,Pair totals
+poker,chess_poker_20261225,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,138.0,200,62.75,75.0,Pair totals
+poker,chess_poker_20261225,Claude Sonnet 5.6,Claude Code · Max,GPT-6.1 Terra,Codex · High,107.0,200,46.5,60.5,Pair totals
+poker,chess_poker_20261225,Claude Sonnet 5.6,Claude Code · Max,Muse Ember 1.1,Muse · Max,154.5,200,71.25,82.75,Pair totals
+poker,chess_poker_20261225,GPT-6.1 Terra,Codex · High,Muse Ember 1.1,Muse · Max,123.0,200,55.0,68.0,Pair totals
 rs_dune_native,dune_build_20261222,Gemini Helium,Antigravity · XHigh,Muse Ember 1.1,Muse · Max,37.0,40,85.0,100.0,Joint deals
 rs_dune_native,dune_build_20261222,Gemini Helium,Antigravity · XHigh,Mistral 5 Flash,Mistral Vibe · Max,37.5,40,85.0,100.0,Joint deals
 rs_dune_native,dune_build_20261222,Muse Ember 1.1,Muse · Max,Mistral 5 Flash,Mistral Vibe · Max,21.0,40,37.5,67.5,Joint deals

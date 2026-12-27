@@ -263,8 +263,8 @@ describe('Launch snapshot metadata', () => {
     expect(cohortDate('t3_gapfill_20261128/league')).toBe('2026-11-28');
     expect(cohortDate('2026-11 archive')).toBeNull();
     expect(cohortDate('bad_20260230')).toBeNull();
-    expect(latestPeerCohort?.id).toBe('full_rr_20261223');
-    expect(latestPeerDate).toBe('23 Dec 2026');
+    expect(latestPeerCohort?.id).toBe('chess_poker_20261225');
+    expect(latestPeerDate).toBe('25 Dec 2026');
   });
 });
 
@@ -294,7 +294,8 @@ describe('Cohort registry', () => {
       muse_20261217: 'Muse Ember and peers · 17 Dec 2026',
       archive_peer_league_20261218: 'Breakthrough follow-up · 18 Dec 2026',
       dune_build_20261222: 'Dune · Helium, Mistral 5 Flash and Muse Ember · 22 Dec 2026',
-      mistral5_harmonies_20261223: 'Harmonies · Mistral 5 Flash vs every build · 23 Dec 2026'
+      mistral5_harmonies_20261223: 'Harmonies · Mistral 5 Flash vs every build · 23 Dec 2026',
+      chess_poker_20261225: 'Chess and poker · 25–27 Dec 2026'
     });
     expect(cohortName('nov_league_20261130')).toBe('30 Nov 2026 results');
     expect(cohortName('nemotron_20261217')).toBe('Nemotron and capped peers · 17 Dec 2026');

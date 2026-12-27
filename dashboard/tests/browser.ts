@@ -199,7 +199,7 @@ test('a model row opens its per-game results with peer points and intervals', as
     expect(points, cells.join(' ')).toBeLessThanOrEqual(matches);
     expect(pct, cells.join(' ')).toBeCloseTo((100 * points) / matches, 0);
   }
-  await expect(gameRows.first().locator('.bounds')).toHaveText('No interval');
+  await expect(gameRows.first().locator('.bounds')).toHaveCount(0);
   await expect(gameRows.first().locator('.screen-reader')).toHaveCount(0);
 });
 
@@ -270,7 +270,7 @@ test('scored results stay separate from pending comparisons', async ({ page }) =
   await expect(page.getByRole('heading', { name: 'Archived, awaiting evaluation' })).toHaveCount(0);
   await expect(
     page.getByRole('table', { name: 'Gemini Helium results by game' }).locator('tbody tr')
-  ).toHaveCount(7);
+  ).toHaveCount(9);
   await open(page, '/games/backgammon');
   await expect(page.locator('.pending-note')).toHaveCount(0);
   await expect(
@@ -281,6 +281,7 @@ test('scored results stay separate from pending comparisons', async ({ page }) =
 
 test('game results show one table per game with no comparison dropdown', async ({ page }) => {
   await open(page, '/games');
+  await expect(page.locator('ol[aria-label="Games"] > li').first()).toContainText('Chess');
   await expect(page.getByText('Partial', { exact: true })).toHaveCount(0);
   await expect(page.getByText('Unscored', { exact: true })).toHaveCount(0);
   await expect(page.locator('#earlier')).toHaveCount(0);
@@ -357,7 +358,7 @@ test('a game page carries its settings and instructions in the HTML and as Markd
     'href="/games/chess.md"',
     '200 ms per move',
     'python -m arena check',
-    'No bot has been scored on this game yet.'
+    'Stockfish 15.1'
   ])
     expect(html).toContain(text);
   expect((await request.get('/og/chess.jpg')).headers()['content-type']).toContain('image/jpeg');

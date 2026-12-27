@@ -190,6 +190,12 @@
         Helium.
       </p>
     {/if}
+    {#if entry.id === 'chess'}
+      <p class="note">
+        GPT-6.1 Terra built its bot on Stockfish 15.1, an existing engine, which the task allows.
+        The other three models describe their engines as their own work.
+      </p>
+    {/if}
     {#if current.field.length}
       <ScoreTable scores={current} />
     {:else}

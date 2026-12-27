@@ -346,6 +346,10 @@ Can’t Stop (OpenSpiel),os_cantstop,Hy4 Flash,OpenCode · High,full_rr_20261223
 Can’t Stop (OpenSpiel),os_cantstop,GPT-6.1 Terra,Codex · High,full_rr_20261223,Peer scores,Match points,47.5,40.83333,54.16667,Joint deals,114.0,240,1,0
 Can’t Stop (OpenSpiel),os_cantstop,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,37.0833,30.0,44.16667,Joint deals,89.0,240,1,0
 Can’t Stop (OpenSpiel),os_cantstop,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,30.4167,23.75,37.08333,Joint deals,73.0,240,1,0
+Chess,chess,GPT-6.1 Terra,Codex · High,chess_poker_20261225,Peer scores,Match points,99.4167,98.91667,99.83333,Pair totals,596.5,600,1,0
+Chess,chess,Claude Sonnet 5.6,Claude Code · Max,chess_poker_20261225,Peer scores,Match points,55.6667,53.91667,57.41667,Pair totals,334.0,600,1,0
+Chess,chess,Gemini Helium,Antigravity · XHigh,chess_poker_20261225,Peer scores,Match points,44.8333,43.08333,46.58333,Pair totals,269.0,600,1,0
+Chess,chess,Muse Ember 1.1,Muse · Max,chess_poker_20261225,Peer scores,Match points,0.0833,0.0,0.25,Pair totals,0.5,600,1,0
 Clobber 8×8,clobber88,Gemini Helium,Antigravity · XHigh,full_rr_20261223,Peer scores,Match points,99.4792,98.26389,100.0,Joint deals,573.0,576,1,1
 Clobber 8×8,clobber88,Muse Ember 1.1,Muse · Max,full_rr_20261223,Peer scores,Match points,81.2802,64.48822,94.92754,Joint deals,1346.0,1656,3,0
 Clobber 8×8,clobber88,GPT-6.1 Terra,Codex · High,full_rr_20261223,Peer scores,Match points,72.1014,53.44203,85.20682,Joint deals,1194.0,1656,3,0
@@ -409,3 +413,7 @@ Havannah 6,havannah6,Hy4 Flash,OpenCode · High,full_rr_20261223,Peer scores,Mat
 Havannah 6,havannah6,Mistral Large 4,Mistral Vibe · High,full_rr_20261223,Peer scores,Match points,21.7857,17.85268,26.60714,Joint deals,122.0,560,1,0
 Havannah 6,havannah6,GLM 5.3,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,21.4286,16.25,27.32143,Joint deals,120.0,560,1,0
 Havannah 6,havannah6,DeepSeek V4.1 Flash 1017,Mistral Vibe · Max,full_rr_20261223,Peer scores,Match points,0.1786,0.0,0.53571,Joint deals,1.0,560,1,0
+Poker (No-Limit Hold'em),poker,Claude Sonnet 5.6,Claude Code · Max,chess_poker_20261225,Peer scores,Match points,61.3333,57.41667,64.91667,Pair totals,368.0,600,1,0
+Poker (No-Limit Hold'em),poker,Gemini Helium,Antigravity · XHigh,chess_poker_20261225,Peer scores,Match points,54.75,50.75,58.58333,Pair totals,328.5,600,1,0
+Poker (No-Limit Hold'em),poker,GPT-6.1 Terra,Codex · High,chess_poker_20261225,Peer scores,Match points,53.1667,49.33333,57.16667,Pair totals,319.0,600,1,0
+Poker (No-Limit Hold'em),poker,Muse Ember 1.1,Muse · Max,chess_poker_20261225,Peer scores,Match points,30.75,27.0,34.41667,Pair totals,184.5,600,1,0

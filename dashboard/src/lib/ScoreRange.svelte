@@ -13,7 +13,7 @@
   } = $props();
 </script>
 
-<span class="range num">
+<span class="range num" class:plain={!interval && !fallback}>
   <strong>{score.toFixed(1)}{percent ? '%' : ''}</strong>
   <span class="axis" aria-hidden="true">
     {#if interval}
@@ -25,15 +25,15 @@
     {/if}
     <span class="point" style:left={score + '%'}></span>
   </span>
-  <span class="bounds">
-    {#if interval}
+  {#if interval}
+    <span class="bounds">
       <span class="screen-reader">95% confidence interval </span>{interval[0].toFixed(
         1
       )}–{interval[1].toFixed(1)}{percent ? '%' : ''}
-    {:else}
-      {fallback}
-    {/if}
-  </span>
+    </span>
+  {:else if fallback}
+    <span class="bounds">{fallback}</span>
+  {/if}
 </span>
 
 <style>
@@ -44,6 +44,9 @@
     gap: 14px;
     width: 100%;
     line-height: 1.35;
+  }
+  .plain {
+    grid-template-columns: 3.6em minmax(48px, 1fr);
   }
   strong {
     font-size: 15px;

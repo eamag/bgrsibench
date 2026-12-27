@@ -4,7 +4,7 @@
   import type { CombinedModel } from './combined.ts';
   import { hasHarmoniesPort } from './localPractice.ts';
   import { number, ports } from './data.ts';
-  import { pending, soleOpponent } from './scores.ts';
+  import { combined, currentGames, pending, soleOpponent } from './scores.ts';
   import GameMark from './GameMark.svelte';
   import ModelMark from './ModelMark.svelte';
   import ScoreRange from './ScoreRange.svelte';
@@ -26,6 +26,8 @@
       active = false;
     };
   });
+  // Same names as the games page. Retired rulesets keep their own.
+  const titles = new Map(currentGames.map((g) => [g.id, g.title]));
   const pendingGames = $derived(pending.filter((p) => p.model === m.name));
 </script>
 
@@ -56,8 +58,7 @@
       {#if m.score !== null}
         {#if m.place}
           {m.tied ? 'Tied for place' : 'Ranked'}
-          {m.place}
-          {#if !setup}out of the combined model field{/if}
+          {m.place}{setup ? '.' : ` of ${combined.models.filter((x) => x.place).length} models.`}
         {:else}
           Unranked: one peer game{setup ? '' : ' for this setup'}.
         {/if}
@@ -75,7 +76,7 @@
       <dt>{setup ? 'Setup' : 'Model'} score</dt>
       <dd>
         {#if m.score !== null}
-          {m.score.toFixed(1)}<span> / 100</span>
+          {m.score.toFixed(1)}<span>&nbsp;/ 100</span>
         {:else}
           —
         {/if}
@@ -127,9 +128,7 @@
       <div class="section-title">
         <div>
           <h2>Games behind this score</h2>
-          <p>
-            One canonical result set per game. Open a game to see the full field and 95% intervals.
-          </p>
+          <p>One result per game. Open a game to see every opponent and the 95% intervals.</p>
         </div>
       </div>
       <div class="panel">
@@ -150,7 +149,7 @@
                 <td>
                   <a class="game-link row" href={link}>
                     <GameMark id={game.game} />
-                    <b>{game.name}</b>
+                    <b>{titles.get(game.game) ?? game.name}</b>
                     <ArrowUpRight size={15} />
                   </a>
                 </td>
@@ -166,7 +165,7 @@
                   />
                 </td>
                 <td class="score">
-                  <ScoreRange score={game.pct} interval={null} fallback="No interval" percent />
+                  <ScoreRange score={game.pct} interval={null} fallback="" percent />
                 </td>
                 <td class="right">{number(game.matches)}</td>
                 <td class="right">{number(game.points)}</td>

@@ -35,6 +35,8 @@
       <p>
         A live benchmark asking whether AI can build other models that play board games — new games
         every month, fixed budgets, and verifiable traces.
+      </p>
+      <p>
         <a class="text-link" href="/build/backgammon">Try your agent</a> ·
         <a class="text-link" href="/play">Play a bot</a> ·
         <a class="text-link" href="/methodology">How it works</a>
