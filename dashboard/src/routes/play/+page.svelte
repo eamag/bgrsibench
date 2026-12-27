@@ -25,13 +25,16 @@
   const games = [
     { id: 'harmonies', name: 'Harmonies' },
     { id: 'backgammon', name: 'Backgammon' },
-    { id: 'dune', name: 'Dune: Imperium' }
+    { id: 'dune', name: 'Dune: Imperium' },
+    { id: 'poker', name: 'Poker' }
   ];
   const game = $derived(games.find((g) => g.id === view.params.get('game')) ?? games[0]);
   const bgg = $derived(challenges.find((c) => c.key === game.id)?.bgg ?? null);
   const harmonies = $derived(game.id === 'harmonies');
   const nard = $derived(game.id === 'backgammon');
   const dune = $derived(game.id === 'dune');
+  const poker = $derived(game.id === 'poker');
+  const standings = $derived(challenges.find((c) => c.key === game.id)?.id ?? game.id);
   const seat = $derived(view.params.get('seat') === '2' ? 2 : 1);
   let available = $state<string[]>([]);
   let local = $state<Opponent[]>([]);
@@ -52,64 +55,77 @@
 
   type Choice = { id: string; name: string; style: string; slug?: string };
   const choices = $derived<Choice[]>(
-    nard
+    poker
       ? [
-          ...local.map(({ id, name }) => ({
-            id,
-            name,
-            slug: id,
+          {
+            id: 'claude-sonnet-5-6',
+            name: 'Claude Sonnet 5.6',
+            slug: 'claude-sonnet-5-6',
             style:
-              id === 'helium'
-                ? 'Looks ahead at all 21 possible dice rolls for the opponent.'
-                : 'Uses a trained network to evaluate each legal position.'
-          })),
-          {
-            id: 'wildbg',
-            name: 'WildBG',
-            style: 'Full game with hints, move analysis and the doubling cube.'
-          },
-          {
-            id: 'mistral',
-            name: 'Mistral 5 Flash',
-            style: 'A WASM bot written by Mistral 5 Flash.'
-          },
-          {
-            id: 'racer',
-            name: 'Racer',
-            style: 'A simpler opponent that races home and avoids exposed checkers.'
+              'Learned a strategy by playing itself, and works out the last betting round as it plays.'
           }
         ]
-      : [
-          ...ports.filter((p) => available.includes(p.id)),
-          {
-            id: 'smart',
-            name: 'Smart',
-            style: 'A built-in opponent that balances terrain and habitats.'
-          },
-          {
-            id: 'mistral-5-flash',
-            name: 'Mistral 5 Flash',
-            style: 'A WASM bot written by Mistral 5 Flash.'
-          },
-          {
-            id: 'mcts',
-            name: 'MCTS',
-            style: 'Simulates possible turns before choosing a move.'
-          },
-          { id: 'greedy', name: 'Greedy', style: 'Goes for immediate points.' }
-        ]
+      : nard
+        ? [
+            ...local.map(({ id, name }) => ({
+              id,
+              name,
+              slug: id,
+              style:
+                id === 'helium'
+                  ? 'Looks ahead at all 21 possible dice rolls for the opponent.'
+                  : 'Uses a trained network to evaluate each legal position.'
+            })),
+            {
+              id: 'wildbg',
+              name: 'WildBG',
+              style: 'Full game with hints, move analysis and the doubling cube.'
+            },
+            {
+              id: 'mistral',
+              name: 'Mistral 5 Flash',
+              style: 'A WASM bot written by Mistral 5 Flash.'
+            },
+            {
+              id: 'racer',
+              name: 'Racer',
+              style: 'A simpler opponent that races home and avoids exposed checkers.'
+            }
+          ]
+        : [
+            ...ports.filter((p) => available.includes(p.id)),
+            {
+              id: 'smart',
+              name: 'Smart',
+              style: 'A built-in opponent that balances terrain and habitats.'
+            },
+            {
+              id: 'mistral-5-flash',
+              name: 'Mistral 5 Flash',
+              style: 'A WASM bot written by Mistral 5 Flash.'
+            },
+            {
+              id: 'mcts',
+              name: 'MCTS',
+              style: 'Simulates possible turns before choosing a move.'
+            },
+            { id: 'greedy', name: 'Greedy', style: 'Goes for immediate points.' }
+          ]
   );
   const requestedModel = $derived(view.params.get('model'));
   const matched = $derived(choices.find((b) => (b.slug ?? b.id) === requestedModel));
   const selected = $derived(matched ?? (requestedModel ? null : choices[0]));
   const unavailable = $derived(ready && !dune && !!requestedModel && !matched);
   const link = $derived(
-    nard
-      ? '/play/backgammon?bot=' + (selected?.id ?? '')
-      : '/play/harmonies?bot=' + (selected?.id ?? '') + '&seat=' + seat + '&autostart=1'
+    poker
+      ? '/play/poker'
+      : nard
+        ? '/play/backgammon?bot=' + (selected?.id ?? '')
+        : '/play/harmonies?bot=' + (selected?.id ?? '') + '&seat=' + seat + '&autostart=1'
   );
   const details = $derived.by(() => {
     if (!selected) return '';
+    if (poker) return 'Heads-up no-limit Texas Hold’em over 50 hands.';
     if (nard) {
       return selected?.id === 'wildbg'
         ? 'Switch between money play and one-point games at the table.'
@@ -123,7 +139,7 @@
 
 <Seo
   title="Play board game bots in your browser · BoardGameRSIBench"
-  description="Play Backgammon, Harmonies or Dune: Imperium against bots built by AI coding agents, right in your browser."
+  description="Play Backgammon, Harmonies, Dune: Imperium or Poker against bots built by AI coding agents, right in your browser."
 />
 
 <div class="wrap page lobby">
@@ -220,7 +236,7 @@
         {/if}
       {/if}
       <nav aria-label={game.name + ' resources'}>
-        {#if !dune}
+        {#if harmonies || nard}
           <a href={nard ? '/play/backgammon?bot=pvp' : '/play/harmonies'}>
             <Users size={16} />{nard
               ? 'Pass and play'
@@ -232,7 +248,7 @@
             <GraduationCap size={17} />Interactive tutorial<ChevronRight size={15} />
           </a>
         {/if}
-        {#if !nard}
+        {#if harmonies || dune}
           <a href={'/play/' + game.id + '/strategy'}>
             <BookOpen size={16} />Strategy guide<ChevronRight size={15} />
           </a>
@@ -242,15 +258,9 @@
             <CodeXml size={16} />Build a bot<ChevronRight size={15} />
           </a>
         {/if}
-        {#if harmonies}
-          <a href="/games/rs_harmonies">
-            <ChartNoAxesColumn size={16} />Benchmark standings<ChevronRight size={15} />
-          </a>
-        {:else}
-          <a href={nard ? '/games/backgammon' : '/games/rs_dune_native'}>
-            <ChartNoAxesColumn size={16} />Benchmark standings<ChevronRight size={15} />
-          </a>
-        {/if}
+        <a href={'/games/' + standings}>
+          <ChartNoAxesColumn size={16} />Benchmark standings<ChevronRight size={15} />
+        </a>
       </nav>
     </div>
   </section>
@@ -262,7 +272,7 @@
   }
   .games {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px;
     margin-bottom: 24px;
   }
@@ -314,6 +324,9 @@
   }
   .dune {
     background: light-dark(#fff0d7, #3a2c17);
+  }
+  .poker {
+    background: light-dark(#e3f3e6, #1b3324);
   }
   .games button:hover,
   .choice:hover {
@@ -441,6 +454,7 @@
   }
   @media (max-width: 790px) {
     .games {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 9px;
       margin-bottom: 16px;
     }

@@ -426,7 +426,7 @@ test('play and build links expose every shared challenge', async ({ page, isMobi
     await expect(page.locator('aside')).toContainText(game.moveMs + ' ms per move');
     await expect(page.locator('aside')).toContainText('60 min');
     await expect(page.locator('aside')).toContainText('20 MiB');
-    if (['harmonies', 'backgammon', 'dune'].includes(game.key))
+    if (['harmonies', 'backgammon', 'dune', 'poker'].includes(game.key))
       await expect(page.locator('aside .board svg')).toHaveCount(1);
     else await expect(page.locator('aside .board')).toHaveCount(0);
     const play = page.locator('aside a[href^="/play?game="]');
@@ -545,6 +545,27 @@ test('unavailable opponents and public play links are explicit', async ({ page }
   await fits(page);
 });
 
+test('a hand of poker can be played against the bot', async ({ page }) => {
+  await open(page, '/play?game=poker');
+  await page.getByRole('link', { name: 'Start match' }).click();
+  const status = page.locator('[role=status][data-status]');
+  await expect(page.getByRole('group', { name: 'Your cards' }).getByRole('img')).toHaveCount(2);
+  await expect(page.getByTestId('table').getByLabel('Hidden card')).toHaveCount(2);
+  const next = page.getByRole('button', { name: 'Next hand' });
+  for (let move = 0; move < 30; move++) {
+    await expect(status).toHaveAttribute('data-status', 'ready', { timeout: 30000 });
+    if (await next.isVisible()) break;
+    await page.getByRole('button', { name: /^(Check|Call \d+)$/ }).click();
+  }
+  await expect(status).toContainText(/You (win|lose) \d+ chips?|Split pot/);
+  await page.getByRole('checkbox', { name: /^Show the bot/ }).check();
+  await expect(page.getByTestId('table').getByLabel('Hidden card')).toHaveCount(0);
+  await next.click();
+  await expect(page.getByTestId('table')).toContainText('Hand 2 of 50');
+  await expect(page.getByTestId('table').getByLabel('Hidden card')).toHaveCount(2);
+  await fits(page);
+});
+
 // Every WASM binary the public site may ship, pinned by content.
 const PUBLIC_WASM: [RegExp, string][] = [
   [
@@ -562,6 +583,14 @@ const PUBLIC_WASM: [RegExp, string][] = [
   [
     /^_app\/immutable\/assets\/dune_engine\.[\w-]+\.wasm$/,
     '4e9377ce8576d294784ecb44045decc174e28b964904b712750643649edda5d5'
+  ],
+  [
+    /^_app\/immutable\/assets\/poker_engine\.[\w-]+\.wasm$/,
+    '3adbc369153c556f49b4933ae774b76767f308e4916315ccdf86cbfb9b6ba0b3'
+  ],
+  [
+    /^play\/bots\/sonnet\/poker\.wasm$/,
+    'b73737e9fdf9bb565c739837023a4cbff2b007ddffdea77e4fe258aba47494bb'
   ],
   [
     /^play\/bots\/mistral\/backgammon\.wasm$/,
@@ -705,6 +734,7 @@ test('main views meet accessibility checks and fit on small screens @audit', asy
       '/play',
       '/play/dune',
       '/play/dune/strategy',
+      '/play/poker',
       '/build',
       '/methodology',
       '/build?game=harmonies'

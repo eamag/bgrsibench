@@ -68,5 +68,26 @@
     <path d="M0 78Q35 39 88 65L130 90V100H0Z" fill="#d58149" />
     <path d="M0 100Q14 92 48 82T130 54V100Z" fill="#ae5438" />
     <path d="M6 100Q73 64 130 89V100Z" fill="#f5bd73" />
+  {:else if game === 'poker'}
+    <ellipse cx="65" cy="62" rx="60" ry="34" fill="#14633f" />
+    <ellipse cx="65" cy="57" rx="60" ry="34" fill="#2f9566" />
+    <ellipse cx="65" cy="57" rx="51" ry="27" fill="none" stroke="#ffffff59" stroke-width="1.5" />
+    <g transform="rotate(-12 50 46)">
+      <rect x="33" y="22" width="33" height="47" rx="4" fill="#fff" stroke="#12543a" />
+      <path
+        d="M49.500 33c5 6 10 9 10 14a5 5 0 0 1-8.500 3.500l1.500 6h-6l1.500-6A5 5 0 0 1 39.500 47c0-5 5-8 10-14Z"
+        fill="#22223a"
+      />
+    </g>
+    <g transform="rotate(11 80 46)">
+      <rect x="64" y="22" width="33" height="47" rx="4" fill="#fff" stroke="#12543a" />
+      <path
+        d="M80.500 57C73 50 70 46 70 41.500a5.200 5.200 0 0 1 10.500-1.500A5.200 5.200 0 0 1 91 41.500C91 46 88 50 80.500 57Z"
+        fill="#d23c4b"
+      />
+    </g>
+    {#each [[101, 76], [101, 71], [101, 66]] as [x, y]}
+      <ellipse cx={x} cy={y} rx="11" ry="5.500" fill="#f0bf6e" stroke="#a7692b" />
+    {/each}
   {/if}
 </svg>

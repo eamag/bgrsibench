@@ -15,6 +15,7 @@ export function GET() {
     '/play/harmonies/strategy',
     '/play/dune',
     '/play/dune/strategy',
+    '/play/poker',
     ...currentGames.map((g) => '/games/' + g.id),
     ...games.map((g) => '/build/' + g.key),
     ...new Set([...combined.models, ...setups.models].map((m) => '/models/' + m.slug))

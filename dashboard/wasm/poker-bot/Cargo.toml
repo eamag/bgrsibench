@@ -1,0 +1,26 @@
+# Browser build of Claude Sonnet 5.6's benchmark poker bot for /play/poker.
+# Rebuild with ./build.sh; the output is committed at static/play/bots/sonnet/poker.wasm.
+[package]
+name = "poker_bot_web"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+arena-sdk = { path = "../../../submissions/wasm_sdk" }
+benchgame = { path = "../../../benchmark/rust_games/benchgame" }
+poker = { path = "../../../benchmark/rust_games/poker" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[workspace]

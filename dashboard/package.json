@@ -9,7 +9,7 @@
     "build": "bun run data && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "check": "bun run data && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-    "test": "bun run data && bun test tests/data.test.ts src/lib/games/backgammon src/lib/games/dune",
+    "test": "bun run data && bun test tests/data.test.ts src/lib/games/backgammon src/lib/games/dune src/lib/games/poker",
     "test:browser": "bun run build && playwright test",
     "test:practice": "PRACTICE=1 playwright test",
     "format": "prettier --write .",
