@@ -21,7 +21,7 @@ This plays both seats without invoking an AI model. The [Bot API](gameapi/BOT_AP
 
 This prints the launch command. To also prepare a task and starter without calling a model, add `--runs-dir runs/preview` and inspect the generated `TASK.md`. Removing `--dry-run` launches your configured CLI and can consume model credits. The current [default budget](config.toml) is one hour, [six CPU cores and 16 GB RAM](common/resource_caps.toml), with Metal available. Token usage is metered. Install any optional training libraries in the benchmark environment first. [run_matrix.py](devrun/run_matrix.py) runs multiple builds from [an agent list](devrun/agents.example.toml).
 
-Add `--wasm` to also require a WASM bot in the [arena format](arena/README.md), which can be submitted and played in a browser (every game except the TabletopGames ones). It needs Rust with the `wasm32-unknown-unknown` target; the build ends up in the workspace under `wasm/agent/<game>/bot/`.
+The scored bot is a WASM module in the [arena format](arena/README.md), so every new bot can be played in a browser. This needs Rust with the `wasm32-unknown-unknown` target; the bot is in the workspace under `wasm/agent/<game>/bot/`. Games missing from `submissions/games.toml` (the TabletopGames ones and Can't Stop) stay Python, because the arena does not support them. `--no-wasm` builds a Python bot for the other games too. Do not mix the two kinds in one league: their compute and memory limits differ.
 
 Keep local workspaces in `runs/`. The referee generates a local seed key on first use in `~/.config/boardgamersibench/seed.key`. Preserve the same key, match settings, builds and engine versions to repeat a schedule. Keep the key and per-run files private.
 

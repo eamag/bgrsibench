@@ -96,6 +96,7 @@ class MatrixRunner:
         unsafe_no_sandbox: bool = False,
         isolation: str | None = None,
         no_gpu: bool = False,
+        no_wasm: bool = False,
         no_score: bool = False,
         fake_cmd: str | None = None,
         fake_cmds_map: dict[str, str] | None = None,
@@ -118,6 +119,7 @@ class MatrixRunner:
         self.unsafe_no_sandbox = unsafe_no_sandbox
         self.isolation = isolation
         self.no_gpu = no_gpu
+        self.no_wasm = no_wasm
         self.no_score = no_score
         self.fake_cmd = fake_cmd
         self.fake_cmds_map = fake_cmds_map or {}
@@ -334,6 +336,8 @@ class MatrixRunner:
             cmd.extend(self._isolation_args())
             if self.no_gpu:
                 cmd.append("--no-gpu")
+            if self.no_wasm:
+                cmd.append("--no-wasm")
             if self.token_cap_usd is not None:
                 cmd.extend(["--token-cap-usd", str(self.token_cap_usd)])
             if self.cpu_seconds is not None:
@@ -587,6 +591,11 @@ def main() -> int:
         help="Deprecated alias of --unsafe-no-sandbox",
     )
     parser.add_argument(
+        "--no-wasm",
+        action="store_true",
+        help="Build Python bots instead of WASM bots (forwarded to run_dev.py)",
+    )
+    parser.add_argument(
         "--no-gpu",
         action="store_true",
         help="Deny every run's sandboxed agent GPU (Metal) access",
@@ -683,6 +692,7 @@ def main() -> int:
         unsafe_no_sandbox=unsafe_no_sandbox,
         isolation=args.isolation,
         no_gpu=args.no_gpu,
+        no_wasm=args.no_wasm,
         no_score=args.no_score,
         fake_cmd=args.fake_cmd,
         fake_cmds_map=fake_cmds_map,

@@ -114,6 +114,16 @@ done || exit 1
 # --- build ----------------------------------------------------------------------------------------------------
 command -v cargo >/dev/null 2>&1 || fail "cargo is not installed"
 libdir=$(rustc --print sysroot)/lib/rustlib/wasm32-unknown-unknown/lib
+if [ ! -d "$libdir" ]; then
+    # Homebrew's rustc comes without this target and often precedes rustup's on PATH: use a rustup toolchain.
+    for tc in "${RUSTUP_HOME:-${HOME:-}/.rustup}"/toolchains/stable* "${RUSTUP_HOME:-${HOME:-}/.rustup}"/toolchains/*; do
+        [ -d "$tc/lib/rustlib/wasm32-unknown-unknown/lib" ] && [ -x "$tc/bin/cargo" ] || continue
+        PATH="$tc/bin:$PATH"
+        export PATH
+        libdir="$tc/lib/rustlib/wasm32-unknown-unknown/lib"
+        break
+    done
+fi
 [ -d "$libdir" ] || fail "the wasm32-unknown-unknown target is not installed (rustup target add wasm32-unknown-unknown)"
 
 build="$dir/target/arena"

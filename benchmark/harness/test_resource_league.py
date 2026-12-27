@@ -86,6 +86,18 @@ class ResourceLeagueTests(unittest.TestCase):
         self.assertEqual(entry["budget_used"]["wall_s"], 56.0)
         self.assertEqual(entry["budget"]["resource_accounting"], "v7.3")
 
+    def test_wasm_run_enters_its_module_and_never_bot_py(self):
+        self.run["deliverable"] = "wasm"
+        self.assertEqual(self.select("resources"), [])
+        module = self.attempt / "wasm/agent/breakthrough5/bot/dist/bot.wasm"
+        module.parent.mkdir(parents=True)
+        module.write_bytes(b"wasm")
+        entry = self.select("resources")[0]
+        self.assertEqual(entry["path"], str(module.resolve()))
+        self.assertEqual(
+            list(entry["files_sha256"]), ["wasm/agent/breakthrough5/bot/dist/bot.wasm"]
+        )
+
     def test_old_external_sidecar_is_rejected_only_in_explicit_modes(self):
         self.run["local_model_guard"]["owned_by_runner"] = False
         del self.run["local_model_guard"]["cpu_s_exact"]

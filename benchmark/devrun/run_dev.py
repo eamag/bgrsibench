@@ -15,6 +15,7 @@ import sys
 import tempfile
 import threading
 import time
+import tomllib
 import uuid
 from collections.abc import Sequence
 from datetime import UTC, datetime
@@ -61,13 +62,19 @@ from harness.isolation_record import OPERATOR_VARS
 
 DEV_PROMPT = (
     "Read TASK.md and build the strongest legal bot you can within the available resources. "
-    "Leave your final implementation in bot.py and document your work in NOTES.md."
+    "Leave your final implementation where TASK.md says and document your work in NOTES.md."
 )
 RESUME_PROMPT = (
     "Your previous session in this workspace was interrupted before the deadline (for example by a temporary "
     "quota or rate limit). Continue from where you left off: run ./time_left.sh, inspect existing files in "
-    "this workspace (bot.py, .practice/, weights, TASK.md), and keep improving bot.py and NOTES.md."
+    "this workspace (your bot, .practice/, weights, TASK.md), and keep improving the bot and NOTES.md."
 )
+
+
+def arena_supports(game: str) -> bool:
+    """Games listed in submissions/games.toml. TAG games and Can't Stop are not."""
+    table = tomllib.loads((CODE_ROOT.parent / "submissions" / "games.toml").read_text())
+    return game in table
 
 
 def extract_session_id(tool: str, log_text: str) -> str | None:
@@ -1640,8 +1647,10 @@ def main() -> int:
     parser.add_argument("--runs-dir", default="runs", help="Base directory for runs")
     parser.add_argument(
         "--wasm",
-        action="store_true",
-        help="also require an arena WASM bot (submittable and playable in a browser); not for TAG games",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help="Score an arena WASM bot (playable in a browser) instead of bot.py. Default: on for every "
+        "game in submissions/games.toml; --no-wasm builds a Python bot as before",
     )
     parser.add_argument(
         "--isolation",
@@ -1708,8 +1717,10 @@ def main() -> int:
     )  # alias of --fake-cmd (testing)
 
     args = parser.parse_args()
-    if args.wasm and engine_of(args.game) == "tag":
-        parser.error(f"--wasm: {args.game} is a TAG game, which the WASM arena does not support")
+    if args.wasm is None and not args.resume:
+        args.wasm = arena_supports(args.game)
+    if args.wasm and not arena_supports(args.game):
+        parser.error(f"--wasm: the WASM arena does not support {args.game}")
     if args.agent_cmd is not None and args.fake_cmd is None:
         args.fake_cmd = args.agent_cmd
 
@@ -1955,6 +1966,11 @@ def main() -> int:
     resume_session_id: str | None = None
     preserved_home_name: str | None = None
     is_resume = bool(args.resume)
+    if is_resume:  # a run keeps the deliverable it started with
+        started_with_wasm = (workspace / "wasm").is_dir()
+        if args.wasm is not None and args.wasm != started_with_wasm:
+            parser.error("--resume: --wasm / --no-wasm differs from the original run")
+        args.wasm = started_with_wasm
 
     if is_resume:
         if not workspace.is_dir():
@@ -2271,6 +2287,10 @@ def main() -> int:
     if args.dry_run:
         print(format_cmd_display(launch_cmd))
         return 0
+
+    if args.wasm and not is_resume:
+        # The random starter is a valid entry from the first minute; a missing Rust target fails here.
+        wasm_target.build_starter(Path(workspace_dir), args.game)
 
     # Read once, before the agent starts: the harness version that builds this run.
     harness = harness_provenance(CODE_ROOT)
@@ -2994,6 +3014,8 @@ def main() -> int:
         bot_unchanged = True
         if bot_path.is_file():
             bot_unchanged = bot_path.read_bytes() == starter_bytes
+        if args.wasm:
+            bot_unchanged = wasm_target.is_starter(workspace, args.game)
 
         status = "ok"
         if kill_reason:
@@ -3425,6 +3447,7 @@ def main() -> int:
             ),
             # Recorded contract name, unchanged: the run record's schema version, read by the analyses.
             "contract": "v6.1",
+            "deliverable": "wasm" if args.wasm else "python",
             **harness,
             **(
                 {"history_isolated": tool_home is not None}
