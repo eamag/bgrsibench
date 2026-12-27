@@ -320,6 +320,24 @@ def _evaluate_attempt(
         "status": status,
         "files_sha256": prov["files_sha256"],
     }
+    if run_data.get("deliverable") == "wasm":
+        # Only the module plays. bot.py is practice material and never runs in a league.
+        game = str(run_data.get("game"))
+        module = att_dir / "wasm" / "agent" / game / "bot" / "dist" / "bot.wasm"
+        if not module.is_file():
+            print(f"warning: {sub_id} has no WASM bot: {module}", file=sys.stderr)
+            return None
+        files = {
+            str(module.relative_to(att_dir)): hashlib.sha256(
+                module.read_bytes()
+            ).hexdigest()
+        }
+        sub_dict.update(
+            path=str(module.resolve()),
+            files_sha256=files,
+            build_sha256=build_sha256(files),
+            deliverable="wasm",
+        )
     hf_meta = _read_hf_manifest(att_dir)
     if hf_meta is not None:
         sub_dict["hf"] = hf_meta

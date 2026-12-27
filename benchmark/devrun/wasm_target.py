@@ -1,14 +1,17 @@
-"""`run_dev.py --wasm`: also require an arena WASM bot, the format that can be submitted and played in a browser."""
+"""`run_dev.py --wasm` (the default): the scored bot is an arena WASM module, which also plays in a browser."""
 
 from __future__ import annotations
 
 import json
 import os
 import random
+import subprocess
 from pathlib import Path
 
 from arena import play
+from arena.__main__ import SKELETON
 from arena.__main__ import new as arena_new
+from arena.check import BUILD_SCRIPT
 
 BENCHMARK = Path(__file__).resolve().parents[1]
 
@@ -61,6 +64,21 @@ def prepare(workspace: Path, game: str) -> None:
     """Fresh workspace: the bot skeleton plus sample observations."""
     arena_new(game, "agent", "bot", root=workspace / "wasm")
     (workspace / "wasm" / "observation_samples.txt").write_text(_samples(game))
+
+
+def build_starter(workspace: Path, game: str) -> None:
+    done = subprocess.run(
+        ["sh", str(BUILD_SCRIPT), str(bot_dir(workspace, game))],
+        capture_output=True,
+        text=True,
+    )
+    if done.returncode:
+        raise SystemExit(f"--wasm: the starter bot does not build\n{done.stderr[-2000:]}")
+
+
+def is_starter(workspace: Path, game: str) -> bool:
+    source = bot_dir(workspace, game) / "src" / "lib.rs"
+    return source.is_file() and source.read_text(encoding="utf-8") == SKELETON
 
 
 def read_paths(repo_root: Path, game: str) -> list[Path]:
