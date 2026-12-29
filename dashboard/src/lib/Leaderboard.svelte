@@ -11,6 +11,7 @@
   } from '@lucide/svelte';
   import { combined, effortLink, hasEffort, soleOpponent } from './scores.ts';
   import type { CombinedModel } from './combined.ts';
+  import { models as directed, type DirectedModel } from './directions.ts';
   import { viewState } from './view.svelte.ts';
   import CostChart from './CostChart.svelte';
   import ModelMark from './ModelMark.svelte';
@@ -45,6 +46,25 @@
     })
   );
 
+  // Rows with directions have no rank, but they follow the current sort order.
+  type Line = { model: CombinedModel } | { directed: DirectedModel };
+  function comesBefore(d: DirectedModel, m: CombinedModel) {
+    if (by === 'score' && !m.place) return true;
+    const diff =
+      by === 'name'
+        ? d.name.localeCompare(String(sortValue(m)), 'en')
+        : (by === 'games' ? d.results.length : d.score) - Number(sortValue(m));
+    return ascending ? diff < 0 : diff > 0;
+  }
+  const lines = $derived.by(() => {
+    const all: Line[] = rows.map((model) => ({ model }));
+    for (const d of directed) {
+      const at = all.findIndex((line) => 'model' in line && comesBefore(d, line.model));
+      all.splice(at < 0 ? all.length : at, 0, { directed: d });
+    }
+    return all;
+  });
+
   function sort(key: Key) {
     const asc = by === key ? !ascending : key === 'name';
     view.update({ sort: key === 'score' ? null : key, order: asc ? 'asc' : null }, 'leaderboard');
@@ -61,6 +81,25 @@
       {#if ascending}<ArrowUp size={15} />{:else}<ArrowDown size={15} />{/if}
     {:else}<span class="sort"><ArrowUpDown size={13} /></span>{/if}
   </button>
+{/snippet}
+{#snippet companion(d: DirectedModel)}
+  <tr class="unranked companion">
+    <td class="rank" aria-label="Not ranked, built with extra help">—</td>
+    <td class="name">
+      <div class="identity">
+        <ModelMark name={d.model} size={24} />
+        <div>
+          <a class="model" href={d.href}>{d.name}</a>
+          <small class="hint">What are directions?</small>
+        </div>
+      </div>
+    </td>
+    <td class="rating">
+      <ScoreRange score={d.score} interval={null} fallback="One build per game" />
+    </td>
+    <td class="games">{d.results.length}</td>
+    <td class="go"><ChevronRight size={17} /></td>
+  </tr>
 {/snippet}
 <section aria-labelledby="ranking-title" id="leaderboard">
   <div class="section-title">
@@ -116,58 +155,63 @@
           </tr>
         </thead>
         <tbody>
-          {#each rows as m (m.slug)}
-            <tr class:unranked={m.place === null}>
-              <td
-                class="rank"
-                aria-label={m.place
-                  ? (m.tied ? 'Tied for ' : '') + 'Rank ' + m.place
-                  : m.games.length
-                    ? 'Unranked, one game'
-                    : 'Unranked, no peer games'}
-              >
-                {m.place ? (m.tied ? '=' : '') + m.place : '—'}
-              </td>
-              <td class="name">
-                <div class="identity">
-                  <ModelMark name={m.name} size={24} />
-                  <div>
-                    <a class="model" href={'/models/' + m.slug}>
-                      {m.name}
-                    </a>
-                    <RunLinks model={m.name} />
-                    {#if soleOpponent(m)}<small class="hint">vs {soleOpponent(m)} only</small>{/if}
-                    {#if hasEffort && m.name === 'Claude Sonnet 5.5'}
-                      <a class="effort" href={effortLink}>
-                        5 thinking levels <ArrowUpRight size={13} />
+          {#each lines as line ('model' in line ? line.model.slug : line.directed.id)}
+            {#if 'directed' in line}{@render companion(line.directed)}{:else}
+              {@const m = line.model}
+              <tr class:unranked={m.place === null}>
+                <td
+                  class="rank"
+                  aria-label={m.place
+                    ? (m.tied ? 'Tied for ' : '') + 'Rank ' + m.place
+                    : m.games.length
+                      ? 'Unranked, one game'
+                      : 'Unranked, no peer games'}
+                >
+                  {m.place ? (m.tied ? '=' : '') + m.place : '—'}
+                </td>
+                <td class="name">
+                  <div class="identity">
+                    <ModelMark name={m.name} size={24} />
+                    <div>
+                      <a class="model" href={'/models/' + m.slug}>
+                        {m.name}
                       </a>
-                    {/if}
+                      <RunLinks model={m.name} />
+                      {#if soleOpponent(m)}<small class="hint">
+                          vs {soleOpponent(m)} only
+                        </small>{/if}
+                      {#if hasEffort && m.name === 'Claude Sonnet 5.5'}
+                        <a class="effort" href={effortLink}>
+                          5 thinking levels <ArrowUpRight size={13} />
+                        </a>
+                      {/if}
+                    </div>
                   </div>
-                </div>
-              </td>
-              <td class="rating">
-                {#if m.score !== null}
-                  <ScoreRange score={m.score} interval={m.interval} />
-                {:else}
-                  <span class="unscored">No peer games</span>
-                {/if}
-              </td>
-              <td class="games">
-                {#if m.games.length}
-                  <a
-                    href={'/models/' + m.slug + '#games'}
-                    aria-label={m.games.length +
-                      (m.games.length === 1 ? ' game' : ' games') +
-                      ' for ' +
-                      m.name +
-                      (m.configuration ? ' ' + m.configuration : '')}
-                  >
-                    {m.games.length}
-                  </a>
-                {:else}—{/if}
-              </td>
-              <td class="go"><ChevronRight size={17} /></td>
-            </tr>
+                </td>
+                <td class="rating">
+                  {#if m.score !== null}
+                    <ScoreRange score={m.score} interval={m.interval} />
+                  {:else}
+                    <span class="unscored">No peer games</span>
+                  {/if}
+                </td>
+                <td class="games">
+                  {#if m.games.length}
+                    <a
+                      href={'/models/' + m.slug + '#games'}
+                      aria-label={m.games.length +
+                        (m.games.length === 1 ? ' game' : ' games') +
+                        ' for ' +
+                        m.name +
+                        (m.configuration ? ' ' + m.configuration : '')}
+                    >
+                      {m.games.length}
+                    </a>
+                  {:else}—{/if}
+                </td>
+                <td class="go"><ChevronRight size={17} /></td>
+              </tr>
+            {/if}
           {/each}
         </tbody>
       </table>

@@ -81,7 +81,8 @@ type LeaderboardRow = {
 
 async function leaderboardRows(page: Page, title: string): Promise<LeaderboardRow[]> {
   const table = page.getByRole('table', { name: title });
-  const rows = table.locator('tbody tr');
+  // Rows with directions have no rank.
+  const rows = table.locator('tbody tr:not(.companion)');
   const data: LeaderboardRow[] = [];
   for (let i = 0; i < (await rows.count()); i++) {
     const row = rows.nth(i);
@@ -172,6 +173,24 @@ test('combined table sorts by score and has no alternate views', async ({ page }
   expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b, 'en')));
   await expect(page.getByRole('button', { name: 'Chart', exact: true })).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Setups', exact: true })).toHaveCount(0);
+});
+
+test('rows with directions follow the score order and link to the explanation', async ({
+  page
+}) => {
+  await open(page, '/');
+  const table = page.getByRole('table', { name: 'Model leaderboard' });
+  const rows = table.locator('tr.companion');
+  await expect(rows).toHaveCount(2);
+  for (const rank of await rows.locator('.rank').allTextContents()) expect(rank.trim()).toBe('—');
+  for (const direction of [1, -1]) {
+    const scores = (await table.locator('tbody .rating strong').allTextContents()).map(Number);
+    expect(scores).toEqual([...scores].sort((a, b) => (b - a) * direction));
+    await table.getByRole('button', { name: 'Combined score' }).click();
+  }
+  await rows.filter({ hasText: 'Hy4.1 Flash' }).locator('.model').click();
+  await expect(page).toHaveURL(/\/directions#hy4$/);
+  await expect(page.getByRole('heading', { name: 'Hy4.1 Flash' })).toBeVisible();
 });
 
 test('a model row opens its per-game results with peer points and intervals', async ({ page }) => {
@@ -725,6 +744,7 @@ test('main views meet accessibility checks and fit on small screens @audit', asy
       '/?view=chart',
       '/?view=pareto',
       '/games',
+      '/directions',
       '/games/amazons8',
       '/games/clobber88',
       '/games/tag_virus',
