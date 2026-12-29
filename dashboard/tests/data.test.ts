@@ -24,7 +24,6 @@ import {
   practiceFor
 } from '../src/lib/scores.ts';
 import * as directions from '../src/lib/directions.ts';
-import { cohortDate, latestPeerCohort, latestPeerDate, practiceFor } from '../src/lib/scores.ts';
 import { cohortLabels } from '../src/lib/generated/cohorts.ts';
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
@@ -596,17 +595,19 @@ describe('Price and strength', () => {
 
 describe('Bots built with directions', () => {
   test('scores stay outside the ranking and match their totals', () => {
-    expect(records.some((r) => r.model === directions.name)).toBe(false);
-    expect(records.some((r) => r.model === directions.base)).toBe(true);
     const ids = new Set(records.map((r) => r.game_id));
-    for (const r of directions.results) {
-      expect(ids).toContain(r.id);
-      for (const [points, matches] of [r.with, ...r.without]) {
-        expect(points).toBeLessThanOrEqual(matches);
-        expect(matches % r.opponents).toBe(0);
+    for (const model of directions.models) {
+      expect(records.some((r) => r.model === model.name)).toBe(false);
+      expect(records.some((r) => r.model === model.baseline)).toBe(true);
+      for (const r of model.results) {
+        expect(ids).toContain(r.id);
+        for (const [points, matches] of [r.with, ...r.without]) {
+          expect(points).toBeLessThanOrEqual(matches);
+          expect(matches % r.opponents).toBe(0);
+        }
       }
     }
-    expect(directions.score).toBeCloseTo(61.96, 1);
-    expect(directions.gain).toBeCloseTo(12.9, 1);
+    expect(directions.models.map((m) => +m.score.toFixed(1))).toEqual([62.0, 33.2]);
+    expect(directions.models[0].gain).toBeCloseTo(12.9, 1);
   });
 });
