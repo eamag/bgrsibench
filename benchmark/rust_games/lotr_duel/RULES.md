@@ -60,15 +60,18 @@ icon-by-icon from component photography.
 | Tile (region)         | Ruse | Strength | Courage | Knowledge | Leadership | Effect                                                                                                                                                                 |
 | --------------------- | ---- | -------- | ------- | --------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Barad-dûr (Mordor)    |      |          | 3       | 1         | 2          | Place 1 Fortress in Mordor. Take all the cards in the discard, secretly choose 1, and play it for free.                                                                |
-| Bree (Arnor)          |      | 3        | 2       |           | 1          | Place 1 Fortress and 3 Units in Arnor.                                                                                                                                 |
-| Erebor (Rhovanion)    | 1    | 2        | 1       | 1         | 1          | Place 1 Fortress in Rhovanion. Take 3 Coins.                                                                                                                           |
+| Bree (Arnor)          |      | 3        | 2       |           | 1          | Place 1 Fortress and 2 Units in Arnor. Complete 2 movements on the central board.                                                                                      |
+| Erebor (Rhovanion)    | 1    | 2        | 1       | 1         | 1          | Place 1 Fortress in Rhovanion. Take 5 Coins. Complete 1 movement on the central board.                                                                                 |
 | Grey Havens (Lindon)  |      | 3        |         | 1         | 2          | Place 1 Fortress in Lindon. Take the top 2 tokens of any Race and reveal them. Choose 1 to place in front of you. Put the second token, facedown, on top of its stack. |
 | Helm's Deep (Rohan)   | 3    |          |         | 1         | 2          | Place 1 Fortress and 3 Units in Rohan.                                                                                                                                 |
-| Isengard (Enedwaith)  | 2    |          | 3       | 1         |            | Place 1 Fortress in Enedwaith. Discard 1 Grey card.                                                                                                                    |
+| Isengard (Enedwaith)  | 2    |          | 3       | 1         |            | Place 1 Fortress in Enedwaith. Discard 1 Grey card from your opponent's play area. Move your character 1 space on the Quest of the Ring track.                         |
 | Minas Tirith (Gondor) | 3    | 1        |         | 2         |            | Place 1 Fortress and 1 Unit in Gondor. Move your character 2 spaces on the Quest of the Ring track.                                                                    |
 
 A tile cannot be taken when its region already holds a Fortress (either owner) — the board has one Fortress space
 per region. Bree, Helm's Deep and Minas Tirith name a single region, so no placement choice exists there.
+
+The effects above follow the official Player Aid. A movement takes 1 of your Units to an adjacent region (see
+"Margins and conflicts").
 
 ## Quest of the Ring track
 
@@ -92,10 +95,41 @@ and is treated as illustrative; the printed track governs.
   **choose 1**; the other 2 go back facedown on their stacks.
 - One symbol may serve both conditions. Revealed tokens are public — there is no hidden information. Unchosen
   revealed tokens return unseen.
-- The Eagle symbol (on one token) is a Race symbol for the six-Race victory only; it never fills a Race stack and
-  never counts toward the pair/trio triggers.
+- The Eagle symbol (on one token, Hobbits-0) is a Race symbol for the six-Race victory only; it never fills a Race
+  stack and never counts toward the pair/trio triggers.
+
+### Alliance tokens
+
+The 18 effects follow the official Player Aid. The name is the one the engine shows in its moves.
+
+| Token     | Effect                                                                                                             |
+| --------- | ------------------------------------------------------------------------------------------------------------------ |
+| Elves-0   | When you play a Yellow card, take another turn after this one.                                                     |
+| Elves-1   | When you play a Red card, you may place all its Units in any 1 of the 7 regions.                                   |
+| Elves-2   | Once per turn, benefit from any 1 Skill.                                                                           |
+| Humans-0  | When you play a Yellow card, also move your character 1 space on the Quest of the Ring track.                      |
+| Humans-1  | When you play a Red card, place 1 additional Unit in the chosen region.                                            |
+| Humans-2  | When you discard a card, take 2 times the chapter's Coins (2, 4 or 6).                                             |
+| Dwarves-0 | When you take a Landmark tile, ignore the additional Coin cost.                                                    |
+| Dwarves-1 | When you take a Landmark tile, take another turn after this one.                                                   |
+| Dwarves-2 | When you play a Green card, also complete 2 movements on the central board.                                        |
+| Wizards-0 | Now: move your character 2 spaces on the Quest of the Ring track.                                                  |
+| Wizards-1 | Now: place 2 Units in 1 region of your choice, or 1 Unit in each of 2 regions.                                     |
+| Wizards-2 | Now: take all the cards in the discard, secretly choose 1, and play it for free.                                   |
+| Hobbits-0 | The Eagle symbol: counts as 1 of the 6 different Race symbols needed to win.                                       |
+| Hobbits-1 | When you play a Blue card, also place 1 Unit in any region.                                                        |
+| Hobbits-2 | When you play a card using a chaining symbol, take 3 Coins.                                                        |
+| Ents-0    | Now: take another turn after this one.                                                                             |
+| Ents-1    | Now: remove 1 enemy Fortress from any region.                                                                      |
+| Ents-2    | Now, choose 3 times between: remove 1 enemy Unit, your opponent loses 1 Coin, or complete 1 movement on the board. |
+
+"Now" effects happen once, when you gain the token. The others last for the rest of the game, but never apply to the
+play that gained the token.
 
 ## Margins and conflicts
+
+The adjacent regions are: Mordor–Rohan, Mordor–Gondor, Rohan–Gondor, Rohan–Rhovanion, Rohan–Enedwaith,
+Gondor–Enedwaith, Enedwaith–Arnor, Enedwaith–Rhovanion, Rhovanion–Arnor and Arnor–Lindon.
 
 Placing or moving Units into a region holding enemy Units triggers a conflict: both players remove one Unit and
 repeat until at least one side has none there. Fortresses never fight and never prevent placement, so both
