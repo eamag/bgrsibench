@@ -128,6 +128,23 @@ fn landmark_costs_match_the_spec_table() {
     }
 }
 
+/// The effects printed on the official Player Aid, as listed in RULES.md.
+#[test]
+fn landmark_effects_match_the_player_aid() {
+    let effects = |lm: usize| -> Vec<Effect> {
+        let def = &LANDMARKS[lm];
+        def.effects[..def.effects_len as usize].iter().filter_map(|e| e.to_effect()).collect()
+    };
+    let place = |n: u8, region: u8| Effect::PlaceUnits { n, split: false, mask: 1 << region };
+    assert_eq!(effects(0), [Effect::RecoverPlay]); // Barad-dur
+    assert_eq!(effects(1), [Effect::DiscardEnemyGray, Effect::RingMove(1)]); // Isengard
+    assert_eq!(effects(2), [Effect::MoveUnits(1), Effect::Coins(5)]); // Erebor
+    assert_eq!(effects(3), [place(1, 2), Effect::RingMove(2)]); // Minas Tirith
+    assert_eq!(effects(4), [place(3, 1)]); // Helm's Deep
+    assert_eq!(effects(5), [Effect::RevealTokens]); // Grey Havens
+    assert_eq!(effects(6), [place(2, 5), Effect::MoveUnits(2)]); // Bree
+}
+
 fn region_of(lm: u8) -> &'static str {
     match lm {
         0 => "Mordor",
